@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "mensajes-intendencia"
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}
