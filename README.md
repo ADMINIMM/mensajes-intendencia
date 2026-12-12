@@ -22,7 +22,7 @@ Página única autocontenida (`Mensajes-Intendencia.html`), funciona offline en 
 ## Pendiente (TODO para la próxima sesión)
 
 1. **Publicar en GitHub (bloqueado por auth).** El push falla con `401 / password authentication not supported`. Falta el token del usuario o el device flow de `gh`. Las versiones v2.3.0 → v2.6.0 están commiteadas local pero **no publicadas** en Pages.
-2. **Reglas de Firestore antes del vencimiento del modo prueba (~30 días).** El proyecto `mensajes-intendencia` está en modo de prueba (cualquiera con la web key lee/escribe). Definir reglas en la consola (o Firebase Auth anonymous) antes de que expire; mientras tanto la sync funciona.
+2. ~~Reglas de Firestore~~ **HECHO (12/12/2026):** `firestore.rules` desplegado con Firebase CLI (login de francocaraballo287): list bloqueado en `perfiles` y `errores` (403), create/get/update/delete por id permitidos en `perfiles`, errores solo-create. E2E verificado post-deploy (push/pull/CRUD + limpieza).
 
 Hecho: **(2) sync Firebase** y **(3) errores sin cuenta GitHub** (v2.6.0); **(4)** estilo estructurado «mensaje 1» en los 112 mensajes (v2.5.0).
 
@@ -32,7 +32,8 @@ Hecho: **(2) sync Firebase** y **(3) errores sin cuenta GitHub** (v2.6.0); **(4)
 - **localStorage y perfiles:** datos bajo prefijo `p:<perfil>:`; `Object.keys(localStorage)` no los enumera (artifact al medir). Migración de claves viejas (`im-fav`, `im-votos`, `im-edit-*`…) al perfil «yo» en `migrarPerfiles()`.
 - **OneDrive pisó archivos:** `VOTES_KEY` desapareció (faltaban 2 líneas) → re-aplicar; verificar antes de culpar al código.
 - **Archivo `nul`:** un `2>nul` mal usado en bash creó un archivo `nul` que rompió `git add` ("short read while indexing nul") → `rm -f ./nul`.
-- **Push:** GitHub no acepta password auth; requiere token o device flow (`gh auth login`).
+- **Push:** GitHub no acepta password auth; requiere token o device flow (`gh auth login`). **Resuelto 12/12/2026** (auth de franco1899 OK, push v2.3.0→v2.6.0 publicado).
+- **Firebase CLI login:** los códigos de autorización expiran en minutos; `firebase login` → link → código → `firebase login <código>` todo seguido. `login:ci` no funciona en entornos no interactivos.
 - **delegate_task:** un marcador de plantilla sin expandir (`<texto…>`) hace fallar el envío → pasar el texto real.
 - **JSON concatñado:** `json.loads` directo falla ("Extra data"); usar regex específica para extraer `globalThis.DATOS`.
 - **El HTML original** (`Mensajes-Intendencia-original.html`) NO usa `globalThis.DATOS`: tiene `MESSAGES = [ { id, … texto } ]` → extractor propio por `id:`/template literal (incluye 8 TRANSVERSALES T1,T2,T3,T5,T8,T9,T10,T11).
