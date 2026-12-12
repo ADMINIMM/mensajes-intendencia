@@ -1546,7 +1546,7 @@ section[id] { scroll-margin-top: calc(var(--topbar-h) + 12px); }
       <div class="section-head">
         <div>
           <h2 id="errores-title" class="section-title">Errores</h2>
-          <p class="section-sub">Vio un dato mal, un enlace roto o algo que no anda? Regístrelo. Se guarda en su perfil y puede publicarse en GitHub para que se revise.</p>
+          <p class="section-sub">Vio un dato mal, un enlace roto o algo que no anda? Regístrelo. Se guarda en su perfil y se envía para revisión (no necesita cuenta de GitHub); también puede publicarse en GitHub.</p>
         </div>
         <span class="count-pill" id="errores-count"></span>
       </div>
@@ -3624,6 +3624,25 @@ function initBuscadorMultas() {
 const CHANGES = [
   {
 
+    version: "v2.6.0",
+
+    fecha: "12/12/2026",
+
+    titulo: "Sync online (Firebase): perfiles cross-device y errores sin cuenta",
+
+    cambios: [
+
+      { tipo: "nuevo", texto: "Sincronización de perfiles entre dispositivos con Firebase Firestore: el mismo nombre y PIN dan el mismo documento; al activar el perfil se baja lo más reciente (gana el último cambio por timestamp) y cada cambio local se sube con debounce.", porque: "GitHub Pages es estático (sin servidor), así que los perfiles eran solo por dispositivo; Firestore (plan Spark, gratis) resuelve el sync sin backend propio." },
+
+      { tipo: "nuevo", texto: "Los errores del formulario se envían solos a la colección «errores» de Firestore para revisión: cualquiera puede reportar sin cuenta de GitHub. «Publicar en GitHub» queda como opción adicional.", porque: "Pedido: que cualquiera reporte y el usuario lo pase a revisar." },
+
+      { tipo: "mejora", texto: "Offline garantizado: si el CDN de Firebase no carga (sin internet), el sync es no-op y la página sigue funcionando 100% con localStorage, como antes.", porque: "La página debe seguir siendo autocontenida y offline-first." },
+    ],
+
+  },
+
+  {
+
     version: "v2.5.0",
 
     fecha: "12/12/2026",
@@ -4398,5 +4417,114 @@ function wireFaq() {
 /* ---- Arranque: ambos scripts ya están cargados ---- */
 wireFaq();
 if (typeof initApp === "function") initApp();</script>
+<script>
+"use strict";
+/* ============================================================
+   sync.js v2.6.0 — Firebase Firestore: perfiles cross-device y
+   errores sin cuenta de GitHub.
+   - Documento por perfil: id = hash(nombre + PIN), mismos datos
+     en cualquier dispositivo que use el mismo nombre y PIN.
+   - Pull al activar perfil (gana el más reciente por timestamp);
+     push con debounce tras cada cambio local.
+   - Errores: se envían solos a la colección «errores» para
+     revisión (no requieren cuenta de GitHub).
+   - Offline: si el CDN no carga, window.FB queda null y todo es
+     no-op; la página sigue funcionando 100% con localStorage.
+   ============================================================ */
+const FB_API_KEY = "***";
+let window_FB = null;
+let _fbPullPendiente = false;
+let _fbPushTimer = null;
+let _fbMerging = false;
+
+function fbDocId(nombre, pin) {
+  let h = 0x811c9dc5;
+  const s = String(nombre || "").toLowerCase() + "|" + String(pin || "");
+  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+  return "p_" + h.toString(16).padStart(8, "0");
+}
+function fbSnapshots() {
+  const datos = {};
+  for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-faqs", "im-depto-msgs"]) datos[k] = LS.get(k, null);
+  const edits = {};
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (key && key.indexOf(PREFIJO + "im-edit-") === 0) {
+        try { edits[key.slice(PREFIJO.length)] = JSON.parse(localStorage.getItem(key)); } catch {}
+      }
+    }
+  } catch {}
+  datos["im-edits"] = edits;
+  return datos;
+}
+async function fbPull() {
+  if (!window_FB) { _fbPullPendiente = true; return; }
+  try {
+    const nombre = perfilActivo();
+    const pin = (typeof pinesGet === "function" ? pinesGet() : {})[nombre];
+    if (!pin) return;
+    const ref = window_FB.doc(window_FB.db, "perfiles", fbDocId(nombre, pin));
+    const snap = await window_FB.getDoc(ref);
+    if (!snap.exists()) return;
+    const remoto = snap.data() || {};
+    const localTs = LS.get("im-sync-ts", 0);
+    if ((remoto.actualizado || 0) <= localTs) return;
+    _fbMerging = true;
+    const datos = remoto.datos || {};
+    for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-faqs", "im-depto-msgs"]) {
+      if (datos[k] !== null && datos[k] !== undefined) LS.set(k, datos[k]);
+    }
+    for (const id of Object.keys(datos["im-edits"] || {})) LS.set("im-edit-" + id, datos["im-edits"][id]);
+    LS.set("im-sync-ts", remoto.actualizado);
+    _fbMerging = false;
+    render();
+    toast("Perfil sincronizado desde otro dispositivo");
+  } catch { /* offline: queda local */ }
+}
+function fbProgramarPush() {
+  if (!window_FB || _fbMerging) return;
+  clearTimeout(_fbPushTimer);
+  _fbPushTimer = setTimeout(fbPush, 1500);
+}
+async function fbPush() {
+  if (!window_FB) return;
+  try {
+    const nombre = perfilActivo();
+    const pin = (typeof pinesGet === "function" ? pinesGet() : {})[nombre];
+    if (!pin) return;
+    const ts = Date.now();
+    await window_FB.setDoc(window_FB.doc(window_FB.db, "perfiles", fbDocId(nombre, pin)), { nombre: nombre, actualizado: ts, datos: fbSnapshots() });
+    LS.set("im-sync-ts", ts);
+  } catch { /* offline: se reintenta en el próximo cambio */ }
+}
+function fbReportarError(tipo, tramite, desc) {
+  if (!window_FB) return;
+  try {
+    const id = "e_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 8);
+    window_FB.setDoc(window_FB.doc(window_FB.db, "errores", id), {
+      tipo: tipo || "", tramite: (tramite || "").trim(), desc: (desc || "").trim(),
+      ts: Date.now(), perfil: perfilActivo(), ua: String(navigator.userAgent || "").slice(0, 120),
+    }).catch(() => {});
+  } catch { /* offline */ }
+}
+(function fbWiring() {
+  const _set = LS.set;
+  LS.set = function (k, v) { _set(k, v); if (k !== "im-sync-ts") fbProgramarPush(); };
+  const _act = activarPerfil;
+  activarPerfil = function (n) { _act(n); fbPull(); };
+  const _re = registrarError;
+  registrarError = function (t, tr, d) { _re(t, tr, d); fbReportarError(t, tr, d); };
+  (async () => {
+    try {
+      const appMod = await import("https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js");
+      const fsMod = await import("https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js");
+      const app = appMod.initializeApp({ apiKey: FB_API_KEY, projectId: "mensajes-intendencia" });
+      window_FB = { db: fsMod.getFirestore(app), doc: fsMod.doc, getDoc: fsMod.getDoc, setDoc: fsMod.setDoc };
+      if (_fbPullPendiente) { _fbPullPendiente = false; fbPull(); }
+    } catch { window_FB = null; /* offline: sin sync */ }
+  })();
+})();
+</script>
 </body>
 </html>

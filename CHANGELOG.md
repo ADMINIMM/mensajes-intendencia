@@ -7,6 +7,23 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v2.6.0 — 12/12/2026
+
+**Sync online (Firebase): perfiles cross-device y errores sin cuenta**
+
+### Nuevo
+
+- **Sincronización de perfiles entre dispositivos** con Firebase Firestore (proyecto `mensajes-intendencia`, plan Spark): el mismo nombre + PIN deriva el mismo documento (`perfiles/p_<hash>`); al activar el perfil se baja lo más reciente (gana el último cambio por timestamp, clave `im-sync-ts`) y cada cambio local se sube con debounce de 1,5 s. *Por qué:* GitHub Pages es estático (sin servidor), así que los perfiles eran solo por dispositivo.
+- **Errores sin cuenta de GitHub**: el formulario de «Errores» guarda en el perfil y además envía solo a la colección `errores` de Firestore (tipo, trámite, descripción, ts, perfil, UA) para revisión. «Publicar en GitHub» queda como opción adicional. *Por qué:* cualquiera puede reportar.
+- **Offline garantizado**: si el CDN de Firebase no carga, `window_FB` queda null y todo el sync es no-op; la página funciona 100% con localStorage como antes.
+
+### Verificado
+
+- Push A→Firestore (doc con fav/votos/edits), pull B (sesión nueva, mismos nombre+PIN) baja el favorito; error de prueba llegó a `errores` y se borró. `node --check` en los 5 scripts OK.
+- **Pendiente del lado del usuario:** el modo de prueba de Firestore expira a los 30 días; después hay que definir reglas en la consola (o migrar a Firebase Auth).
+
+---
+
 ## v2.5.0 — 12/12/2026
 
 **Mensajes estructurados: bloques con títulos**

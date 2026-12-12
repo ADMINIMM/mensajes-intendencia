@@ -2,6 +2,35 @@ REGISTRO DE INTEGRIDAD — VERSIÓN ESTABLE v2.0.0 (rediseño completo)
 Fecha de registro: 2026-12-10 (America/Montevideo)
 
 ==================================================================
+REGISTRO v2.6.0 (12/12/2026) — sync online (Firebase): perfiles cross-device y errores sin cuenta
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1446431 bytes (saltos LF; escritura en Python)
+SHA-256: 3003f624f99022379ad9d8bbac623e38391e6ea63348ac29ce5cb78fead22f4c
+
+Estado previo (v2.5.0) conservado en git y en backup/
+(Mensajes-Intendencia-pre-firebase-2026-12-12.html, 1440468 bytes,
+SHA-256 0e06066cca7ffae60b7fe7039ceb7583dea019259e54a11dc40591035337cdee).
+
+Cambios: script sync.js (5º bloque) con Firestore (CDN gstatic, modular
+v11.10.0, dynamic import en try/catch): documento por perfil
+id = FNV-1a(nombre|PIN) en colección «perfiles»; pull al activar perfil
+(LWW por timestamp, clave im-sync-ts), push con debounce 1,5 s tras
+cualquier LS.set; errores se envían solos a la colección «errores»
+(sin cuenta GitHub). Web key embebida (pública por diseño). Subtext de
+Errores actualizado; entrada v2.6.0 agregada al array CHANGES.
+
+Pruebas: node --check en los 5 scripts OK; E2E en navegador: dispositivo
+A (perfil devA/PIN 1234, fav #5) → push verificado en Firestore por REST;
+dispositivo B (sesión nueva, mismos nombre+PIN, storage vacío) → pull
+bajó el fav; registrarError → doc en «errores» verificado por REST.
+Datos de prueba borrados (perfiles/p_ff2f2c41 y error → 404/{}).
+Offline: si el CDN no carga, window_FB=null y todo no-op (localStorage).
+
+Pendiente usuario: modo de prueba de Firestore expira ~30 días; definir
+reglas en consola (o Firebase Auth) antes del vencimiento.
+
+==================================================================
 REGISTRO v2.5.0 (12/12/2026) — mensajes estructurados: bloques con títulos
 ==================================================================
 Mensajes-Intendencia.html / index.html

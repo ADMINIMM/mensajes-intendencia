@@ -5,13 +5,14 @@ Página única autocontenida (`Mensajes-Intendencia.html`), funciona offline en 
 
 - **Repo:** `franco1899/mensajes-intendencia` (público).
 - **Pages:** `https://franco1899.github.io/mensajes-intendencia/` (publica `index.html`).
-- **Estado:** v2.5.0 — `Mensajes-Intendencia.html` 1.440.468 B, SHA-256 `0e06066cca7ffae60b7fe7039ceb7583dea019259e54a11dc40591035337cdee`.
+- **Estado:** v2.6.0 — `Mensajes-Intendencia.html` 1.446.431 B, SHA-256 `3003f624f99022379ad9d8bbac623e38391e6ea63348ac29ce5cb78fead22f4c`.
 - **Último commit:** v2.5.0 (local, aún sin publicar — pendiente auth). Working tree limpio.
 
-## Qué tiene (v2.5.0)
+## Qué tiene (v2.6.0)
 
 - **112 mensajes en estilo estructurado** (bloques con títulos contextuales: «Qué necesita:», «Costos:», «Dónde:», «Tenga en cuenta:»…), abren con «Referente a su consulta…» y terminan con «Más información». #95 = versión «mensaje 1» aprobada por el usuario.
 - Frase de reserva con la agenda propia en los 74 trámites con turno (3 solo teléfono).
+- **Sync online (Firebase Firestore)**: perfiles cross-device (mismo nombre+PIN → mismo doc; pull al activar, push con debounce) y errores que se envían solos para revisión (sin cuenta GitHub). Offline: si no hay internet, todo queda en localStorage.
 - **Perfiles** con favoritos/ediciones/votos/cambios independientes + **PIN de 1–8 números**; pantalla de selección tipo streaming (avatar, ✎ editar, «Nuevo perfil», «Listo»), overlay opaco que cubre todo al abrir.
 - **Cambios automáticos por perfil**: notificación abajo a la derecha + botón «Cambios» abajo a la izquierda con «Descartar» 1 a 1.
 - **Sección «Errores»** (junto a Changelogs): formulario que guarda en el perfil y «Publicar en GitHub» (issue precargado).
@@ -20,11 +21,10 @@ Página única autocontenida (`Mensajes-Intendencia.html`), funciona offline en 
 
 ## Pendiente (TODO para la próxima sesión)
 
-1. **Publicar en GitHub (bloqueado por auth).** El push falla con `401 / password authentication not supported`. Falta el token del usuario o el device flow de `gh`. Las versiones v2.3.0 → v2.4.0 están commiteadas local pero **no publicadas** en Pages.
-2. **Sync online cross-device.** Se eligió **Firebase (Firestore, plan Spark, gratis)**. GitHub Pages es estático (sin servidor), por eso hoy los perfiles son **por dispositivo**. Falta: que el usuario cree el proyecto gratis en console.firebase.google.com y pase la **web key** (o hacerlo en su navegador con autorización), e implementar la sincronización de perfiles + errores. Alternativa considerada: Cloudflare Workers+KV (más límites, más setup). Supabase descartado (se pausa a la semana de inactividad).
-3. **Errores sin cuenta de GitHub.** Hoy «Publicar en GitHub» requiere que el reporter tenga cuenta. Resolver con el mismo backend (Firebase) o un form gratis (FormSubmit.co) para que cualquiera reporte y el usuario lo pase a revisar.
+1. **Publicar en GitHub (bloqueado por auth).** El push falla con `401 / password authentication not supported`. Falta el token del usuario o el device flow de `gh`. Las versiones v2.3.0 → v2.6.0 están commiteadas local pero **no publicadas** en Pages.
+2. **Reglas de Firestore antes del vencimiento del modo prueba (~30 días).** El proyecto `mensajes-intendencia` está en modo de prueba (cualquiera con la web key lee/escribe). Definir reglas en la consola (o Firebase Auth anonymous) antes de que expire; mientras tanto la sync funciona.
 
-Hecho: **(4)** estilo estructurado «mensaje 1» aplicado a los 112 mensajes (v2.5.0).
+Hecho: **(2) sync Firebase** y **(3) errores sin cuenta GitHub** (v2.6.0); **(4)** estilo estructurado «mensaje 1» en los 112 mensajes (v2.5.0).
 
 ## Errores / pitfalls encountered (lecciones)
 
