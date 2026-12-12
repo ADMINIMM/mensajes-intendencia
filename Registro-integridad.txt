@@ -1,0 +1,129 @@
+REGISTRO DE INTEGRIDAD — VERSIÓN ESTABLE v2.0.0 (rediseño completo)
+Fecha de registro: 2026-12-10 (America/Montevideo)
+
+==================================================================
+REGISTRO v2.2.0 (12/12/2026) — rediseño de los 112 mensajes + panel unificado + votos
+==================================================================
+Mensajes-Intendencia.html
+Tamaño: 1379612 bytes (en disco; saltos de línea CRLF)
+SHA-256: 1f53df1eef22b93cdc525da5f9dcd939ed56eede195166aa4d49e6c28b5fc1ef
+
+Backups de esta fase (carpeta backup/):
+- Mensajes-Intendencia-pre-edit-2026-12-12.html   (estado previo a los cambios de UI del 12/12)
+- Mensajes-Intendencia-pre-contenido-2026-12-12.html (estado previo a la integración de textos nuevos)
+
+Cambios: 112 mensajes reescritos y auditados contra la fuente oficial
+(tramites.montevideo.gub.uy / Sucive); panel de filtros unificado con los
+botones de respaldo; quitar filtro Código, barra Favoritos, dropdown de
+categoría y modo lectura; votos im-votos por trámite (incluidos en el
+respaldo); hero rediseñado; fix de precios (ITV $ 1.675, Res. 2069/24
+academias, constancia de matrículas vía Sucive) y typo CSS .repaldo-det.
+Pruebas: node --check en los 4 scripts; navegador HTTP: 112 tarjetas,
+7 chips, 224 botones de voto, changelog v2.2.0, FAQ y filtros operativos.
+
+==================================================================
+
+==================================================================
+ARCHIVO ACTUAL (estable v2.0.0)
+==================================================================
+Mensajes-Intendencia.html
+Tamaño: 1431225 bytes (en disco; saltos de línea CRLF)
+SHA-256: fff569d61a78655efd525ed5ae70f97c83399e81c6c2a50f64b8a646ced4ce6b
+
+==================================================================
+RESPALDOS (carpeta backup/, verificados byte-a-byte antes de eliminar/reemplazar)
+==================================================================
+backup/v1-estable-2026-12-05.html   1423428 bytes
+  SHA-256: 5DF1A7839FD3FF641184D3F85CF23FE7D1E577F10C93F650F0FCE2784C5A539F
+backup/original-2026-11-26.html     1423387 bytes
+  SHA-256: 68B8832A31C90A49E27185612387CB82B80CF31C892675BEE8BAE9515F089EC2
+backup/Informe-Fase-2.md            19040 bytes
+
+ORIGINAL CONSERVADO PERMANENTEMENTE SIN ALTERACIÓN:
+Mensajes-Intendencia-original.html  1423387 bytes
+  SHA-256: 68B8832A31C90A49E27185612387CB82B80CF31C892675BEE8BAE9515F089EC2
+(Hash reverificado el 2026-12-10: idéntico al de la fase anterior.)
+
+==================================================================
+LIMPIEZA REALIZADA (2026-12-10)
+==================================================================
+- Eliminados Mensajes-Intendencia-copia-de-seguridad.html y Mensajes-Intendencia-dev.html.
+- Verificación previa: ambos tenían SHA-256 idéntico byte-a-byte al de la v1 estable
+  (5DF1A783...). No se perdió información: su contenido exacto vive en
+  backup/v1-estable-2026-12-05.html.
+
+==================================================================
+INTEGRIDAD DE DATOS v1 → v2 (auditado el 2026-12-10)
+==================================================================
+- 112 trámites × 9 campos (id, texto verbatim, título, fuente, estado, categoría,
+  palabras clave, código de multa): 1008/1008 idénticos (huella FNV-1a v1 vs v2).
+- Datasets comparados v1 vs v2: MULTAS_COSTOS (222 artículos), MULTAS_CUADROS
+  (velocidad/alcohol), LICAT_DATA (10), DEPARTAMENTO_MULTA (21), PRECIOS_2026_09 (28),
+  VIGENCIA (09/2026), SRC, MULTAS_SINONIMOS, ORDEN_CATEGORIAS, REGLAS_P0: 10/10 idénticos.
+- Equivalencia de búsqueda: 12/12 preguntas de FAQ y 10/10 consultas de multas
+  devuelven exactamente el mismo resultado que v1.
+- PDF de multas embebido intacto: 767108 bytes, %PDF-1.5, 13 páginas,
+  SHA-256 9551df8c404a7a54d4f8a2f07d22c1681a471a908c4eecfe8d6cd8538a3fb5ee.
+
+==================================================================
+PRUEBAS REALIZADAS (2026-12-10, navegador real sobre file://)
+==================================================================
+- Carga: 112 tarjetas renderizadas, 0 errores de JavaScript, sintaxis validada (node --check).
+- Búsqueda: "licencia" → 33 visibles; typo "liciencia" → 43 aproximados + aviso
+  "No hay coincidencias exactas"; limpiar → 112.
+- FAQ: "quiero renovar la licencia tengo 80 años" → #102; la acción "Ver en el catálogo"
+  abre la tarjeta y la deja visible bajo las barras fijas.
+- Multas: "alcoholemia" → Art. 4.2.1 primero + sugerencias; "13.3" → 13.3 / 13.3.A / 13.3.B.
+- Persistencia: favoritos (im-fav), tema (im-theme), modo lectura (im-lectura),
+  historial y ediciones (im-*) sobreviven a recargas.
+- Copia: portapapeles → execCommand → modal de respaldo con texto seleccionable
+  (verificado forzando el bloqueo de ambos mecanismos).
+- Scroll determinista: chips de favoritos y anclas de navegación dejan el destino
+  visible bajo topbar+filtros (verificado incluso con timers throttled ~1Hz y sin
+  animación de scroll — escenario de pestañas en segundo plano/WebView).
+- Responsive: overflow horizontal 0 en 360×740, 768×1024 y 1440×900;
+  0 elementos táctiles < 34px entre 172 visibles en móvil; métricas 2/3/6 columnas
+  según viewport; marca sin truncar (monograma solo en ≤480px).
+- Auditoría visual con capturas y análisis en los tres viewports y ambos temas:
+  hero, catálogo, tarjetas abiertas, multas, licencias, departamentos y changelogs — APROBADOS.
+
+PRUEBAS ADICIONALES (segunda pasada, 2026-12-10):
+- Enlace profundo al cargar (#t-82): abre la tarjeta y la deja visible bajo las barras fijas.
+- Tecla "/" enfoca el buscador (atajo de teclado desktop).
+- Modo lectura: toggle + persistencia (im-lectura).
+- Eliminar/restaurar trámite: confirm() nativo manejado; contador 112→111→112; panel
+  "Eliminados (N)" con chip recuperable; persistencia im-eliminados correcta.
+- Modo impresión: Page.printToPDF generó un PDF real (1.77 MB, %PDF-1.4) con media de
+  impresión aplicada (tarjetas expandidas, UI oculta según @media print).
+- Ediciones: guardar cambio (item + im-edit-{id}) → exportar (descarga Blob, 1 edición)
+  → borrar + recargar (texto original) → importar respaldo (1 aplicada, estado + LS +
+  render en DOM). Round-trip completo OK.
+- Mensaje por departamento: generado desde la plantilla DEPARTAMENTO_MULTA (436 chars).
+- Pregunta FAQ guardada: búsqueda → botón habilitado → chip guardado + im-faqs con id.
+- PDF de multas: botón "Copiar PDF de costos" sin errores; data URI íntegro
+  (1.022.840 chars, prefijo JVBERi0 = %PDF).
+
+==================================================================
+CONVENIO PERMANENTE (actualizado)
+==================================================================
+- Mensajes-Intendencia.html es la versión estable v2.0.0.
+- Antes de cualquier modificación futura: crear respaldo con fecha en backup/ y
+  registrar su SHA-256 aquí.
+- Mensajes-Intendencia-original.html se conserva permanentemente sin alteración.
+- Todo cambio se documenta en la sección «Changelogs» de la página y en CHANGELOG.md.
+
+==================================================================
+HISTORIAL — REGISTRO ANTERIOR (fase 2026-12-05, conservado como referencia)
+==================================================================
+Archivo estable final de la fase anterior: Mensajes-Intendencia.html
+Tamaño: 1423428 bytes
+SHA-256: 5DF1A7839FD3FF641184D3F85CF23FE7D1E577F10C93F650F0FCE2784C5A539F
+(Respaldado el 2026-12-10 en backup/v1-estable-2026-12-05.html antes del rediseño.)
+
+Cambio de la fase anterior documentado:
+1. Minimización de área táctil `.card .fuente` (línea ~438): se amplió el padding del
+   texto fuente para resolver el tap target bajo de 68×18px detectado en vista móvil,
+   preservando fuente, color y apariencia sin alterar el aspecto visual.
+2. No se añadieron más modificaciones al HTML tras el cierre de la fase.
+
+FIN DEL REGISTRO v2.0.0. Versión estable confirmada y auditada.

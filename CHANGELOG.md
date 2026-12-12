@@ -1,0 +1,129 @@
+# Changelogs — Mensajes de trámites · Intendencia de Montevideo
+
+Historial de cambios del proyecto. La misma información (en formato resumido) se muestra
+dentro de la página, en la sección **«Changelogs»** de la navegación.
+
+Cada cambio incluye **qué** se hizo y **por qué**.
+
+---
+
+## v2.2.0 — 12/12/2026
+
+**Rediseño de los 112 mensajes auditados + panel unificado y votos**
+
+### Mejora
+
+- **Los 112 mensajes reescritos** con estructura clara (Qué es / Requisitos / Costo / Cómo hacerlo / Enlace oficial), auditados uno por uno contra la fuente oficial de la Intendencia (tramites.montevideo.gub.uy) y Sucive.
+  *Por qué:* información clara, completa y entendible para personas desde 16 años (pedido del usuario).
+- **Panel de filtros unificado**: buscador, los 3 botones de respaldo y chips en un solo panel con más aire; se quitó el dropdown de categoría.
+  *Por qué:* menos elementos sueltos y todo a la vista en una fila.
+- **Hero rediseñado**: degradé nuevo, título más grande y métricas en tarjetas con hover.
+
+### Nuevo
+
+- **Votos «Me gusta» / «No me gusta»** en cada trámite; se guardan en el navegador (im-votos) y viajan en el respaldo JSON.
+  *Por qué:* sirve para detectar qué mensajes conviene perfeccionar primero.
+
+### Fix
+
+- **Precios y datos corregidos** tras la auditoría: ITV $ 1.675, academias de conducir temporalmente no habilitadas (Res. 2069/24), constancia de matrículas anteriores vía Sucive; reglas no confirmadas en fuente oficial quedaron marcadas «verificar».
+- **Typo CSS** del desplegable de respaldo (.repaldo-det nunca aplicaba).
+
+### Limpieza
+
+- Se quitaron el filtro de código, la barra de Favoritos y el modo lectura.
+- Corrección de datos: se conserva la referencia original de cada mensaje para «Restablecer» y el respaldo.
+
+---
+
+## v2.1.0 — 10/12/2026
+
+**Ajustes pedidos: filtros en una sola fila, categoría Favoritos, ocultar buscador y sin relacionados**
+
+- Panel de filtros en una sola fila horizontal; categoría «★ Favoritos» con contador; botón «Ocultar filtros» con estado guardado; se quitó «Trámites relacionados»; se corrigió la visibilidad de elementos con atributo hidden.
+
+---
+
+## v2.0.0 — 10/12/2026
+
+**Rediseño completo: nuevo diseño, nuevas herramientas y limpieza del proyecto**
+
+### Nuevo
+
+- **Favoritos de trámites**: estrella en cada tarjeta y barra «Favoritos» arriba del catálogo.
+  *Por qué:* el mismo trámite se repite todos los días; ahora se llega a él en un toque.
+- **Historial de búsquedas** del catálogo y de mensajes copiados (con «Limpiar historial»).
+  *Por qué:* permite repetir una búsqueda o volver a copiar el último mensaje sin reescribirlo.
+- **Trámites relacionados** dentro de cada tarjeta abierta (misma categoría/código/palabras clave).
+  *Por qué:* al resolver un trámite, el hermano suele hacer falta sin buscar de nuevo.
+- **Tema claro/oscuro** con botón en la barra superior; respeta la preferencia del sistema.
+  *Por qué:* comodidad en oficinas con poca luz; la elección queda guardada.
+- **Sección «Changelogs»**: registro de cambios con el porqué de cada uno.
+  *Por qué:* cualquiera que use la página puede ver qué cambió y por qué, sin leer código.
+- **Modo impresión**: al imprimir se expanden todas las tarjetas y se ocultan botones.
+  *Por qué:* se puede imprimir el catálogo completo para consulta fuera de la PC.
+- **Respaldo de copia**: si el navegador bloquea la copia automática (portapapeles y execCommand),
+  el texto se muestra en un cuadro seleccionable con instrucciones.
+  *Por qué:* garantiza que el mensaje siempre se pueda obtener, en cualquier navegador o WebView.
+- **Desplazamiento determinista e instantáneo** al abrir trámites o navegar: el destino queda
+  siempre visible bajo las barras fijas (topbar y filtros pegajosos).
+  *Por qué:* no depende de animaciones ni timers; funciona igual en cualquier dispositivo,
+  pestaña en segundo plano o WebView.
+
+### Mejora
+
+- **Diseño visual renovado**: tarjetas, filtros fijos, chips con contadores, tablas de multas,
+  hero con métricas dinámicas y pie.
+  *Por qué:* lectura más clara y aspecto profesional sin perder ninguna información.
+- **Layout responsive** auditado en móvil (360px), tablet (768px) y escritorio (1440px):
+  overflow horizontal 0 en los tres; áreas táctiles ≥ 34px (la mayoría ≥ 44px); métricas en
+  2/3/6 columnas según el viewport; botón «volver arriba» solo-icono en móvil.
+  *Por qué:* la página se usa también en celular y tablet del servicio.
+- **Contraste reforzado** tras auditoría visual: etiquetas de métricas en blanco, tarjetas de
+  métricas con fondo más oscuro en tema oscuro, botón secundario del hero con borde blanco
+  de 2px, eyebrow con borde firme.
+  *Por qué:* legibilidad AA en los dos temas y en los tres tamaños de pantalla.
+- **Etiqueta «Pendiente de validar»** visible en los 8 trámites transversales.
+  *Por qué:* ese estado ya existía en los datos pero no se mostraba; evita responder con texto sin validar.
+- **Modo lectura y tema** quedan guardados entre sesiones.
+  *Por qué:* no hay que reconfigurar la vista cada vez que se abre la página.
+
+### Correcciones
+
+- **Ediciones de trámites transversales (T1–T11)** ahora se reflejan en el catálogo y en
+  Preguntas frecuentes.
+  *Por qué:* en v1 el catálogo usaba copias internas de los transversales y las ediciones no se veían.
+- **Categorías de los transversales**: T5, T9 y T10 (Vehículos) y T8 (Discapacidad) se muestran
+  en la categoría que sus propios datos declaran; en v1 se forzaba «Multas» para todos.
+  *Por qué:* cada trámite aparece donde el usuario lo buscaría, según el dataset.
+- **Barra de favoritos y contadores** se sincronizan al eliminar/restaurar trámites.
+  *Por qué:* evita favoritos fantasma de trámites eliminados.
+
+### Limpieza
+
+- **Proyecto depurado**: duplicados byte-a-byte eliminados (`Mensajes-Intendencia-copia-de-seguridad.html`
+  y `Mensajes-Intendencia-dev.html`, ambos con SHA-256 idéntico al de la v1 estable);
+  versiones anteriores respaldadas en la carpeta `backup/` con hashes SHA-256.
+  *Por qué:* sin archivos de sobra y con trazabilidad completa de cada versión.
+
+---
+
+## v1.1.0 — 05/12/2026
+
+**Versión estable con correcciones de accesibilidad táctil**
+
+- **Fix:** área táctil del enlace «Fuente oficial» ampliada (se detectó un objetivo de 68×18px en móvil).
+  *Por qué:* facilita tocar la fuente sin ampliar la página.
+- **Limpieza:** registro de integridad con SHA-256 del archivo estable, el original y la copia.
+  *Por qué:* garantiza que ningún archivo fue alterado sin registro.
+
+---
+
+## v1.0.0 — 26/11/2026
+
+**Versión original del catálogo**
+
+- **Nuevo:** catálogo de 112 trámites con mensajes verbatim, buscador difuso, FAQ pregunta→trámite,
+  costos de multas (Resolución 68/2022) con PDF, categorías de licencias (Manual 2025),
+  departamentos y persistencia local.
+  *Por qué:* herramienta inicial para responder al público sin reescribir mensajes.
