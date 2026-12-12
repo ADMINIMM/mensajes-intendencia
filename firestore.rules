@@ -1,0 +1,21 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Perfiles: acceso por documento (id = hash nombre|PIN).
+    // Se bloquea el listado (enumeración masiva); lectura/escrita
+    // solo por id, que es como lo usa la app (getDoc/setDoc).
+    match /perfiles/{docId} {
+      allow get, create, update, delete: if true;
+      allow list: if false;
+    }
+
+    // Errores: cualquier visitante puede crear (reportar sin cuenta);
+    // lectura/revisión solo desde la consola (Admin SDK, omite reglas).
+    match /errores/{docId} {
+      allow create: if true;
+      allow read, update, delete: if false;
+    }
+  }
+}
