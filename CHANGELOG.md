@@ -7,6 +7,29 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v2.3.0 — 12/12/2026
+
+**Mensajes listos para enviar: principio, agenda propia, filtros y votos**
+
+### Mejora
+
+- **Los 112 mensajes vuelven a abrir con «Referente a su consulta le comunico:»** (como en la versión original): cada texto queda listo para copiar y enviar como respuesta completa, sin agregar nada. *Por qué:* el mensaje es el único contexto que recibe el lector.
+- **Los 112 mensajes se reescribieron como respuesta natural a la consulta del vecino**: fuera las etiquetas rígidas «Qué es / Costo / Requisitos / Cómo hacerlo»; cada texto se lee como una contestación completa, con viñetas solo donde hay una lista real. Versión final: reescritura del usuario, validada contra los datos auditados (URLs, montos y teléfonos intactos). *Por qué:* pedido del usuario.
+- **Se quitaron todos los símbolos `****`**: eran marcadores internos que no aportan nada a quien los lee.
+- **«Enlace oficial» → «Más información»**: el enlace final de cada mensaje ahora se presenta con un nombre claro para el lector.
+- **Frase de reserva en los 74 trámites con agenda**: turnos liberados de lunes a viernes desde las 8:00, teléfono 1950 4000 opción 2 y el enlace de la agenda propia de cada trámite; los 3 trámites sin agenda electrónica quedaron solo con teléfono.
+- **Mensajes separados en bloques** con líneas en blanco (Qué es / Costo / Requisitos / Cómo hacerlo) — sin texto amontonado (ej.: #44).
+- **Mensajes autocontenidos**: fuera las referencias a «la fuente oficial», «la página oficial» o «la respuesta anterior»; el lector solo tiene el mensaje, así que cada dato se explica dentro de él.
+- **Botón «Ocultar filtros» adentro del panel**: al ocultarlo, el panel desaparece y queda una píldora flotante «▲ Filtros» para volver a mostrarlo en cualquier momento.
+- **Botones y chips del panel más grandes** (44 px y 40 px), más fáciles de tocar en PC y celular.
+
+### Fix
+
+- **Erratas corregidas** («concurar» → «concurrir» en #95, «paga» → «pagada» en #33, monto $1.525,30 en #60) y **detalles del original restaurados** donde la versión nueva los había omitido (ej.: #11).
+- **Verificado en navegador**: los votos «Me gusta» / «No me gusta» se guardan automáticamente (clave `im-votos`), persisten tras recargar y viajan en el respaldo JSON.
+
+---
+
 ## v2.2.0 — 12/12/2026
 
 **Rediseño de los 112 mensajes auditados + panel unificado y votos**

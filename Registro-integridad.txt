@@ -2,6 +2,33 @@ REGISTRO DE INTEGRIDAD — VERSIÓN ESTABLE v2.0.0 (rediseño completo)
 Fecha de registro: 2026-12-10 (America/Montevideo)
 
 ==================================================================
+REGISTRO v2.3.0 (12/12/2026) — mensajes listos para enviar: principio, agenda propia, filtros y votos
+==================================================================
+Mensajes-Intendencia.html
+Tamaño: 1409567 bytes (en disco; saltos de línea CRLF)
+SHA-256: 6c8b724f6ee08a72fa8b46f894e70b8d7ceebf7985bca8cbbff71b5348d357bf
+
+Estado previo (v2.2.0) conservado en git: index.html del commit 2baa60a
+(1379612 bytes, SHA-256 1f53df1eef22b93cdc525da5f9dcd939ed56eede195166aa4d49e6c28b5fc1ef).
+
+Cambios: los 112 mensajes reescritos como respuesta natural a la consulta
+del vecino (sin etiquetas rígidas «Qué es/Costo/Requisitos/Cómo hacerlo»),
+abren con «Referente a su consulta le comunico:», son autocontenidos (sin
+«fuente oficial» / «página oficial» / «respuesta anterior»), **** eliminados;
+«Enlace oficial» → «Más información»; frase de reserva con enlace de agenda
+propio en los 74 trámites con agenda (3 solo teléfono); erratas corregidas
+(concurar → concurrir en #95, concursa → concurrir en #7, laIntendencia →
+la Intendencia en #4); botón «Ocultar filtros» dentro del panel con píldora
+flotante; botones/chips más grandes (44/40 px).
+Pruebas: node --check en los 4 scripts OK; validación automática de los 112
+textos (principio, reserva y enlace verbatim, sin asteriscos ni meta-
+referencias, sin etiquetas rígidas, sin espacios dobles); navegador: 112
+tarjetas con principio, 7 chips, 224 botones de voto, toggle con píldora,
+voto persistente tras recarga (im-votos), desktop 1280px y móvil 390px.
+
+==================================================================
+
+==================================================================
 REGISTRO v2.2.0 (12/12/2026) — rediseño de los 112 mensajes + panel unificado + votos
 ==================================================================
 Mensajes-Intendencia.html
