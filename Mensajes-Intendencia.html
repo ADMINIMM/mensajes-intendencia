@@ -1296,6 +1296,25 @@ section[id] { scroll-margin-top: calc(var(--topbar-h) + 12px); }
   <a class="skip-link" href="#catalogo">Saltar al catálogo</a>
   <noscript><p class="noscript-aviso">Esta página necesita JavaScript para mostrar el catálogo de trámites. Actívelo en su navegador y vuelva a cargarla.</p></noscript>
 
+  <!-- ======================= SELECTOR DE PERFILES ======================= -->
+  <div id="perfil-overlay" class="perfil-overlay" hidden>
+    <div class="perfil-overlay-inner">
+      <h2 class="perfil-overlay-title">¿Quién usa esta página?</h2>
+      <div id="perfil-grid" class="perfil-grid" role="listbox" aria-label="Perfiles"></div>
+      <button id="perfil-listo" class="btn btn-primary" type="button" hidden>Listo</button>
+    </div>
+  </div>
+  <div id="perfil-modal" class="perfil-modal" hidden>
+    <div class="perfil-modal-card">
+      <h3 id="perfil-modal-title" class="perfil-modal-title"></h3>
+      <div id="perfil-modal-body" class="perfil-modal-body"></div>
+      <div class="perfil-modal-acts">
+        <button id="perfil-modal-cancel" class="btn-editar" type="button">Cancelar</button>
+        <button id="perfil-modal-ok" class="btn btn-primary" type="button">Aceptar</button>
+      </div>
+    </div>
+  </div>
+
   <!-- ======================= TOPBAR ======================= -->
   <header class="topbar">
     <div class="topbar-inner">
@@ -1615,6 +1634,23 @@ section[id] { scroll-margin-top: calc(var(--topbar-h) + 12px); }
 .error-meta{font-size:.75rem;color:var(--muted-foreground)}
 .error-desc{font-size:.85rem}
 .error-acts{display:flex;gap:8px}
+.perfil-overlay{position:fixed;inset:0;z-index:2000;background:var(--background);display:flex;align-items:center;justify-content:center}
+.perfil-overlay-inner{text-align:center;padding:24px}
+.perfil-overlay-title{font-size:1.6rem;margin-bottom:28px;color:var(--foreground)}
+.perfil-grid{display:flex;gap:26px;flex-wrap:wrap;justify-content:center}
+.perfil-item{display:flex;flex-direction:column;align-items:center;gap:8px;cursor:pointer}
+.perfil-avatar{width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2rem;font-weight:700;color:#fff;position:relative;border:3px solid transparent;transition:.15s}
+.perfil-item.sel .perfil-avatar{border-color:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb, var(--accent) 30%, transparent)}
+.perfil-edit{position:absolute;right:-2px;bottom:-2px;width:26px;height:26px;border-radius:50%;background:var(--card);border:1px solid var(--border);color:var(--foreground);font-size:.8rem;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.perfil-nombre{font-size:.9rem;color:var(--foreground)}
+.perfil-nuevo .perfil-avatar{background:var(--card);border:2px dashed var(--border);color:var(--muted-foreground);font-size:2.2rem}
+.perfil-modal{position:fixed;inset:0;z-index:2100;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center}
+.perfil-modal-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:22px;min-width:300px;max-width:90vw}
+.perfil-modal-title{font-size:1.1rem;margin-bottom:14px;color:var(--foreground)}
+.perfil-modal-body{display:grid;gap:10px}
+.perfil-modal-body input{background:var(--background);border:1px solid var(--border);color:var(--foreground);border-radius:8px;padding:10px;font-size:1rem}
+.perfil-modal-acts{display:flex;gap:10px;justify-content:flex-end;margin-top:16px}
+.perfil-pin-error{color:#e5484d;font-size:.8rem;min-height:1em}
 .perfil-box{display:flex;gap:4px;align-items:center}
 .perfil-box select{background:var(--card);color:var(--foreground);border:1px solid var(--border);border-radius:8px;padding:6px 8px;font-size:.82rem;max-width:120px}
 @media (max-width:640px){.panel-cambios{width:calc(100vw - 36px)}.perfil-box select{max-width:80px}}
@@ -1881,6 +1917,124 @@ function wireErrores() {
     document.getElementById("errores-tramite").value = "";
   });
 }
+// ---- Selector de perfiles + PIN ----
+function pinesGet() { try { const v = JSON.parse(localStorage.getItem("im-pines")); return v && typeof v === "object" ? v : {}; } catch { return {}; } }
+function pinesSetAll(p) { try { localStorage.setItem("im-pines", JSON.stringify(p)); } catch {} }
+function pinesSet(nombre, pin) { const p = pinesGet(); p[nombre] = pin; pinesSetAll(p); }
+function avatarColor(nombre) { let h = 0; for (let i = 0; i < nombre.length; i++) h = (h * 31 + nombre.charCodeAt(i)) >>> 0; return "hsl(" + (h % 360) + ", 55%, 42%)"; }
+function iniciales(nombre) { const p = nombre.trim().split(/\s+/); return (p.length > 1 ? p[0][0] + p[1][0] : nombre.slice(0, 2)).toUpperCase(); }
+let _perfilSel = null;
+function abrirPerfilModal(titulo, campos, onOk) {
+  const modal = document.getElementById("perfil-modal");
+  document.getElementById("perfil-modal-title").textContent = titulo;
+  const body = document.getElementById("perfil-modal-body");
+  body.innerHTML = "";
+  const inputs = {};
+  for (const c of campos) {
+    const lab = document.createElement("label"); lab.className = "field";
+    const sp = document.createElement("span"); sp.className = "field-label"; sp.textContent = c.label;
+    const inp = document.createElement("input");
+    inp.type = c.type || "text";
+    if (c.maxlength) inp.maxLength = c.maxlength;
+    if (c.inputmode) inp.inputMode = c.inputmode;
+    inp.placeholder = c.placeholder || ""; inp.value = c.value || "";
+    lab.appendChild(sp); lab.appendChild(inp); body.appendChild(lab);
+    inputs[c.name] = inp;
+  }
+  const err = document.createElement("div"); err.className = "perfil-pin-error"; body.appendChild(err);
+  modal.hidden = false;
+  const ok = document.getElementById("perfil-modal-ok");
+  const cancel = document.getElementById("perfil-modal-cancel");
+  const close = () => { modal.hidden = true; ok.onclick = null; cancel.onclick = null; };
+  cancel.onclick = close;
+  ok.onclick = () => { if (onOk(inputs, err) !== false) close(); };
+  const first = body.querySelector("input"); if (first) first.focus();
+}
+function pedirPIN(nombre, onDone) {
+  const tiene = pinesGet()[nombre];
+  const titulo = tiene ? ("PIN de " + nombre) : ("Creá el PIN de " + nombre + " (1 a 8 números)");
+  abrirPerfilModal(titulo, [{ name: "pin", label: "PIN", type: "password", inputmode: "numeric", maxlength: 8, placeholder: "1 a 8 números" }], (inputs, err) => {
+    const pin = (inputs.pin.value || "").trim();
+    if (!/^\d{1,8}$/.test(pin)) { err.textContent = "PIN inválido: 1 a 8 números."; return false; }
+    if (tiene) { if (pin !== tiene) { err.textContent = "PIN incorrecto."; return false; } }
+    else { pinesSet(nombre, pin); }
+    onDone(nombre);
+  });
+}
+function activarPerfil(nombre) {
+  try { localStorage.setItem(PERFIL_ACTIVO_KEY, nombre); } catch {}
+  aplicarPrefijo(); buildPerfilUI(); render(); renderCambios();
+  document.getElementById("perfil-overlay").hidden = true;
+  toast("Perfil: " + nombre);
+}
+function nuevoPerfil() {
+  abrirPerfilModal("Nuevo perfil", [
+    { name: "nombre", label: "Nombre", placeholder: "Ej: franco" },
+    { name: "pin", label: "PIN (1 a 8 números)", type: "password", inputmode: "numeric", maxlength: 8 }
+  ], (inputs, err) => {
+    const nombre = (inputs.nombre.value || "").trim();
+    const pin = (inputs.pin.value || "").trim();
+    if (!nombre) { err.textContent = "Poné un nombre."; return false; }
+    if (!/^\d{1,8}$/.test(pin)) { err.textContent = "PIN inválido: 1 a 8 números."; return false; }
+    const lista = listaPerfiles();
+    if (lista.includes(nombre)) { err.textContent = "Ese perfil ya existe."; return false; }
+    lista.push(nombre); guardarListaPerfiles(lista);
+    pinesSet(nombre, pin);
+    activarPerfil(nombre);
+  });
+}
+function editarPerfil(nombre) {
+  abrirPerfilModal("Editar " + nombre, [
+    { name: "nombre", label: "Nombre", value: nombre },
+    { name: "pin", label: "Nuevo PIN (dejar vacío para no cambiar)", type: "password", inputmode: "numeric", maxlength: 8 }
+  ], (inputs, err) => {
+    const nuevo = (inputs.nombre.value || "").trim();
+    const pin = (inputs.pin.value || "").trim();
+    if (!nuevo) { err.textContent = "El nombre no puede quedar vacío."; return false; }
+    if (pin && !/^\d{1,8}$/.test(pin)) { err.textContent = "PIN inválido: 1 a 8 números."; return false; }
+    const pines = pinesGet();
+    let lista = listaPerfiles();
+    const idx = lista.indexOf(nombre);
+    if (idx >= 0) lista[idx] = nuevo;
+    guardarListaPerfiles(lista);
+    if (pines[nombre]) { pines[nuevo] = pines[nombre]; delete pines[nombre]; pinesSetAll(pines); }
+    if (pin) pinesSet(nuevo, pin);
+    if (perfilActivo() === nombre) { try { localStorage.setItem(PERFIL_ACTIVO_KEY, nuevo); } catch {} aplicarPrefijo(); }
+    mostrarSelectorPerfiles(); buildPerfilUI();
+  });
+}
+function mostrarSelectorPerfiles() {
+  const grid = document.getElementById("perfil-grid");
+  const overlay = document.getElementById("perfil-overlay");
+  const listo = document.getElementById("perfil-listo");
+  if (!grid || !overlay) return;
+  grid.innerHTML = ""; _perfilSel = null; listo.hidden = true;
+  for (const nombre of listaPerfiles()) {
+    const item = document.createElement("div");
+    item.className = "perfil-item"; item.setAttribute("role", "option");
+    const av = document.createElement("div"); av.className = "perfil-avatar"; av.style.background = avatarColor(nombre); av.textContent = iniciales(nombre);
+    const edit = document.createElement("button"); edit.className = "perfil-edit"; edit.type = "button"; edit.textContent = "✎"; edit.title = "Editar perfil";
+    edit.addEventListener("click", (e) => { e.stopPropagation(); editarPerfil(nombre); });
+    av.appendChild(edit);
+    const nom = document.createElement("div"); nom.className = "perfil-nombre"; nom.textContent = nombre;
+    item.appendChild(av); item.appendChild(nom);
+    item.addEventListener("click", () => {
+      [...grid.querySelectorAll(".perfil-item")].forEach((x) => x.classList.remove("sel"));
+      item.classList.add("sel"); _perfilSel = nombre; listo.hidden = false;
+    });
+    item.addEventListener("dblclick", () => pedirPIN(nombre, activarPerfil));
+    grid.appendChild(item);
+  }
+  const nuevo = document.createElement("div"); nuevo.className = "perfil-item perfil-nuevo";
+  const nav = document.createElement("div"); nav.className = "perfil-avatar"; nav.textContent = "+";
+  const nnom = document.createElement("div"); nnom.className = "perfil-nombre"; nnom.textContent = "Nuevo perfil";
+  nuevo.appendChild(nav); nuevo.appendChild(nnom);
+  nuevo.addEventListener("click", nuevoPerfil);
+  grid.appendChild(nuevo);
+  listo.onclick = () => { if (_perfilSel) pedirPIN(_perfilSel, activarPerfil); };
+  overlay.hidden = false;
+}
+
 
 function leerLista(key) { const v = LS.get(key, []); return Array.isArray(v) ? v.map(String) : []; }
 function guardarLista(key, lista) { LS.set(key, lista); }
@@ -3727,6 +3881,7 @@ function initApp() {
   renderHistorial();
   abrirDesdeHash();
   window.addEventListener("hashchange", abrirDesdeHash);
+  mostrarSelectorPerfiles();
 }</script>
 <script>"use strict";
 /* ============================================================

@@ -13,6 +13,7 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ### Nuevo
 
+- **Pantalla de selección de perfiles** (estilo streaming): al abrir la página se elige el perfil con avatar circular, lápiz para editar, «Nuevo perfil» y «Listo»; cada perfil tiene **PIN de 1 a 8 números** (se pide al entrar, se crea al crear el perfil). Colores adaptados al tema de la página.
 - **Perfiles con datos independientes**: cada perfil tiene sus propios favoritos, ediciones y votos (clave `im-perfiles` / `im-perfil-activo`, datos bajo prefijo `p:<perfil>`). Se crean, cambian y exportan/importan desde la barra superior. *Por qué:* pedido del usuario; cada perfil conserva su estado.
 - **Registro automático de cambios por perfil**: cada acción (favorito, voto, edición, pregunta, restauración) se guarda con hora; notificación abajo a la derecha y botón «Cambios» abajo a la izquierda con botón «Descartar» 1 a 1. *Por qué:* el usuario quería ver y deshacer lo que hizo el perfil.
 - **Sección «Errores»** (junto a Changelogs): cualquiera registra un error (tipo, trámite, descripción); se guarda en el perfil y puede publicarse en GitHub para revisión. *Por qué:* canal para reportar datos rotos.

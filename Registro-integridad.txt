@@ -5,8 +5,8 @@ Fecha de registro: 2026-12-10 (America/Montevideo)
 REGISTRO v2.3.0 (12/12/2026) — mensajes listos para enviar: principio, agenda propia, filtros y votos
 ==================================================================
 Mensajes-Intendencia.html
-Tamaño: 1425885 bytes (en disco; saltos de línea CRLF)
-SHA-256: 00edfa277cb5b11d337465802a7200040f22ca38df846a9627a53eebf03b68ec
+Tamaño: 1435525 bytes (en disco; saltos de línea CRLF)
+SHA-256: 0bd770f428755be534c47146d2b8994d71ccc879b78e05f5358f82c6d65b365f
 
 Estado previo (v2.2.0) conservado en git: index.html del commit 2baa60a
 (1379612 bytes, SHA-256 1f53df1eef22b93cdc525da5f9dcd939ed56eede195166aa4d49e6c28b5fc1ef).
