@@ -2,6 +2,23 @@ REGISTRO DE INTEGRIDAD — VERSIÓN ESTABLE v2.0.0 (rediseño completo)
 Fecha de registro: 2026-12-10 (America/Montevideo)
 
 ==================================================================
+REGISTRO v2.6.1 (12/12/2026) — dropdown de perfiles pide el PIN
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1447097 bytes (saltos LF; escritura en Python)
+SHA-256: 7be4b30254eb6a5690e32c22c166ff2843403df21e2d7a2b20f64d0ba6820e33
+
+Estado previo (v2.6.0) en git y backup/ (…-pre-pin-dropdown-2026-12-12.html).
+
+Cambio: el handler change de #sel-perfil ya no escribe PERFIL_ACTIVO_KEY
+directo: revierte el select al perfil anterior y llama pedirPIN(destino,
+activarPerfil). Entrada v2.6.1 en CHANGES de la página.
+
+Pruebas: node --check 5 scripts OK; navegador: overlay pide PIN (entró a),
+dropdown→b pide «PIN de b» con revert inmediato, PIN 9999 → «PIN
+incorrecto.» y sigue en a, PIN 2222 → activa b.
+
+==================================================================
 REGISTRO v2.6.0 (12/12/2026) — sync online (Firebase): perfiles cross-device y errores sin cuenta
 ==================================================================
 Mensajes-Intendencia.html / index.html

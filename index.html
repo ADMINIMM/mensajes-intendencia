@@ -1756,8 +1756,13 @@ function buildPerfilUI() {
   if (sel.dataset.wired !== "1") {
     sel.dataset.wired = "1";
     sel.addEventListener("change", () => {
-      try { localStorage.setItem(PERFIL_ACTIVO_KEY, sel.value); } catch {}
-      aplicarPrefijo(); render(); renderCambios();
+      // v2.6.1: el dropdown ya NO salta el PIN: se pide el PIN del
+      // perfil destino y, si se cancela o falla, se vuelve al anterior.
+      const destino = sel.value;
+      const prev = perfilActivo();
+      if (destino === prev) return;
+      sel.value = prev;
+      pedirPIN(destino, activarPerfil);
     });
     const btnNuevo = document.getElementById("btn-perfil-nuevo");
     if (btnNuevo) btnNuevo.addEventListener("click", () => {
@@ -3622,6 +3627,21 @@ function initBuscadorMultas() {
 
 /* ============================ 17. CHANGELOGS ============================ */
 const CHANGES = [
+  {
+
+    version: "v2.6.1",
+
+    fecha: "12/12/2026",
+
+    titulo: "El dropdown de perfiles ya pide el PIN",
+
+    cambios: [
+
+      { tipo: "fix", texto: "Cambiar de perfil desde el dropdown de la barra superior ahora pide el PIN del perfil destino (igual que la pantalla de entrada); si se cancela o el PIN falla, se vuelve al perfil anterior.", porque: "El dropdown era una ruta legacy que saltaba el candado del PIN: se podía cambiar de perfil sin contraseña." },
+    ],
+
+  },
+
   {
 
     version: "v2.6.0",

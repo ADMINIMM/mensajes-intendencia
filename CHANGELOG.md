@@ -7,6 +7,16 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v2.6.1 — 12/12/2026
+
+**El dropdown de perfiles ya pide el PIN**
+
+### Fix
+
+- **Cambiar de perfil desde el dropdown de la barra superior ahora pide el PIN del perfil destino** (igual que la pantalla de entrada); si se cancela o el PIN falla, se vuelve al perfil anterior. *Por qué:* el dropdown era una ruta legacy que saltaba el candado del PIN (se cambiaba de perfil sin contraseña). Verificado en navegador: PIN correcto cambia, PIN malo muestra error y revierte.
+
+---
+
 ## v2.6.0 — 12/12/2026
 
 **Sync online (Firebase): perfiles cross-device y errores sin cuenta**

@@ -5,10 +5,10 @@ Página única autocontenida (`Mensajes-Intendencia.html`), funciona offline en 
 
 - **Repo:** `franco1899/mensajes-intendencia` (público).
 - **Pages:** `https://franco1899.github.io/mensajes-intendencia/` (publica `index.html`).
-- **Estado:** v2.6.0 — `Mensajes-Intendencia.html` 1.446.431 B, SHA-256 `3003f624f99022379ad9d8bbac623e38391e6ea63348ac29ce5cb78fead22f4c`.
+- **Estado:** v2.6.1 — `Mensajes-Intendencia.html` 1.447.097 B, SHA-256 `7be4b30254eb6a5690e32c22c166ff2843403df21e2d7a2b20f64d0ba6820e33`.
 - **Último commit:** v2.5.0 (local, aún sin publicar — pendiente auth). Working tree limpio.
 
-## Qué tiene (v2.6.0)
+## Qué tiene (v2.6.1)
 
 - **112 mensajes en estilo estructurado** (bloques con títulos contextuales: «Qué necesita:», «Costos:», «Dónde:», «Tenga en cuenta:»…), abren con «Referente a su consulta…» y terminan con «Más información». #95 = versión «mensaje 1» aprobada por el usuario.
 - Frase de reserva con la agenda propia en los 74 trámites con turno (3 solo teléfono).
