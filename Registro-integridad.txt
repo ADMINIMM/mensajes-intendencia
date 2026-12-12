@@ -2,6 +2,30 @@ REGISTRO DE INTEGRIDAD — VERSIÓN ESTABLE v2.0.0 (rediseño completo)
 Fecha de registro: 2026-12-10 (America/Montevideo)
 
 ==================================================================
+REGISTRO v2.5.0 (12/12/2026) — mensajes estructurados: bloques con títulos
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1440468 bytes (saltos LF; escritura en Python)
+SHA-256: 0e06066cca7ffae60b7fe7039ceb7583dea019259e54a11dc40591035337cdee
+
+Estado previo (v2.4.0) conservado en git y en backup/
+(Mensajes-Intendencia-pre-estructurado-2026-12-12.html, 1435070 bytes,
+SHA-256 d5c2c1d3e4573b9c1d2e700a303a739f89d7fe10e0a23e19eaef8e6e77d8d8a1).
+
+Cambios: los 112 textos (104 MESSAGES + 8 TRANSVERSALES) reescritos al
+estilo estructurado «mensaje 1» aprobado por el usuario: bloques con
+títulos contextuales terminados en «:», viñetas «- » y líneas en blanco
+entre bloques; #95 = versión «mensaje 1» literal. Entrada v2.5.0 y la
+v2.4.0 que faltaba agregadas al array CHANGES de la página.
+
+Pruebas: validación automática de los 112 textos (principio «Referente a
+su consulta», ≥2 títulos de bloque, «Más información:» final, URLs/montos/
+emails/teléfonos conservados 1 a 1, sin markdown ni \r); node --check en
+los 4 scripts OK; navegador (http://localhost:8791): 116 tarjetas,
+changelog v2.5.0→v2.3.0, copiado, favorito (p:yo:im-fav) y cambios
+p:yo:im-cambios operativos.
+
+==================================================================
 REGISTRO v2.3.0 (12/12/2026) — mensajes listos para enviar: principio, agenda propia, filtros y votos
 ==================================================================
 Mensajes-Intendencia.html

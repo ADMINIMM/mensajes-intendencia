@@ -7,6 +7,21 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v2.5.0 — 12/12/2026
+
+**Mensajes estructurados: bloques con títulos**
+
+### Mejora
+
+- **Los 112 mensajes adoptan el estilo estructurado aprobado** (bloques con títulos contextuales: «Qué necesita:», «Costos:», «Dónde:», «Tenga en cuenta:», etc.), con viñetas y líneas en blanco entre bloques. El trámite de licencias G1/G2 (#95) usa la versión «mensaje 1» aprobada por el usuario. *Por qué:* pedido del usuario; lectura más clara sin perder que cada texto quede listo para copiar y enviar.
+
+### Fix
+
+- **Datos verificados 1 a 1 antes de integrar**: montos, URLs, teléfonos y emails conservados en los 112 textos (validación automática); node --check en los 4 scripts; navegador: tarjetas, copiado, favoritos y perfiles operativos.
+- **Changelog de la página completado**: faltaba la entrada v2.4.0 en la sección «Changelogs» del HTML (existía solo en CHANGELOG.md); agregada junto a la nueva v2.5.0.
+
+---
+
 ## v2.4.0 — 12/12/2026
 
 **Perfiles, cambios automáticos, sección de errores y guía rápida**
