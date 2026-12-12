@@ -2,6 +2,32 @@ REGISTRO DE INTEGRIDAD — VERSIÓN ESTABLE v2.0.0 (rediseño completo)
 Fecha de registro: 2026-12-10 (America/Montevideo)
 
 ==================================================================
+REGISTRO v2.7.0 (12/12/2026) — cifrado en reposo + botón perfil con avatar
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1455008 bytes (saltos LF; escritura en Python)
+SHA-256: 59fefdd13422f69288c93596f6ee42b1f91685d0934c52d698e4f6aa1c65af39
+
+Estado previo (v2.6.1) en git y backup/ (…-pre-pin-dropdown-2026-12-12.html
+es de v2.6.0→v2.6.1; v2.6.1 conservada en git).
+
+Cambios: AES-GCM 256 en reposo con clave PBKDF2(pin, salts determinísticos
+nombre+PIN); LS pasa a MEM (memoria) con persistencia cifrada encadenada;
+PIN hasheado {v,s,k} en im-pines (legacy en claro → upgrade al desbloquear);
+sync con payload cifrado datosC (legacy datos planos aún se bajan);
+dropdown → botón avatar (click abre selector, que pide PIN); renombrar
+mueve datos; cambiar PIN re-cifra (exige perfil activo); migración
+automática de claro→cifrado y normalización de salts.
+
+Pruebas: node --check 5 scripts OK; navegador: (1) perfil nuevo → PIN
+hasheado + envelope en localStorage + MEM legible; (2) recarga bloqueada,
+PIN malo rechaza, PIN bueno desbloquea; (3) migración legacy (PIN y datos
+en claro → hash + envelope); (4) sync A→B: Firestore guarda solo datosC
+(__e/iv/ct), B (sesión nueva, mismo nombre+PIN) descifra fav ['9','12'];
+avatar con iniciales/nombre y click abre overlay. Docs de prueba borrados
+(p_3f6ced29 y basura [object Object] → 404).
+
+==================================================================
 REGISTRO v2.6.1 (12/12/2026) — dropdown de perfiles pide el PIN
 ==================================================================
 Mensajes-Intendencia.html / index.html

@@ -5,14 +5,16 @@ Página única autocontenida (`Mensajes-Intendencia.html`), funciona offline en 
 
 - **Repo:** `franco1899/mensajes-intendencia` (público).
 - **Pages:** `https://franco1899.github.io/mensajes-intendencia/` (publica `index.html`).
-- **Estado:** v2.6.1 — `Mensajes-Intendencia.html` 1.447.097 B, SHA-256 `7be4b30254eb6a5690e32c22c166ff2843403df21e2d7a2b20f64d0ba6820e33`.
+- **Estado:** v2.7.0 — `Mensajes-Intendencia.html` 1.455.008 B, SHA-256 `59fefdd13422f69288c93596f6ee42b1f91685d0934c52d698e4f6aa1c65af39`.
 - **Último commit:** v2.5.0 (local, aún sin publicar — pendiente auth). Working tree limpio.
 
-## Qué tiene (v2.6.1)
+## Qué tiene (v2.7.0)
 
 - **112 mensajes en estilo estructurado** (bloques con títulos contextuales: «Qué necesita:», «Costos:», «Dónde:», «Tenga en cuenta:»…), abren con «Referente a su consulta…» y terminan con «Más información». #95 = versión «mensaje 1» aprobada por el usuario.
 - Frase de reserva con la agenda propia en los 74 trámites con turno (3 solo teléfono).
 - **Sync online (Firebase Firestore)**: perfiles cross-device (mismo nombre+PIN → mismo doc; pull al activar, push con debounce) y errores que se envían solos para revisión (sin cuenta GitHub). Offline: si no hay internet, todo queda en localStorage.
+- **Protección en reposo (v2.7.0)**: datos del perfil cifrados AES-GCM 256 (clave derivada del PIN, PBKDF2), PIN hasheado, sync cifrada en Firestore; localStorage solo guarda ciphertext.
+- **Botón de perfil con avatar** en la barra superior (click → pantalla de perfiles, pide PIN del destino).
 - **Perfiles** con favoritos/ediciones/votos/cambios independientes + **PIN de 1–8 números**; pantalla de selección tipo streaming (avatar, ✎ editar, «Nuevo perfil», «Listo»), overlay opaco que cubre todo al abrir.
 - **Cambios automáticos por perfil**: notificación abajo a la derecha + botón «Cambios» abajo a la izquierda con «Descartar» 1 a 1.
 - **Sección «Errores»** (junto a Changelogs): formulario que guarda en el perfil y «Publicar en GitHub» (issue precargado).

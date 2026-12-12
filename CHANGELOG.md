@@ -7,6 +7,30 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v2.7.0 — 12/12/2026
+
+**Protección real: cifrado en reposo + botón de perfil con avatar**
+
+### Nuevo
+
+- **Cifrado en reposo**: los datos del perfil se guardan cifrados (AES-GCM 256, clave derivada del PIN con PBKDF2 100.000 iteraciones y salts determinísticos de nombre+PIN); el localStorage queda solo con ciphertext y los valores claros viven en memoria mientras el perfil está desbloqueado. El PIN se guarda **hasheado**, nunca en claro. *Por qué:* el candado blando dejaba los datos legibles para quien tuviera acceso al dispositivo.
+- **Sync cifrada**: el snapshot que sube a Firestore va cifrado (`datosC`); al bajar se descifra con la clave del PIN (los documentos viejos en claro aún se bajan por compatibilidad y se re-suben cifrados). *Por qué:* que el sync no exponga datos en la base.
+- **Botón de perfil con avatar** reemplaza al dropdown de la barra superior (iniciales + color del perfil); el click abre la pantalla de perfiles, que pide el PIN del destino. *Por qué:* pedido del usuario (fuera la flecha fea).
+
+### Cambio
+
+- Renombrar un perfil ahora **mueve sus datos** del prefijo viejo al nuevo; cambiar el PIN **re-cifra** todo y exige estar dentro del perfil.
+
+### Fix
+
+- **Migración automática** al desbloquear: datos y PIN en claro se cifran/hashean; salts aleatorios de versiones intermedias se normalizan a determinísticos re-cifrandose. Sin `crypto.subtle` (navegador muy viejo) la página sigue funcionando en modo legacy plano.
+
+### Verificado
+
+- node --check 5 scripts; navegador: perfil nuevo (PIN hasheado, envelope en localStorage), recarga bloqueada → PIN malo rechaza → PIN bueno desbloquea; migración legacy; sync A→B cifrada (B descifra con mismo nombre+PIN); Firestore solo guarda `datosC`; docs de prueba borrados.
+
+---
+
 ## v2.6.1 — 12/12/2026
 
 **El dropdown de perfiles ya pide el PIN**
