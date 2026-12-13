@@ -1815,6 +1815,7 @@ function registrarCambio(tipo, detalle, payload) {
   const lista = LS.get("im-cambios", []);
   lista.unshift({ tipo, detalle, payload: payload || null, ts: Date.now() });
   LS.set("im-cambios", lista);
+  fbLogCambio(tipo, detalle); // v2.9.0: log global en la nube
   toast(detalle);
 }
 function toast(msg) {
@@ -4366,6 +4367,19 @@ function fbSnapshots() {
   datos["im-edits"] = edits;
   return datos;
 }
+// v2.9.0: log global en claro — cada cambio de cualquier perfil se sube
+// (canal de revisión general; solo el registro, no los datos del perfil).
+function fbLogCambio(tipo, detalle) {
+  if (!window_FB) return;
+  try {
+    window_FB.addDoc(window_FB.collection(window_FB.db, "global_log"), {
+      ts: Date.now(),
+      perfil: perfilActivo(),
+      tipo: tipo,
+      detalle: detalle,
+    }).catch(() => {});
+  } catch {}
+}
 async function fbPull() {
   if (!window_FB) { _fbPullPendiente = true; return; }
   try {
@@ -4436,7 +4450,7 @@ function fbReportarError(tipo, tramite, desc) {
       const appMod = await import("https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js");
       const fsMod = await import("https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js");
       const app = appMod.initializeApp({ apiKey: FB_API_KEY, projectId: "mensajes-intendencia" });
-      window_FB = { db: fsMod.getFirestore(app), doc: fsMod.doc, getDoc: fsMod.getDoc, setDoc: fsMod.setDoc };
+      window_FB = { db: fsMod.getFirestore(app), doc: fsMod.doc, getDoc: fsMod.getDoc, setDoc: fsMod.setDoc, addDoc: fsMod.addDoc, collection: fsMod.collection };
       if (_fbPullPendiente) { _fbPullPendiente = false; fbPull(); }
     } catch { window_FB = null; /* offline: sin sync */ }
   })();

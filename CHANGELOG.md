@@ -7,6 +7,25 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v2.9.0 — 12/12/2026
+
+**Log global de cambios (revisión general sin PIN)**
+
+### Nuevo
+
+- **Colección `global_log`**: cada cambio que hace cualquier perfil (fav, voto, edición, eliminación, orden, depto, error) se sube en claro con `{ts, perfil, tipo, detalle}`. Reglas: create desde la página, read para revisión (el asistente puede ver el historial general de todos los perfiles sin necesidad de los PIN). *Por qué:* pedido del usuario — que se pueda ver el historial general, no el de cada perfil.
+- Los **datos de cada perfil** (favoritos, ediciones, votos) siguen cifrados por perfil; solo el *registro de cambios* es el canal de revisión general.
+
+### Fix
+
+- **`window_FB` no exponía `addDoc`/`collection`**: el log global y los errores públicos nunca se enviaban (fallsilencioso). Corregido; ahora ambos sí llegan a Firestore.
+
+### Verificado
+
+- node --check 5 scripts; navegador: fav → documento en `global_log` leído por REST sin PIN (`{tipo:'fav', detalle:'Favorito agregado: Rebaje de cordón', perfil:'yo'}`); reglas desplegadas (global_log create/read).
+
+---
+
 ## v2.8.0 — 12/12/2026
 
 **Cambios completos en la nube + UI más profesional**

@@ -2,6 +2,22 @@ REGISTRO DE INTEGRIDAD — VERSIÓN ESTABLE v2.0.0 (rediseño completo)
 Fecha de registro: 2026-12-10 (America/Montevideo)
 
 ==================================================================
+REGISTRO v2.9.0 (12/12/2026) — log global de cambios
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1438545 bytes (saltos LF)
+SHA-256: 67d4e7088d26d090024f5a1bb9ae047944c6cdc468047c042d0f311ce6f5aba3
+
+Cambios: fbLogCambio sube {ts,perfil,tipo,detalle} a global_log en cada
+registrarCambio; reglas global_log create/read; fix window_FB (faltaban
+addDoc/collection → log y errores no se enviaban). Datos por perfil
+siguen cifrados; el log es el canal de revisión general (sin PIN).
+
+Pruebas: node --check; navegador: fav → doc en global_log leído por REST
+sin PIN. Repo: ADMINIMM/mensajes-intendencia; Pages
+https://adminimm.github.io/mensajes-intendencia.
+
+==================================================================
 REGISTRO v2.8.0 (12/12/2026) — cambios completos en nube + UI profesional
 ==================================================================
 Mensajes-Intendencia.html / index.html
