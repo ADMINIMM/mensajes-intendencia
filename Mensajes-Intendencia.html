@@ -4341,6 +4341,7 @@ let window_FB = null;
 let _fbPullPendiente = false;
 let _fbPushTimer = null;
 let _fbMerging = false;
+let _fbUnlisten = null;
 
 function fbDocId(nombre, pin) {
   let h = 0x811c9dc5;
@@ -4365,48 +4366,67 @@ function fbSnapshots() {
     } catch {}
   }
   datos["im-edits"] = edits;
+  datos["lista"] = listaPerfiles(); // v3.0.0: sincronizar nombres de perfiles (renombres/adds)
   return datos;
 }
-// v2.9.0: log global en claro — cada cambio de cualquier perfil se sube
-// (canal de revisión general; solo el registro, no los datos del perfil).
 function fbLogCambio(tipo, detalle) {
   if (!window_FB) return;
   try {
     window_FB.addDoc(window_FB.collection(window_FB.db, "global_log"), {
-      ts: Date.now(),
-      perfil: perfilActivo(),
-      tipo: tipo,
-      detalle: detalle,
+      ts: Date.now(), perfil: perfilActivo(), tipo: tipo, detalle: detalle,
     }).catch(() => {});
   } catch {}
+}
+// v3.0.0: aplica datos remotos (descifra + mergea datos y lista de nombres)
+async function fbAplicarRemoto(remoto) {
+  if (!remoto) return false;
+  const localTs = LS.get("im-sync-ts", 0);
+  if ((remoto.actualizado || 0) <= localTs) return false;
+  let datos = null;
+  if (remoto.datosC) {
+    if (!CRYPTO_OK || !KEY_PERFIL) return false;
+    try { datos = await descifrar(remoto.datosC); } catch { return false; }
+  } else if (remoto.datos) datos = remoto.datos;
+  if (!datos) return false;
+  _fbMerging = true;
+  for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-faqs", "im-depto-msgs", "im-cambios", "im-errores"]) {
+    if (datos[k] !== null && datos[k] !== undefined) LS.set(k, datos[k]);
+  }
+  for (const id of Object.keys(datos["im-edits"] || {})) LS.set("im-edit-" + id, datos["im-edits"][id]);
+  // merge de lista de nombres (union, dedup) -> renombres y adds se propagan
+  if (Array.isArray(datos["lista"])) {
+    const local = listaPerfiles();
+    const union = local.slice();
+    for (const n of datos["lista"]) if (!union.includes(n)) union.push(n);
+    guardarListaPerfiles(union);
+  }
+  LS.set("im-sync-ts", remoto.actualizado);
+  _fbMerging = false;
+  render();
+  return true;
 }
 async function fbPull() {
   if (!window_FB) { _fbPullPendiente = true; return; }
   try {
     const did = window.FB_DOCID;
     if (!did) return;
-    const ref = window_FB.doc(window_FB.db, "perfiles", did);
-    const snap = await window_FB.getDoc(ref);
+    const snap = await window_FB.getDoc(window_FB.doc(window_FB.db, "perfiles", did));
     if (!snap.exists()) return;
-    const remoto = snap.data() || {};
-    const localTs = LS.get("im-sync-ts", 0);
-    if ((remoto.actualizado || 0) <= localTs) return;
-    let datos = null;
-    if (remoto.datosC) {
-      if (!CRYPTO_OK || !KEY_PERFIL) return;
-      try { datos = await descifrar(remoto.datosC); } catch { return; }
-    } else if (remoto.datos) datos = remoto.datos;
-    if (!datos) return;
-    _fbMerging = true;
-    for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-faqs", "im-depto-msgs", "im-cambios", "im-errores"]) {
-      if (datos[k] !== null && datos[k] !== undefined) LS.set(k, datos[k]);
-    }
-    for (const id of Object.keys(datos["im-edits"] || {})) LS.set("im-edit-" + id, datos["im-edits"][id]);
-    LS.set("im-sync-ts", remoto.actualizado);
-    _fbMerging = false;
-    render();
-    toast("Perfil sincronizado desde otro dispositivo");
+    if (await fbAplicarRemoto(snap.data())) toast("Perfil sincronizado desde otro dispositivo");
   } catch { /* offline: queda local */ }
+}
+// v3.0.0: listener en tiempo real del perfil activo
+function fbListen() {
+  if (!window_FB || !window_FB.onSnapshot) return;
+  const did = window.FB_DOCID;
+  if (!did) return;
+  if (_fbUnlisten) { try { _fbUnlisten(); } catch {} _fbUnlisten = null; }
+  try {
+    _fbUnlisten = window_FB.onSnapshot(window_FB.doc(window_FB.db, "perfiles", did), (snap) => {
+      if (!snap.exists()) return;
+      fbAplicarRemoto(snap.data()).then((aplicado) => { if (aplicado) toast("Actualizado en tiempo real"); });
+    }, () => {});
+  } catch { /* offline */ }
 }
 function fbProgramarPush() {
   if (!window_FB || _fbMerging) return;
@@ -4422,7 +4442,7 @@ async function fbPush() {
     const ts = Date.now();
     const snap = fbSnapshots();
     const payload = { nombre: nombre, actualizado: ts };
-    if (CRYPTO_OK && KEY_PERFIL) payload.datosC = await cifrar(snap); // v2.7.0: sync cifrado
+    if (CRYPTO_OK && KEY_PERFIL) payload.datosC = await cifrar(snap);
     else payload.datos = snap;
     await window_FB.setDoc(window_FB.doc(window_FB.db, "perfiles", did), payload);
     LS.set("im-sync-ts", ts);
@@ -4442,16 +4462,16 @@ function fbReportarError(tipo, tramite, desc) {
   const _set = LS.set;
   LS.set = function (k, v) { _set(k, v); if (k !== "im-sync-ts") fbProgramarPush(); };
   const _act = activarPerfil;
-  activarPerfil = function (n) { _act(n); fbPull(); };
+  activarPerfil = function (n) { _act(n); fbPull(); fbListen(); };
   const _re = registrarError;
   registrarError = function (t, tr, d) { _re(t, tr, d); fbReportarError(t, tr, d); };
   (async () => {
     try {
       const appMod = await import("https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js");
       const fsMod = await import("https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js");
-      const app = appMod.initializeApp({ apiKey: FB_API_KEY, projectId: "mensajes-intendencia" });
-      window_FB = { db: fsMod.getFirestore(app), doc: fsMod.doc, getDoc: fsMod.getDoc, setDoc: fsMod.setDoc, addDoc: fsMod.addDoc, collection: fsMod.collection };
-      if (_fbPullPendiente) { _fbPullPendiente = false; fbPull(); }
+      const app = appMod.initializeApp({ apiKey: "***", projectId: "mensajes-intendencia" });
+      window_FB = { db: fsMod.getFirestore(app), doc: fsMod.doc, getDoc: fsMod.getDoc, setDoc: fsMod.setDoc, addDoc: fsMod.addDoc, collection: fsMod.collection, onSnapshot: fsMod.onSnapshot };
+      if (_fbPullPendiente) { _fbPullPendiente = false; fbPull(); fbListen(); }
     } catch { window_FB = null; /* offline: sin sync */ }
   })();
 })();
