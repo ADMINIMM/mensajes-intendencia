@@ -1814,6 +1814,7 @@ const LS = {
 function registrarCambio(tipo, detalle, payload) {
   const lista = LS.get("im-cambios", []);
   lista.unshift({ tipo, detalle, payload: payload || null, ts: Date.now() });
+  if (lista.length > 200) lista.length = 200; // tope anti-crecimiento
   LS.set("im-cambios", lista);
   fbLogCambio(tipo, detalle); // v2.9.0: log global en la nube
   toast(detalle);
@@ -4488,6 +4489,7 @@ function fbReportarError(tipo, tramite, desc) {
   activarPerfil = function (n) { _act(n); fbPull(); fbListen(); fbPullLista(); };
   const _re = registrarError;
   registrarError = function (t, tr, d) { _re(t, tr, d); fbReportarError(t, tr, d); };
+  window.addEventListener("beforeunload", () => { if (_fbPushTimer) { clearTimeout(_fbPushTimer); try { fbPush(); } catch {} } });
   (async () => {
     try {
       const appMod = await import("https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js");
