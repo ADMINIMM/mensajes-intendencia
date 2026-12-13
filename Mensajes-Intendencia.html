@@ -4459,11 +4459,11 @@ async function fbPullLista() {
   try {
     const snap = await window_FB.getDoc(window_FB.doc(window_FB.db, "lista", "global"));
     if (!snap.exists()) return;
-    const remote = (snap.data() || {}).nombres || [];
-    const local = listaPerfiles();
-    const union = local.slice();
-    for (const n of remote) if (!union.includes(n)) union.push(n);
-    guardarListaPerfiles(union);
+    const data = snap.data() || {};
+    const remoteTs = data.actualizado || 0;
+    if (remoteTs <= LS.get("lista-ts", 0)) return; // LWW: solo si el remoto es más nuevo
+    guardarListaPerfiles(data.nombres || []); // REPLACE (no union) -> renombres no duplican
+    LS.set("lista-ts", remoteTs);
     if (typeof renderPerfilGrid === "function") renderPerfilGrid();
   } catch {}
 }
