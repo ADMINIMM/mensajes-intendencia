@@ -4448,6 +4448,25 @@ async function fbPush() {
     LS.set("im-sync-ts", ts);
   } catch { /* offline: se reintenta en el próximo cambio */ }
 }
+function fbSyncLista() {
+  if (!window_FB) return;
+  try {
+    window_FB.setDoc(window_FB.doc(window_FB.db, "lista", "global"), { nombres: listaPerfiles(), actualizado: Date.now() }).catch(() => {});
+  } catch {}
+}
+async function fbPullLista() {
+  if (!window_FB) return;
+  try {
+    const snap = await window_FB.getDoc(window_FB.doc(window_FB.db, "lista", "global"));
+    if (!snap.exists()) return;
+    const remote = (snap.data() || {}).nombres || [];
+    const local = listaPerfiles();
+    const union = local.slice();
+    for (const n of remote) if (!union.includes(n)) union.push(n);
+    guardarListaPerfiles(union);
+    if (typeof renderPerfilGrid === "function") renderPerfilGrid();
+  } catch {}
+}
 function fbReportarError(tipo, tramite, desc) {
   if (!window_FB) return;
   try {
@@ -4461,8 +4480,10 @@ function fbReportarError(tipo, tramite, desc) {
 (function fbWiring() {
   const _set = LS.set;
   LS.set = function (k, v) { _set(k, v); if (k !== "im-sync-ts") fbProgramarPush(); };
+  const _glp = guardarListaPerfiles;
+  guardarListaPerfiles = function (l) { _glp(l); fbSyncLista(); };
   const _act = activarPerfil;
-  activarPerfil = function (n) { _act(n); fbPull(); fbListen(); };
+  activarPerfil = function (n) { _act(n); fbPull(); fbListen(); fbPullLista(); };
   const _re = registrarError;
   registrarError = function (t, tr, d) { _re(t, tr, d); fbReportarError(t, tr, d); };
   (async () => {
@@ -4471,7 +4492,7 @@ function fbReportarError(tipo, tramite, desc) {
       const fsMod = await import("https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js");
       const app = appMod.initializeApp({ apiKey: "***", projectId: "mensajes-intendencia" });
       window_FB = { db: fsMod.getFirestore(app), doc: fsMod.doc, getDoc: fsMod.getDoc, setDoc: fsMod.setDoc, addDoc: fsMod.addDoc, collection: fsMod.collection, onSnapshot: fsMod.onSnapshot };
-      if (_fbPullPendiente) { _fbPullPendiente = false; fbPull(); fbListen(); }
+      fbPullLista(); if (_fbPullPendiente) { _fbPullPendiente = false; fbPull(); fbListen(); }
     } catch { window_FB = null; /* offline: sin sync */ }
   })();
 })();
