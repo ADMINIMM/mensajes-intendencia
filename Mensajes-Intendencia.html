@@ -1324,6 +1324,20 @@ section[id] { scroll-margin-top: calc(var(--topbar-h) + 12px); }
 .perfil-avatar{box-shadow:0 2px 8px rgba(0,0,0,.15)}
 .topbar{box-shadow:0 1px 6px rgba(0,0,0,.08)}
 
+
+/* === v3.1.1: icono más prolijo === */
+.perfil-modal-card{max-width:420px}
+.icono-preview{width:72px;height:72px;border-radius:50%;overflow:hidden;border:2px solid var(--border);display:flex;align-items:center;justify-content:center;background:var(--surface)}
+.icono-preview img{width:100%;height:100%;object-fit:cover}
+.icono-preview .glyph{color:#fff;font-size:1.6rem;font-weight:700}
+.icono-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin-top:10px;max-height:240px;overflow-y:auto}
+.icono-grid button{width:100%;aspect-ratio:1;border-radius:50%;border:1px solid var(--border);background:var(--surface);cursor:pointer;padding:6px;display:flex;align-items:center;justify-content:center}
+.icono-grid button:hover{border-color:var(--accent)}
+.icono-grid button.sel{border:2px solid var(--accent);box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 40%,transparent)}
+.icono-grid button svg{width:100%;height:100%}
+.btn-archivo{background:linear-gradient(135deg,var(--accent),color-mix(in srgb,var(--accent) 70%,#000));color:#fff;border:none;border-radius:10px;padding:.6rem 1rem;font-weight:600;cursor:pointer}
+.icono-color{display:flex;align-items:center;gap:8px;margin-top:10px}
+
 </style><body id="top">
 
   <a class="skip-link" href="#catalogo">Saltar al catálogo</a>
@@ -2116,6 +2130,7 @@ function activarPerfil(nombre) {
   aplicarPrefijo(); buildPerfilUI(); render(); renderCambios();
   document.getElementById("perfil-overlay").hidden = true;
   toast("Perfil: " + nombre);
+  try { localStorage.setItem("sesion-ts", String(Date.now())); } catch {} // v3.1.1: sesión persistente
 }
 function nuevoPerfil() {
   abrirPerfilModal("Nuevo perfil", [
@@ -2182,6 +2197,8 @@ const PRESET_LOGOS_EXTRA = [
 ];
 PRESET_LOGOS.push(...PRESET_LOGOS_EXTRA);
 function logoDataURL(svg) { return "data:image/svg+xml;utf8," + svg; }
+function setAvatar(nombre, dataURL) { try { localStorage.setItem("p:" + nombre + ":im-avatar", dataURL); } catch {} }
+function avatarDe(nombre) { try { return localStorage.getItem("p:" + nombre + ":im-avatar"); } catch { return null; } }
 
 function editarPerfil(nombre) {
   abrirPerfilModal("Editar " + nombre, [
@@ -2196,7 +2213,7 @@ function editarPerfil(nombre) {
     if (pin && CRYPTO_OK && !(KEY_PERFIL && perfilActivo() === nombre)) { err.textContent = "Para cambiar el PIN, entrá a ese perfil primero."; return false; }
     const file = inputs.icono && inputs.icono.files && inputs.icono.files[0];
     if (file) {
-      try { const dataURL = await new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = rej; r.readAsDataURL(file); }); LS.set("im-avatar", dataURL); }
+      try { const dataURL = await new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = rej; r.readAsDataURL(file); }); setAvatar(nuevo, dataURL); }
       catch { err.textContent = "No se pudo leer la imagen."; return false; }
     }
     const pines = pinesGet();
@@ -2222,25 +2239,33 @@ function editarPerfil(nombre) {
     if (perfilActivo() === nombre) { try { localStorage.setItem(PERFIL_ACTIVO_KEY, nuevo); } catch {} aplicarPrefijo(); }
     mostrarSelectorPerfiles(); buildPerfilUI();
   });
-  // v3.1.0: sección de icono (preview + logos predefinidos) en el modal
+  // v3.1.1: sección de icono — botón "Cambiar icono" abre picker (4 filas) + color + preview
   const _body = document.getElementById("perfil-modal-body");
   if (_body) {
     const sec = document.createElement("div"); sec.className = "field"; sec.style.marginTop = "6px";
-    const cur = LS.get("im-avatar", null);
-    const prev = document.createElement("div");
-    prev.style.cssText = "width:64px;height:64px;border-radius:50%;overflow:hidden;border:2px solid var(--border);display:flex;align-items:center;justify-content:center;background:var(--surface);font-weight:700";
-    const setPrev = (src) => { prev.innerHTML = ""; if (src) { const im = document.createElement("img"); im.src = src; im.style.cssText = "width:100%;height:100%;object-fit:cover"; prev.appendChild(im); } else prev.textContent = iniciales(nombre); };
-    setPrev(cur && typeof cur === "string" && cur.indexOf("data:") === 0 ? cur : null);
+    const cur = avatarDe(nombre);
+    const prev = document.createElement("div"); prev.className = "icono-preview";
+    const setPrev = (src) => { prev.innerHTML = ""; if (src && src.indexOf("data:") === 0) { const im = document.createElement("img"); im.src = src; prev.appendChild(im); } else { const g = document.createElement("span"); g.className = "glyph"; g.textContent = iniciales(nombre); prev.appendChild(g); } };
+    setPrev(cur);
     sec.appendChild(prev);
-    const row = document.createElement("div"); row.style.cssText = "display:flex;gap:8px;flex-wrap:wrap;margin-top:8px";
+    const abrir = document.createElement("button"); abrir.type = "button"; abrir.className = "btn-archivo"; abrir.textContent = "Cambiar icono"; abrir.style.marginTop = "10px";
+    const grid = document.createElement("div"); grid.className = "icono-grid"; grid.style.display = "none";
+    const colorRow = document.createElement("div"); colorRow.className = "icono-color"; colorRow.style.display = "none";
+    const colorLbl = document.createElement("span"); colorLbl.textContent = "Color:"; colorRow.appendChild(colorLbl);
+    const colorInp = document.createElement("input"); colorInp.type = "color"; colorInp.value = "#3182ce";
+    colorInp.oninput = () => { const sel = grid.querySelector("button.sel"); if (sel) { const svg = sel.querySelector("svg"); if (svg) { svg.querySelectorAll("path,circle,rect").forEach(el => el.setAttribute("fill", colorInp.value)); } } };
+    colorRow.appendChild(colorInp);
     for (const lg of PRESET_LOGOS) {
-      const b = document.createElement("button"); b.type = "button"; b.title = lg.id;
-      b.style.cssText = "width:40px;height:40px;border-radius:50%;border:1px solid var(--border);background:var(--surface);cursor:pointer;padding:5px";
-      b.innerHTML = lg.svg;
-      b.onclick = () => { LS.set("im-avatar", logoDataURL(lg.svg)); setPrev(logoDataURL(lg.svg)); };
-      row.appendChild(b);
+      const b = document.createElement("button"); b.type = "button"; b.title = lg.id; b.innerHTML = lg.svg;
+      if (cur === logoDataURL(lg.svg)) b.classList.add("sel");
+      b.onclick = () => { setAvatar(nombre, logoDataURL(lg.svg)); setPrev(logoDataURL(lg.svg)); grid.querySelectorAll("button").forEach(x => x.classList.remove("sel")); b.classList.add("sel"); };
+      grid.appendChild(b);
     }
-    sec.appendChild(row);
+    abrir.onclick = () => { const on = grid.style.display !== "none"; grid.style.display = on ? "none" : "grid"; colorRow.style.display = on ? "none" : "flex"; };
+    sec.appendChild(abrir); sec.appendChild(grid); sec.appendChild(colorRow);
+    // botón de archivo más prolijo (reemplaza el input feo)
+    const fileInp = _body.querySelector('input[type="file"]');
+    if (fileInp) { const lbl = document.createElement("label"); lbl.className = "btn-archivo"; lbl.textContent = "Subir imagen"; lbl.style.marginTop = "8px"; lbl.style.display = "inline-block"; fileInp.style.display = "none"; fileInp.parentNode.insertBefore(lbl, fileInp); lbl.appendChild(fileInp); }
     _body.appendChild(sec);
   }
 }
@@ -2254,7 +2279,7 @@ function mostrarSelectorPerfiles() {
     const item = document.createElement("div");
     item.className = "perfil-item"; item.setAttribute("role", "option");
     const av = document.createElement("div"); av.className = "perfil-avatar"; av.style.background = avatarColor(nombre);
-    const _av = LS.get("im-avatar", null);
+    const _av = avatarDe(nombre);
     if (_av && typeof _av === "string" && _av.indexOf("data:") === 0) { const im = document.createElement("img"); im.src = _av; im.alt = nombre; im.style.width = "100%"; im.style.height = "100%"; im.style.objectFit = "cover"; im.style.borderRadius = "inherit"; av.appendChild(im); }
     else av.textContent = iniciales(nombre);
     const edit = document.createElement("button"); edit.className = "perfil-edit"; edit.type = "button"; edit.textContent = "✎"; edit.title = "Editar perfil";
@@ -3936,6 +3961,14 @@ function initApp() {
   renderHistorial();
   abrirDesdeHash();
   window.addEventListener("hashchange", abrirDesdeHash);
+  // v3.1.1: sesión persistente — si vigente (TTL 30 min), reentrar directo sin overlay
+  try {
+    const ts = parseInt(localStorage.getItem("sesion-ts") || "0", 10);
+    if (ts && (Date.now() - ts) < 30 * 60 * 1000) {
+      const p = perfilActivo();
+      if (p && listaPerfiles().includes(p)) { activarPerfil(p); return; }
+    }
+  } catch {}
   mostrarSelectorPerfiles();
 }</script>
 <script>"use strict";
@@ -4448,7 +4481,7 @@ function fbDocId(nombre, pin) {
 }
 function fbSnapshots() {
   const datos = {};
-  for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-faqs", "im-depto-msgs", "im-cambios", "im-errores", "im-avatar"]) datos[k] = LS.get(k, null);
+  for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-faqs", "im-depto-msgs", "im-cambios", "im-errores"]) datos[k] = LS.get(k, null);
   const edits = {};
   if (CRYPTO_OK) {
     for (const k of Object.keys(MEM)) if (k.indexOf("im-edit-") === 0) edits[k.slice(8)] = MEM[k];
@@ -4486,7 +4519,7 @@ async function fbAplicarRemoto(remoto) {
   } else if (remoto.datos) datos = remoto.datos;
   if (!datos) return false;
   _fbMerging = true;
-  for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-faqs", "im-depto-msgs", "im-cambios", "im-errores", "im-avatar"]) {
+  for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-faqs", "im-depto-msgs", "im-cambios", "im-errores"]) {
     if (datos[k] !== null && datos[k] !== undefined) LS.set(k, datos[k]);
   }
   for (const id of Object.keys(datos["im-edits"] || {})) LS.set("im-edit-" + id, datos["im-edits"][id]);
