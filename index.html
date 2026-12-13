@@ -1345,7 +1345,7 @@ section[id] { scroll-margin-top: calc(var(--topbar-h) + 12px); }
 
       <div class="topbar-actions">
         <div class="perfil-box" role="group" aria-label="Perfil activo">
-          <button id="btn-perfil-avatar" class="perfil-avatar-btn" type="button" title="Cambiar de perfil (pide el PIN del destino)">
+          <button id="btn-perfil-avatar" class="perfil-avatar-btn" type="button" title="Cambiar de perfil (pide la contraseña del destino)">
             <span class="pab-av" aria-hidden="true"></span><span class="pab-nom"></span>
           </button>
         </div>
@@ -2068,10 +2068,10 @@ function abrirPerfilModal(titulo, campos, onOk) {
 }
 function pedirPIN(nombre, onDone) {
   const tiene = pinesGet()[nombre];
-  const titulo = tiene ? ("PIN de " + nombre) : ("Creá el PIN de " + nombre + " (1 a 8 números)");
-  abrirPerfilModal(titulo, [{ name: "pin", label: "PIN", type: "password", inputmode: "numeric", maxlength: 8, placeholder: "1 a 8 números" }], async (inputs, err) => {
+  const titulo = tiene ? ("Contraseña de " + nombre) : ("Creá la contraseña de " + nombre);
+  abrirPerfilModal(titulo, [{ name: "pin", label: "Contraseña", type: "password", placeholder: "cualquier contraseña" }], async (inputs, err) => {
     const pin = (inputs.pin.value || "").trim();
-    if (!/^\d{1,8}$/.test(pin)) { err.textContent = "PIN inválido: 1 a 8 números."; return false; }
+    if (!pin) { err.textContent = "Contraseña inválida."; return false; }
     if (!CRYPTO_OK) {
       if (tiene && typeof tiene === "string" && pin !== tiene) { err.textContent = "PIN incorrecto."; return false; }
       if (!tiene || typeof tiene !== "string") pinesSet(nombre, pin);
@@ -2101,12 +2101,12 @@ function activarPerfil(nombre) {
 function nuevoPerfil() {
   abrirPerfilModal("Nuevo perfil", [
     { name: "nombre", label: "Nombre", placeholder: "Ej: franco" },
-    { name: "pin", label: "PIN (1 a 8 números)", type: "password", inputmode: "numeric", maxlength: 8 }
+    { name: "pin", label: "Contraseña", type: "password", placeholder: "cualquier contraseña" }
   ], (inputs, err) => {
     const nombre = (inputs.nombre.value || "").trim();
     const pin = (inputs.pin.value || "").trim();
     if (!nombre) { err.textContent = "Poné un nombre."; return false; }
-    if (!/^\d{1,8}$/.test(pin)) { err.textContent = "PIN inválido: 1 a 8 números."; return false; }
+    if (!pin) { err.textContent = "Contraseña inválida."; return false; }
     const lista = listaPerfiles();
     if (lista.includes(nombre)) { err.textContent = "Ese perfil ya existe."; return false; }
     lista.push(nombre); guardarListaPerfiles(lista);
@@ -2120,12 +2120,12 @@ function nuevoPerfil() {
 function editarPerfil(nombre) {
   abrirPerfilModal("Editar " + nombre, [
     { name: "nombre", label: "Nombre", value: nombre },
-    { name: "pin", label: "Nuevo PIN (dejar vacío para no cambiar)", type: "password", inputmode: "numeric", maxlength: 8 }
+    { name: "pin", label: "Nueva contraseña (dejar vacío para no cambiar)", type: "password" }
   ], async (inputs, err) => {
     const nuevo = (inputs.nombre.value || "").trim();
     const pin = (inputs.pin.value || "").trim();
     if (!nuevo) { err.textContent = "El nombre no puede quedar vacío."; return false; }
-    if (pin && !/^\d{1,8}$/.test(pin)) { err.textContent = "PIN inválido: 1 a 8 números."; return false; }
+    
     if (pin && CRYPTO_OK && !(KEY_PERFIL && perfilActivo() === nombre)) { err.textContent = "Para cambiar el PIN, entrá a ese perfil primero."; return false; }
     const pines = pinesGet();
     let lista = listaPerfiles();
