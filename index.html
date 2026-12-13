@@ -2053,6 +2053,7 @@ function abrirPerfilModal(titulo, campos, onOk) {
     inp.type = c.type || "text";
     if (c.maxlength) inp.maxLength = c.maxlength;
     if (c.inputmode) inp.inputMode = c.inputmode;
+    if (c.accept) inp.accept = c.accept;
     inp.placeholder = c.placeholder || ""; inp.value = c.value || "";
     lab.appendChild(sp); lab.appendChild(inp); body.appendChild(lab);
     inputs[c.name] = inp;
@@ -2120,13 +2121,19 @@ function nuevoPerfil() {
 function editarPerfil(nombre) {
   abrirPerfilModal("Editar " + nombre, [
     { name: "nombre", label: "Nombre", value: nombre },
-    { name: "pin", label: "Nueva contraseña (dejar vacío para no cambiar)", type: "password" }
+    { name: "pin", label: "Nueva contraseña (dejar vacío para no cambiar)", type: "password" },
+    { name: "icono", label: "Icono del perfil (imagen)", type: "file", accept: "image/*" }
   ], async (inputs, err) => {
     const nuevo = (inputs.nombre.value || "").trim();
     const pin = (inputs.pin.value || "").trim();
     if (!nuevo) { err.textContent = "El nombre no puede quedar vacío."; return false; }
     
     if (pin && CRYPTO_OK && !(KEY_PERFIL && perfilActivo() === nombre)) { err.textContent = "Para cambiar el PIN, entrá a ese perfil primero."; return false; }
+    const file = inputs.icono && inputs.icono.files && inputs.icono.files[0];
+    if (file) {
+      try { const dataURL = await new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = rej; r.readAsDataURL(file); }); LS.set("im-avatar", dataURL); }
+      catch { err.textContent = "No se pudo leer la imagen."; return false; }
+    }
     const pines = pinesGet();
     let lista = listaPerfiles();
     const idx = lista.indexOf(nombre);
@@ -2160,7 +2167,10 @@ function mostrarSelectorPerfiles() {
   for (const nombre of listaPerfiles()) {
     const item = document.createElement("div");
     item.className = "perfil-item"; item.setAttribute("role", "option");
-    const av = document.createElement("div"); av.className = "perfil-avatar"; av.style.background = avatarColor(nombre); av.textContent = iniciales(nombre);
+    const av = document.createElement("div"); av.className = "perfil-avatar"; av.style.background = avatarColor(nombre);
+    const _av = LS.get("im-avatar", null);
+    if (_av && typeof _av === "string" && _av.indexOf("data:") === 0) { const im = document.createElement("img"); im.src = _av; im.alt = nombre; im.style.width = "100%"; im.style.height = "100%"; im.style.objectFit = "cover"; im.style.borderRadius = "inherit"; av.appendChild(im); }
+    else av.textContent = iniciales(nombre);
     const edit = document.createElement("button"); edit.className = "perfil-edit"; edit.type = "button"; edit.textContent = "✎"; edit.title = "Editar perfil";
     edit.addEventListener("click", (e) => { e.stopPropagation(); editarPerfil(nombre); });
     av.appendChild(edit);
@@ -4352,7 +4362,7 @@ function fbDocId(nombre, pin) {
 }
 function fbSnapshots() {
   const datos = {};
-  for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-faqs", "im-depto-msgs", "im-cambios", "im-errores"]) datos[k] = LS.get(k, null);
+  for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-faqs", "im-depto-msgs", "im-cambios", "im-errores", "im-avatar"]) datos[k] = LS.get(k, null);
   const edits = {};
   if (CRYPTO_OK) {
     for (const k of Object.keys(MEM)) if (k.indexOf("im-edit-") === 0) edits[k.slice(8)] = MEM[k];
@@ -4390,7 +4400,7 @@ async function fbAplicarRemoto(remoto) {
   } else if (remoto.datos) datos = remoto.datos;
   if (!datos) return false;
   _fbMerging = true;
-  for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-faqs", "im-depto-msgs", "im-cambios", "im-errores"]) {
+  for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-faqs", "im-depto-msgs", "im-cambios", "im-errores", "im-avatar"]) {
     if (datos[k] !== null && datos[k] !== undefined) LS.set(k, datos[k]);
   }
   for (const id of Object.keys(datos["im-edits"] || {})) LS.set("im-edit-" + id, datos["im-edits"][id]);
