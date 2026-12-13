@@ -5,8 +5,11 @@ Fecha de registro: 2026-12-10 (America/Montevideo)
 REGISTRO v2.8.0 (12/12/2026) — cambios completos en nube + UI profesional
 ==================================================================
 Mensajes-Intendencia.html / index.html
-Tamaño: 1438003 bytes (saltos LF)
-SHA-256: 2c136b408731fb282d9a6b9be5ef81789782eb0540bc8ac3f8efcaa96f002bd3
+Tamaño: 1438001 bytes (saltos LF)
+SHA-256: 5033abc332f01b0e81c77097e1d954fa86051b273bba6ef1e3f93683bca994c8
+Migración: repo movido a ADMINIMM/mensajes-intendencia; Pages en
+https://adminimm.github.io/mensajes-intendencia (issue url + README
+actualizados; repo viejo franco1899 borrado).
 
 Cambios: logging de elimino/restaurar/orden/depto/error en im-cambios;
 tope de 80 quitado; Descartar marca descartado + Recuperar revierte;
