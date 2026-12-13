@@ -1989,7 +1989,7 @@ function borrarError(ts) {
 function publicarErrorGitHub(e) {
   const title = encodeURIComponent("[Error] " + e.tipo + (e.tramite ? " — " + e.tramite : ""));
   const body = encodeURIComponent("Tipo: " + e.tipo + "\nTrámite: " + (e.tramite || "—") + "\n\n" + e.desc + "\n\n(reportado desde la página)");
-  window.open("https://github.com/franco1899/mensajes-intendencia/issues/new?title=" + title + "&body=" + body, "_blank");
+  window.open("https://github.com/ADMINIMM/mensajes-intendencia/issues/new?title=" + title + "&body=" + body, "_blank");
 }
 function renderErrores() {
   const box = document.getElementById("errores-list");
