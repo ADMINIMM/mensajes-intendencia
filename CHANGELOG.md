@@ -7,6 +7,35 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v2.8.0 — 12/12/2026
+
+**Cambios completos en la nube + UI más profesional**
+
+### Cambio
+
+- **Todo lo que hace el perfil se registra en «Cambios»**: eliminaciones, restauraciones, mover arriba/abajo, ediciones de mensajes de departamentos, errores reportados (además de favoritos, votos y ediciones de trámite). *Por qué:* pedido del usuario — que nada se registre "en otro lado".
+- **«Cambios» nunca se borra**: se quitó el tope de 80 entradas. «Descartar» ya no elimina la entrada: la marca como descartada (atenuada) y ofrece «Recuperar» para revertirla. *Por qué:* que cualquier acción pueda recuperarse.
+- **Sync en la nube de cambios y errores**: el snapshot cifrado del perfil ahora incluye `im-cambios` e `im-errores`; se sincronizan entre dispositivos por perfil (aislado por perfil). *Por qué:* que el usuario y el asistente puedan ver la historia de cualquier perfil desde la nube.
+
+### Nuevo
+
+- **Hero simplificado**: fuera el badge "Atención al público" y la grilla de 6 métricas; queda título + bajada + botones + una línea de métricas. *Por qué:* pedido del usuario (menos info, más profesional).
+- **«Errores» rediseñado**: formulario con tipo+trámite en fila, textarea más grande, botón «Enviar para revisión», listado con badge de tipo, trámite y fecha.
+- **Guía rápida reescrita** en 6 pasos simples.
+
+### Fix
+
+- **Topbar**: el texto de la marca ya no se trunca ("M."/"I..."); debajo de 900px se oculta y queda solo el logo IM.
+- **Tag "Pendiente de validar"** eliminado (tarjetas y licencias).
+- **Sección Changelogs eliminada** de la página (sección, nav, footer, datos y render); la historia queda en `CHANGELOG.md`.
+- **Tema claro** con fondos y bordes refinados.
+
+### Verificado
+
+- node --check 5 scripts; navegador: eliminar→Cambios, descartar→marcado+restaurado, recuperar→re-aplicado, fav→Cambios, 102 entradas sin tope; hero sin eyebrow/grid; guía 6 pasos; errores con fila+badge+botón; brand-text oculto a 764px; vars del tema claro; snapshot incluye im-cambios/im-errores; "Pendiente de validar" 0 ocurrencias.
+
+---
+
 ## v2.7.0 — 12/12/2026
 
 **Protección real: cifrado en reposo + botón de perfil con avatar**

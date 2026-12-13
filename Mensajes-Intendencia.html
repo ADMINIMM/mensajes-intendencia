@@ -32,14 +32,14 @@
   --lh-relaxed: 1.75;
 
   /* Tema claro (default) */
-  --bg: #eef1f6;
-  --bg-soft: #e4e9f1;
+  --bg: #f4f6fb;
+  --bg-soft: #e9edf5;
   --surface: #ffffff;
-  --surface-2: #f6f8fb;
-  --text: #17232e;
-  --muted: #5c6b7a;
-  --border: #d9e1ea;
-  --border-strong: #c3ced9;
+  --surface-2: #eef2f9;
+  --text: #14202e;
+  --muted: #55657a;
+  --border: #dbe2ee;
+  --border-strong: #c4cfe0;
   --accent: #1d4ed8;
   --accent-hover: #1e40af;
   --accent-soft: #e3ebfd;
@@ -1291,7 +1291,22 @@ section[id] { scroll-margin-top: calc(var(--topbar-h) + 12px); }
   .card-chevron { display: none; }
   section { padding: 12px 0; }
   a { color: #000; text-decoration: underline; }
-}</style><body id="top">
+}
+/* v2.8.0 */
+@media (max-width: 900px) { .brand-text { display: none; } .topbar-inner { gap: 14px; } }
+.hero-actions { margin-bottom: 16px; }
+.hero-meta { margin: 0; color: var(--hero-muted); font-size: .85rem; letter-spacing: .02em; }
+.cambio-row.descartado { opacity: .55; }
+.cambio-row.descartado span { text-decoration: line-through; }
+
+.errores-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.err-input{width:100%;background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:9px 12px;color:var(--text);font:inherit;font-size:.88rem}
+.err-input:focus{outline:2px solid var(--focus);outline-offset:1px}
+.errores-form textarea.err-input{resize:vertical}
+.error-badge{background:var(--danger-soft);color:var(--danger);border-radius:999px;padding:2px 9px;font-weight:700;font-size:.72rem}
+.error-meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:.78rem;color:var(--muted)}
+@media (max-width:640px){.errores-row{grid-template-columns:1fr}}
+</style><body id="top">
 
   <a class="skip-link" href="#catalogo">Saltar al catálogo</a>
   <noscript><p class="noscript-aviso">Esta página necesita JavaScript para mostrar el catálogo de trámites. Actívelo en su navegador y vuelva a cargarla.</p></noscript>
@@ -1349,25 +1364,13 @@ section[id] { scroll-margin-top: calc(var(--topbar-h) + 12px); }
     <!-- ========================= HERO ========================= -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-inner">
-        <span class="eyebrow">Atención al público · uso interno</span>
         <h1 id="hero-title">Mensajes listos para enviar sobre cada trámite</h1>
-        <p class="hero-sub">
-          Catálogo con los <strong id="metric-tramites">112</strong> trámites de la Intendencia de
-          Montevideo. Busque, encuentre el trámite y copie el mensaje para responder al cliente
-          sin escribirlo de nuevo.
-        </p>
+        <p class="hero-sub">Catálogo de trámites de la Intendencia de Montevideo, con respuestas listas para copiar y pegar.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#catalogo">Ir al catálogo</a>
           <button class="btn btn-ghost" type="button" id="btn-enfocar-busqueda">Buscar un trámite</button>
         </div>
-        <dl class="hero-metrics">
-          <div class="metric"><dt>Trámites</dt><dd id="metric-tramites-2">112</dd></div>
-          <div class="metric"><dt>Multas</dt><dd id="metric-multas">222</dd></div>
-          <div class="metric"><dt>Licencias</dt><dd id="metric-licat">10</dd></div>
-          <div class="metric"><dt>Departamentos</dt><dd id="metric-deptos">21</dd></div>
-          <div class="metric"><dt>Con reserva</dt><dd id="metric-reservas">78</dd></div>
-          <div class="metric"><dt>Vigencia</dt><dd id="metric-vigencia">09/2026</dd></div>
-        </dl>
+        <p class="hero-meta">112 trámites · 222 multas · 10 licencias · vigencia 09/2026</p>
       </div>
     </section>
 
@@ -1382,13 +1385,12 @@ section[id] { scroll-margin-top: calc(var(--topbar-h) + 12px); }
       </div>
       <div class="card guia-card">
         <ol class="guia-list">
-          <li><strong>Buscar:</strong> escriba en el buscador del Catálogo (o use los chips de categoría) y el trámite aparece filtrado.</li>
-          <li><strong>Copiar:</strong> cada tarjeta tiene «Copiar»; el texto queda listo para enviar como respuesta.</li>
-          <li><strong>Votar:</strong> 👍 / 👎 en cada tarjeta; se guarda en su perfil y sirve para saber qué mensajes mejorar.</li>
-          <li><strong>Favoritos:</strong> la ☆ guarda los trámites que más usa; se filtran con el chip «Favoritos».</li>
-          <li><strong>Perfiles:</strong> arriba a la derecha elija o cree un perfil; cada perfil tiene sus favoritos, ediciones y votos.</li>
-          <li><strong>Cambios:</strong> el botón «Cambios» (abajo a la izquierda) muestra lo que hizo el perfil y permite descartar 1 a 1.</li>
-          <li><strong>Errores:</strong> si ve un dato mal o un enlace roto, regístrelo en la sección Errores y publíquelo en GitHub.</li>
+          <li><strong>Busque el trámite:</strong> escriba una palabra en el buscador del Catálogo o toque un chip de categoría.</li>
+          <li><strong>Copie la respuesta:</strong> cada tarjeta tiene «Copiar»; el texto queda listo para pegar como respuesta.</li>
+          <li><strong>Edite si hace falta:</strong> el lápiz ✎ ajusta el mensaje y queda guardado en su perfil.</li>
+          <li><strong>Su perfil lo guarda todo:</strong> favoritos, votos y ediciones se guardan con su PIN; cambie de perfil con el avatar de arriba (pide el PIN).</li>
+          <li><strong>Todo queda en «Cambios»:</strong> lo que hace el perfil se registra ahí y puede descartarse o recuperarse.</li>
+          <li><strong>Algo mal? Reporte:</strong> en «Errores» queda registrado y va a revisión.</li>
         </ol>
       </div>
     </section>
@@ -1531,47 +1533,38 @@ section[id] { scroll-margin-top: calc(var(--topbar-h) + 12px); }
       </div>
     </section>
 
-    <!-- ====================== CHANGELOGS ====================== -->
-    <section id="changelogs" aria-labelledby="changelogs-title">
-      <div class="section-head">
-        <div>
-          <h2 id="changelogs-title" class="section-title">Changelogs</h2>
-          <p class="section-sub">Historial de cambios de esta página: qué se agregó, qué se mejoró y por qué. Se actualiza con cada modificación.</p>
-        </div>
-        <span class="count-pill" id="changelogs-count"></span>
-      </div>
-      <div id="changelogs-list" class="cl-list"></div>
-    </section>
-
+    
     <!-- ====================== ERRORES ====================== -->
     <section id="errores" aria-labelledby="errores-title">
       <div class="section-head">
         <div>
           <h2 id="errores-title" class="section-title">Errores</h2>
-          <p class="section-sub">Vio un dato mal, un enlace roto o algo que no anda? Regístrelo. Se guarda en su perfil y se envía para revisión (no necesita cuenta de GitHub); también puede publicarse en GitHub.</p>
+          <p class="section-sub">¿Viste un dato mal, un enlace caído o un mensaje confuso? Reportalo: queda en tu perfil, se sincroniza y llega a revisión.</p>
         </div>
         <span class="count-pill" id="errores-count"></span>
       </div>
-      <div class="card">
+      <div class="card errores-card">
         <form id="errores-form" class="errores-form" autocomplete="off">
-          <label class="field">
-            <span class="field-label">Tipo</span>
-            <select id="errores-tipo" class="input">
-              <option value="Dato incorrecto">Dato incorrecto</option>
-              <option value="Enlace roto">Enlace roto</option>
-              <option value="Error visual">Error visual</option>
-              <option value="Otro">Otro</option>
-            </select>
-          </label>
-          <label class="field">
-            <span class="field-label">Trámite (opcional)</span>
-            <input id="errores-tramite" class="input" type="text" placeholder="Ej.: #44 Habilitación">
-          </label>
+          <div class="errores-row">
+            <label class="field">
+              <span class="field-label">Tipo</span>
+              <select id="errores-tipo" class="err-input">
+                <option value="Dato incorrecto">Dato incorrecto</option>
+                <option value="Enlace roto">Enlace roto</option>
+                <option value="Error visual">Error visual</option>
+                <option value="Otro">Otro</option>
+              </select>
+            </label>
+            <label class="field">
+              <span class="field-label">Trámite (opcional)</span>
+              <input id="errores-tramite" class="err-input" type="text" placeholder="Ej.: #44 Habilitación">
+            </label>
+          </div>
           <label class="field">
             <span class="field-label">Descripción</span>
-            <textarea id="errores-desc" class="input" rows="3" placeholder="Qué vio y qué debería decir"></textarea>
+            <textarea id="errores-desc" class="err-input" rows="3" placeholder="Qué viste mal y qué debería decir"></textarea>
           </label>
-          <button id="errores-btn" class="btn-editar" type="submit">Registrar error</button>
+          <button id="errores-btn" class="btn btn-primary" type="submit">Enviar para revisión</button>
         </form>
         <div id="errores-list" class="errores-list"></div>
       </div>
@@ -1593,7 +1586,6 @@ section[id] { scroll-margin-top: calc(var(--topbar-h) + 12px); }
         <span class="footer-title">Referencia</span>
         <ul class="footer-links">
           <li><a href="#catalogo">Catálogo de trámites</a></li>
-          <li><a href="#changelogs">Changelogs</a></li>
           <li><a id="link-portal" data-src-portal href="https://tramites.montevideo.gub.uy" target="_blank" rel="noopener">Portal de trámites</a></li>
         </ul>
       </div>
@@ -1822,7 +1814,7 @@ const LS = {
 function registrarCambio(tipo, detalle, payload) {
   const lista = LS.get("im-cambios", []);
   lista.unshift({ tipo, detalle, payload: payload || null, ts: Date.now() });
-  LS.set("im-cambios", lista.slice(0, 80));
+  LS.set("im-cambios", lista);
   toast(detalle);
 }
 function toast(msg) {
@@ -1899,19 +1891,21 @@ function renderCambios() {
   box.innerHTML = "";
   if (!lista.length) { box.innerHTML = '<p class="cambios-vacio">Sin cambios en este perfil.</p>'; return; }
   lista.forEach((c, idx) => {
-    const row = document.createElement("div"); row.className = "cambio-row";
+    const p = c.payload || {};
+    const row = document.createElement("div"); row.className = "cambio-row" + (c.descartado ? " descartado" : "");
     const txt = document.createElement("span"); txt.textContent = c.detalle; row.appendChild(txt);
-    if (c.tipo !== "restaurar") {
-      const b = document.createElement("button"); b.className = "cambio-descartar"; b.type = "button"; b.textContent = "Descartar";
-      b.addEventListener("click", () => descartarCambio(idx)); row.appendChild(b);
+    const tieneAcciones = !!(p.id || p.nombre || p.ts);
+    if (tieneAcciones) {
+      const b = document.createElement("button"); b.className = "cambio-descartar"; b.type = "button";
+      if (c.descartado) {
+        const puedeRec = (c.tipo === "edicion" && p.texto != null) || (c.tipo === "faq" && p.pregunta) || ["fav", "voto", "elimino", "restaurar", "orden", "depto", "error"].includes(c.tipo);
+        if (puedeRec) { b.textContent = "Recuperar"; b.addEventListener("click", () => recuperarCambio(idx)); row.appendChild(b); }
+      } else { b.textContent = "Descartar"; b.addEventListener("click", () => descartarCambio(idx)); row.appendChild(b); }
     }
     box.appendChild(row);
   });
 }
-function descartarCambio(idx) {
-  const lista = LS.get("im-cambios", []);
-  const c = lista[idx];
-  if (!c) return;
+function aplicarCambio(c, revertir) {
   const p = c.payload || {};
   if (c.tipo === "fav" && p.id) {
     let fl = favoritos();
@@ -1919,27 +1913,74 @@ function descartarCambio(idx) {
     guardarLista(FAV_KEY, fl); buildChips(); applyFilters();
   } else if (c.tipo === "voto" && p.id) {
     const v = votos();
-    if (p.dir && v[p.id] === p.dir) delete v[p.id];
+    if (revertir) { if (p.dir && v[p.id] === p.dir) delete v[p.id]; }
+    else if (p.dir) v[p.id] = p.dir;
     LS.set(VOTES_KEY, v); pintarVotos(p.id);
   } else if (c.tipo === "edicion" && p.id != null) {
     const it = CATALOGO.find((x) => String(x.id) === String(p.id));
-    if (it) { if (it.__original != null) it.texto = it.__original; LS.del(EDIT_KEY(p.id)); }
+    if (it) {
+      if (revertir) { if (it.__original != null) it.texto = it.__original; LS.del(EDIT_KEY(p.id)); }
+      else if (p.texto != null) { it.texto = p.texto; LS.set(EDIT_KEY(p.id), p.texto); }
+    }
   } else if (c.tipo === "faq" && p.id) {
-    LS.set(FAQ_KEY, faqGuardadas().filter((f) => f.id !== p.id));
+    let fl = faqGuardadas().filter((f) => f.id !== p.id);
+    if (!revertir && p.pregunta) fl.unshift({ pregunta: p.pregunta, id: p.id });
+    LS.set(FAQ_KEY, fl.slice(0, 60));
+  } else if (c.tipo === "elimino" && p.id) {
+    let el = eliminados();
+    if (revertir) el = el.filter((x) => x !== String(p.id));
+    else if (!el.includes(String(p.id))) el.unshift(String(p.id));
+    guardarLista(ELIM_KEY, el);
+  } else if (c.tipo === "restaurar" && p.id) {
+    let el = eliminados();
+    if (revertir) { if (!el.includes(String(p.id))) el.unshift(String(p.id)); }
+    else el = el.filter((x) => x !== String(p.id));
+    guardarLista(ELIM_KEY, el);
+  } else if (c.tipo === "orden" && p.id) {
+    moverTramite(p.id, revertir ? -p.dir : p.dir);
+  } else if (c.tipo === "depto" && p.nombre) {
+    const mapa = deptoMsgs();
+    if (revertir) delete mapa[p.nombre];
+    else if (p.texto) mapa[p.nombre] = p.texto;
+    else delete mapa[p.nombre];
+    guardarDeptoMsgs(mapa);
+    renderDepartamentos();
+  } else if (c.tipo === "error" && p.ts) {
+    let el = LS.get("im-errores", []);
+    if (revertir) el = el.filter((e) => e.ts !== p.ts);
+    else el.unshift({ tipo: p.tipo, tramite: p.tramite || "", desc: p.desc || "", ts: p.ts });
+    LS.set("im-errores", el);
+    renderErrores();
   }
-  lista.splice(idx, 1);
-  LS.set("im-cambios", lista);
-  render(); renderCambios(); toast("Cambio descartado");
 }
-
+function descartarCambio(idx) {
+  const lista = LS.get("im-cambios", []);
+  const c = lista[idx];
+  if (!c || c.descartado) return;
+  aplicarCambio(c, true);
+  c.descartado = true;
+  LS.set("im-cambios", lista);
+  render(); renderCambios(); toast("Cambio descartado — puede recuperarlo en Cambios");
+}
+function recuperarCambio(idx) {
+  const lista = LS.get("im-cambios", []);
+  const c = lista[idx];
+  if (!c || !c.descartado) return;
+  aplicarCambio(c, false);
+  c.descartado = false;
+  LS.set("im-cambios", lista);
+  render(); renderCambios(); toast("Cambio recuperado");
+}
 // ---- Errores ----
 function erroresCount() { const l = LS.get("im-errores", []); return Array.isArray(l) ? l.length : 0; }
 function registrarError(tipo, tramite, desc) {
   const lista = LS.get("im-errores", []);
-  lista.unshift({ tipo, tramite: (tramite || "").trim(), desc: (desc || "").trim(), ts: Date.now() });
+  const ts = Date.now();
+  lista.unshift({ tipo, tramite: (tramite || "").trim(), desc: (desc || "").trim(), ts: ts });
   LS.set("im-errores", lista.slice(0, 100));
+  registrarCambio("error", "Error reportado: " + tipo + (tramite ? " (" + tramite + ")" : ""), { tipo, tramite: (tramite || "").trim(), desc: (desc || "").trim(), ts });
   renderErrores(); buildNav();
-  toast("Error registrado");
+  toast("Error registrado y enviado a revisión");
 }
 function borrarError(ts) {
   LS.set("im-errores", LS.get("im-errores", []).filter((e) => e.ts !== ts));
@@ -1961,7 +2002,9 @@ function renderErrores() {
   for (const e of lista) {
     const row = document.createElement("div"); row.className = "error-row";
     const meta = document.createElement("div"); meta.className = "error-meta";
-    meta.textContent = e.tipo + (e.tramite ? " · " + e.tramite : "") + " · " + new Date(e.ts).toLocaleString();
+    const badge = document.createElement("span"); badge.className = "error-badge"; badge.textContent = e.tipo; meta.appendChild(badge);
+    if (e.tramite) { const t = document.createElement("span"); t.className = "error-tramite"; t.textContent = e.tramite; meta.appendChild(t); }
+    if (e.ts) { const f = document.createElement("span"); f.textContent = new Date(e.ts).toLocaleDateString("es-UY"); meta.appendChild(f); }
     const desc = document.createElement("div"); desc.className = "error-desc"; desc.textContent = e.desc;
     const acts = document.createElement("div"); acts.className = "error-acts";
     const pub = document.createElement("button"); pub.className = "cambio-descartar"; pub.type = "button"; pub.textContent = "Publicar en GitHub";
@@ -2502,8 +2545,6 @@ function cardNode(item) {
   tags.className = "card-tags";
   if (item.categoria) tags.appendChild(tagNode(item.categoria, "tag"));
   if (item.codigoMulta) tags.appendChild(tagNode(`Art. ${item.codigoMulta}`, "tag tag-codigo"));
-  // v2: el estado "pendiente" ya existía en los datos pero no se mostraba.
-  if (item.estado === "pendiente") tags.appendChild(tagNode("Pendiente de validar", "tag tag-pendiente"));
 
   const foot = document.createElement("div");
   foot.className = "card-foot";
@@ -2535,8 +2576,8 @@ function cardNode(item) {
   acciones.appendChild(btnUp);
   acciones.appendChild(btnDown);
 
-  acciones.appendChild(botonAccion("↑", "Mover arriba", () => moverTramite(item.id, -1), "btn-accion"));
-  acciones.appendChild(botonAccion("↓", "Mover abajo", () => moverTramite(item.id, 1), "btn-accion"));
+  acciones.appendChild(botonAccion("↑", "Mover arriba", () => { registrarCambio("orden", "Moví " + (item.tramite || "#" + item.id) + " hacia arriba", { id: String(item.id), dir: -1 }); moverTramite(item.id, -1); }, "btn-accion"));
+  acciones.appendChild(botonAccion("↓", "Mover abajo", () => { registrarCambio("orden", "Moví " + (item.tramite || "#" + item.id) + " hacia abajo", { id: String(item.id), dir: 1 }); moverTramite(item.id, 1); }, "btn-accion"));
 
   const btnEditar = document.createElement("button");
   btnEditar.className = "btn-editar";
@@ -2620,9 +2661,13 @@ function restaurarMensaje(item) {
 function eliminarTramite(id) {
   const l = eliminados();
   if (!l.includes(String(id))) { l.push(String(id)); guardarLista(ELIM_KEY, l); }
+  const it = CATALOGO.find((x) => String(x.id) === String(id));
+  registrarCambio("elimino", "Eliminé: " + (it ? (it.tramite || it.titulo) : "#" + id), { id: String(id) });
 }
 function restaurarTramiteEliminado(id) {
   guardarLista(ELIM_KEY, eliminados().filter((x) => x !== String(id)));
+  const it = CATALOGO.find((x) => String(x.id) === String(id));
+  registrarCambio("restaurar", "Restauré: " + (it ? (it.tramite || it.titulo) : "#" + id), { id: String(id) });
 }
 function categoriaDeId(id) {
   const it = CATALOGO.find((x) => String(x.id) === String(id));
@@ -2669,7 +2714,7 @@ function toggleEdit(item, cardEl, textoP, btn) {
       if (confirm("El mensaje tiene cambios sin guardar.\n\n¿Desea guardarlos?")) {
         item.texto = ta.value;
         LS.set(EDIT_KEY(item.id), ta.value);
-        registrarCambio("edicion", "Edición guardada: " + (item.tramite || item.titulo || "#" + item.id), { id: item.id });
+        registrarCambio("edicion", "Edición guardada: " + (item.tramite || item.titulo || "#" + item.id), { id: item.id, texto: item.texto });
       }
     }
     render();
@@ -3211,7 +3256,6 @@ function buildNav() {
   nav.appendChild(makeLink("Multas", "#buscador-multas", MULTAS_COSTOS.length));
   nav.appendChild(makeLink("Departamentos", "#departamentos", DEPARTAMENTO_MULTA.departamentos.length));
   nav.appendChild(makeLink("Errores", "#errores", erroresCount()));
-  nav.appendChild(makeLink("Changelogs", "#changelogs"));
   wireActiveObserver();
 }
 
@@ -3455,6 +3499,7 @@ function renderDepartamentos() {
       const mapa = deptoMsgs();
       mapa[d.nombre] = area.value;
       guardarDeptoMsgs(mapa);
+      registrarCambio("depto", "Edité el mensaje de " + d.nombre, { nombre: d.nombre, texto: area.value });
       cerrarEditor();
       pintar();
     });
@@ -3465,6 +3510,7 @@ function renderDepartamentos() {
       const mapa = deptoMsgs();
       delete mapa[d.nombre];
       guardarDeptoMsgs(mapa);
+      registrarCambio("depto", "Restauré el mensaje predeterminado de " + d.nombre, { nombre: d.nombre, texto: "" });
       cerrarEditor();
       pintar();
     });
@@ -3726,290 +3772,6 @@ function initBuscadorMultas() {
   input.addEventListener("input", buscar);
 }
 
-/* ============================ 17. CHANGELOGS ============================ */
-const CHANGES = [
-  {
-
-    version: "v2.7.0",
-
-    fecha: "12/12/2026",
-
-    titulo: "Protección real: cifrado en reposo + botón de perfil con avatar",
-
-    cambios: [
-
-      { tipo: "nuevo", texto: "Cifrado en reposo: los datos del perfil se guardan cifrados con AES-GCM 256 y una clave derivada del PIN (PBKDF2, 100.000 iteraciones); el localStorage queda solo con ciphertext y los valores claros viven en memoria mientras el perfil está desbloqueado. El PIN se guarda hasheado (nunca en claro).", porque: "El candado blando anterior dejaba los datos legibles para quien tuviera acceso al dispositivo; ahora sin el PIN no hay nada legible." },
-
-      { tipo: "mejora", texto: "La sync con Firestore ahora sube el snapshot cifrado (datosC); al bajar, se descifra con la clave del PIN. Los documentos viejos en claro todavía se pueden bajar (compatibilidad) y se re-suben cifrados.", porque: "Que el sync no vuelva a exponer datos en la base." },
-
-      { tipo: "mejora", texto: "El dropdown de la barra superior se reemplazó por un botón con el avatar del perfil (iniciales + color); al hacer click se abre la pantalla de perfiles, que pide el PIN del destino. Renombrar un perfil ahora mueve sus datos; cambiar el PIN re-cifra todo (y exige estar dentro del perfil).", porque: "Pedido del usuario: fuera la flecha fea, y protección más fuerte." },
-
-      { tipo: "fix", texto: "Migración automática: los datos viejos en claro y los PIN en claro se cifran/hashean al desbloquear la primera vez. Sin crypto.subtle (navegador muy viejo) la página sigue funcionando en modo legacy plano.", porque: "No perder datos al actualizar." },
-    ],
-
-  },
-
-  {
-
-    version: "v2.6.1",
-
-    fecha: "12/12/2026",
-
-    titulo: "El dropdown de perfiles ya pide el PIN",
-
-    cambios: [
-
-      { tipo: "fix", texto: "Cambiar de perfil desde el dropdown de la barra superior ahora pide el PIN del perfil destino (igual que la pantalla de entrada); si se cancela o el PIN falla, se vuelve al perfil anterior.", porque: "El dropdown era una ruta legacy que saltaba el candado del PIN: se podía cambiar de perfil sin contraseña." },
-    ],
-
-  },
-
-  {
-
-    version: "v2.6.0",
-
-    fecha: "12/12/2026",
-
-    titulo: "Sync online (Firebase): perfiles cross-device y errores sin cuenta",
-
-    cambios: [
-
-      { tipo: "nuevo", texto: "Sincronización de perfiles entre dispositivos con Firebase Firestore: el mismo nombre y PIN dan el mismo documento; al activar el perfil se baja lo más reciente (gana el último cambio por timestamp) y cada cambio local se sube con debounce.", porque: "GitHub Pages es estático (sin servidor), así que los perfiles eran solo por dispositivo; Firestore (plan Spark, gratis) resuelve el sync sin backend propio." },
-
-      { tipo: "nuevo", texto: "Los errores del formulario se envían solos a la colección «errores» de Firestore para revisión: cualquiera puede reportar sin cuenta de GitHub. «Publicar en GitHub» queda como opción adicional.", porque: "Pedido: que cualquiera reporte y el usuario lo pase a revisar." },
-
-      { tipo: "mejora", texto: "Offline garantizado: si el CDN de Firebase no carga (sin internet), el sync es no-op y la página sigue funcionando 100% con localStorage, como antes.", porque: "La página debe seguir siendo autocontenida y offline-first." },
-    ],
-
-  },
-
-  {
-
-    version: "v2.5.0",
-
-    fecha: "12/12/2026",
-
-    titulo: "Mensajes estructurados: bloques con títulos",
-
-    cambios: [
-
-      { tipo: "mejora", texto: "Los 112 mensajes adoptan el estilo estructurado aprobado (bloques con títulos contextuales: «Qué necesita:», «Costos:», «Dónde:», «Tenga en cuenta:», etc.), con viñetas y líneas en blanco entre bloques. El trámite de licencias G1/G2 (#95) usa la versión «mensaje 1» aprobada por el usuario.", porque: "Pedido del usuario: lectura más clara sin perder que cada texto quede listo para copiar y enviar." },
-
-      { tipo: "fix", texto: "Datos verificados 1 a 1 antes de integrar: montos, URLs, teléfonos y emails conservados en los 112 textos; validación automática, node --check en los 4 scripts y prueba de navegador (tarjetas, copiado, favoritos y perfiles operativos).", porque: "El single-file no se corrompe: cada cambio pasa por backup, validación y prueba." },
-    ],
-
-  },
-
-  {
-
-    version: "v2.4.0",
-
-    fecha: "12/12/2026",
-
-    titulo: "Perfiles, cambios automáticos, sección de errores y guía rápida",
-
-    cambios: [
-
-      { tipo: "nuevo", texto: "Pantalla de selección de perfiles (estilo streaming) con PIN de 1 a 8 números; cada perfil tiene favoritos, ediciones y votos independientes (clave p:<perfil>).", porque: "Pedido del usuario: cada perfil conserva su estado." },
-
-      { tipo: "nuevo", texto: "Registro automático de cambios por perfil: notificación abajo a la derecha y botón «Cambios» abajo a la izquierda con «Descartar» 1 a 1.", porque: "El usuario quería ver y deshacer lo que hizo el perfil." },
-
-      { tipo: "nuevo", texto: "Sección «Errores» junto a Changelogs: formulario que guarda en el perfil y «Publicar en GitHub» (issue precargado).", porque: "Canal para reportar datos rotos." },
-
-      { tipo: "mejora", texto: "«Guía rápida» reemplaza a «Preguntas frecuentes»; botones de respaldo quitados del panel (viven en el menú de perfiles); comparativo «Página original → actual» como primera entrada.", porque: "El usuario no le veía utilidad al buscador de preguntas; con perfiles el respaldo manual sobra." },
-    ],
-
-  },
-
-  {
-
-    version: "Comparativo",
-
-    fecha: "12/12/2026",
-
-    titulo: "Página original → actual: qué cambió",
-
-    cambios: [
-
-      { tipo: "mejora", texto: "Mensajes: de texto formal y estructurado a respuesta natural que abre con «Referente a su consulta, le comunico…», sin etiquetas rígidas, sin «****» y con «Más información» en vez de «Enlace oficial»." },
-
-      { tipo: "mejora", texto: "Agenda: los 74 trámites con turno incluyen la frase de reserva con el enlace de la agenda propia de cada trámite (antes no la tenían)." },
-
-      { tipo: "mejora", texto: "Interfaz: panel de filtros unificado (antes: dropdown de categoría + filtro de código + barra de favoritos separados), botón «Ocultar filtros» con píldora para mostrar, botones y chips más grandes, hero con métricas." },
-
-      { tipo: "nuevo", texto: "Votos 👍/👎 por trámite, guardados por perfil." },
-
-      { tipo: "nuevo", texto: "Perfiles con favoritos, ediciones y votos independientes; exportar/importar para llevar el perfil a otro dispositivo." },
-
-      { tipo: "nuevo", texto: "Registro automático de cambios por perfil con notificación y panel «Cambios» para descartar 1 a 1." },
-
-      { tipo: "nuevo", texto: "Sección Errores: cualquiera puede registrar un error y publicarlo en GitHub para revisión." },
-
-      { tipo: "cambio", texto: "Botones de respaldo (Guardar/Cargar/Restaurar) quitados del panel; ahora viven en el menú de perfiles. «Preguntas frecuentes» reemplazado por «Guía rápida»." }
-
-    ]
-
-  },
-
-  {
-
-    version: "v2.3.0",
-
-    fecha: "12/12/2026",
-
-    titulo: "Mensajes listos para enviar: principio, agenda propia, filtros y votos",
-
-    cambios: [
-
-      { tipo: "mejora", texto: "Los 112 mensajes vuelven a abrir con «Referente a su consulta le comunico:», como en la versión original: cada texto queda listo para copiar y enviar como respuesta completa, sin agregar nada.", porque: "El mensaje es el único contexto que recibe el lector; el principio lo convierte en una respuesta terminada." },
-
-      { tipo: "mejora", texto: "Los 112 mensajes se reescribieron como respuesta natural a la consulta del vecino: fuera las etiquetas rígidas «Qué es / Costo / Requisitos / Cómo hacerlo»; ahora cada texto se lee como una contestación completa, con viñetas solo donde hay una lista real. Versión final: reescritura del usuario, validada contra los datos auditados (URLs, montos y teléfonos intactos).", porque: "Pedido del usuario: el mensaje debe entenderse como una respuesta, no como un formulario." },
-
-      { tipo: "mejora", texto: "Se quitaron todos los símbolos **** de los mensajes: eran marcadores internos que no aportan nada a quien los lee.", porque: "Pedido del usuario." },
-
-      { tipo: "mejora", texto: "«Enlace oficial» → «Más información»: el enlace final de cada mensaje ahora se presenta con un nombre claro para el lector.", porque: "Pedido del usuario." },
-
-      { tipo: "nuevo", texto: "Frase de reserva en los 74 trámites con agenda: turnos liberados de lunes a viernes desde las 8:00, teléfono 1950 4000 opción 2 y el enlace de la agenda propia de cada trámite. Los 3 trámites sin agenda electrónica quedaron solo con teléfono.", porque: "Pedido del usuario; cada mensaje indica cómo reservar su turno." },
-
-      { tipo: "mejora", texto: "Los mensajes se separan en bloques con líneas en blanco (Qué es / Costo / Requisitos / Cómo hacerlo) para que no se vean amontonados (ej.: #44).", porque: "Pedido del usuario." },
-
-      { tipo: "mejora", texto: "Mensajes autocontenidos: fuera las referencias a «la fuente oficial», «la página oficial» o «la respuesta anterior». El lector solo tiene el mensaje, así que cada dato se explica dentro de él.", porque: "Pedido del usuario." },
-
-      { tipo: "fix", texto: "Corrección de erratas («concurar» → «concurrir» en #95, «paga» → «pagada» en #33, monto $1.525,30 en #60) y detalles del original restaurados donde la versión nueva los había omitido (ej.: #11).", porque: "Pedido del usuario." },
-
-      { tipo: "mejora", texto: "El botón «Ocultar filtros» pasó adentro del panel de filtros; al ocultarlo, el panel desaparece y queda una píldora flotante «▲ Filtros» para volver a mostrarlo en cualquier momento.", porque: "Pedido del usuario: scrollear más rápido y recuperar los filtros al instante." },
-
-      { tipo: "mejora", texto: "Botones y chips del panel más grandes (44 px y 40 px de alto), más fáciles de tocar en PC y celular.", porque: "Pedido del usuario." },
-
-      { tipo: "fix", texto: "Verificado: los votos «Me gusta» / «No me gusta» se guardan automáticamente en el navegador (im-votos), persisten tras recargar y viajan en el respaldo JSON.", porque: "Pedido del usuario: asegurar que funcionen de verdad." },
-
-    ],
-
-  },
-  {
-
-    version: "v2.2.0",
-
-    fecha: "12/12/2026",
-
-    titulo: "Rediseño de los 112 mensajes auditados + panel unificado y votos",
-
-    cambios: [
-
-      { tipo: "mejora", texto: "Los 112 mensajes se reescribieron con estructura clara (Qué es / Requisitos / Costo / Cómo hacerlo / Enlace oficial), pensados para leerse desde los 16 años.", porque: "Pedido del usuario: información clara, completa y entendible para todo el público." },
-
-      { tipo: "fix", texto: "Precios y datos auditados uno por uno contra la fuente oficial de la Intendencia y Sucive: ITV corregida a $ 1.675, academias de conducir marcadas como temporalmente no habilitadas (Res. 2069/24), constancia de matrículas anteriores corregida (vía Sucive) y reglas no confirmadas marcadas para verificar.", porque: "Verificación fuente por fuente; los mensajes no deben llevar datos desactualizados." },
-
-      { tipo: "mejora", texto: "El panel de filtros se unificó: buscador, los 3 botones de respaldo y los chips en un solo panel con más aire; se quitó el dropdown de categoría (los chips ya lo cubren).", porque: "Menos elementos sueltos y todo a la vista en una fila." },
-
-      { tipo: "nuevo", texto: "Botones «Me gusta» / «No me gusta» en cada trámite: el voto queda guardado en el navegador y viaja en el respaldo JSON.", porque: "Sirve para detectar qué mensajes conviene perfeccionar primero." },
-
-      { tipo: "limpieza", texto: "Se quitaron el filtro de código, la barra de Favoritos y el modo lectura; el hero se rediseñó con métricas en tarjetas.", porque: "Pedidos del usuario: interfaz más limpia y moderna." },
-
-      { tipo: "fix", texto: "Corregido el typo del CSS del desplegable de respaldo (.repaldo-det nunca aplicaba).", porque: "El texto informativo del respaldo no se mostraba con el estilo correcto." },
-
-    ],
-
-  },
-
-
-  {
-    version: "v2.1.0",
-    fecha: "10/12/2026",
-    titulo: "Ajustes pedidos: filtros en una sola fila, categoría Favoritos, ocultar buscador y sin relacionados",
-    cambios: [
-      { tipo: "mejora", texto: "El panel de filtros se muestra en una sola fila horizontal: búsqueda, categoría, código y chips juntos.", porque: "Menos altura ocupada y todas las opciones a la vista sin subir y bajar." },
-      { tipo: "nuevo", texto: "Categoría «★ Favoritos» al lado de Vehículos: muestra solo los trámites marcados con ☆, con su contador.", porque: "Acceso directo a lo que se responde todos los días, sin abrir la barra de favoritos." },
-      { tipo: "nuevo", texto: "Botón «Ocultar filtros» / «Mostrar filtros» en el encabezado del catálogo: esconde todo el buscador para scrollear con más espacio; la elección queda guardada.", porque: "Ganar altura de lectura cuando solo se quiere recorrer la lista." },
-      { tipo: "limpieza", texto: "Se quitó «Trámites relacionados» de todas las tarjetas.", porque: "Pedido explícito del usuario: esa función sobraba." },
-      { tipo: "fix", texto: "Los elementos con atributo hidden ya no se muestran por error: «Limpiar filtros» sin filtros activos, barras de favoritos/historial vacías, «Eliminados (0)» sin eliminados y avisos ocultos.", porque: "Reglas de display pisaban al atributo hidden; un reset [hidden] los oculta como corresponde." },
-    ],
-  },
-  {
-    version: "v2.0.0",
-    fecha: "10/12/2026",
-    titulo: "Rediseño completo: nuevo diseño, nuevas herramientas y limpieza del proyecto",
-    cambios: [
-      { tipo: "nuevo", texto: "Favoritos de trámites: estrella en cada tarjeta y barra «Favoritos» arriba del catálogo.", porque: "El mismo trámite se repite todos los días; ahora se llega a él en un toque." },
-      { tipo: "nuevo", texto: "Historial de búsquedas del catálogo y de mensajes copiados (con «Limpiar historial»).", porque: "Permite repetir una búsqueda o volver a copiar el último mensaje sin reescribirlo." },
-      { tipo: "nuevo", texto: "Trámites relacionados dentro de cada tarjeta abierta (misma categoría/código/palabras clave).", porque: "Al resolver un trámite, el hermano suele hacer falta sin buscar de nuevo." },
-      { tipo: "nuevo", texto: "Tema claro/oscuro con botón en la barra superior; respeta la preferencia del sistema.", porque: "Comodidad en oficinas con poca luz; la elección queda guardada." },
-      { tipo: "nuevo", texto: "Sección «Changelogs»: registro de cambios con el porqué de cada uno.", porque: "Cualquiera que use la página puede ver qué cambió y por qué, sin leer código." },
-      { tipo: "nuevo", texto: "Modo impresión: al imprimir se expanden todas las tarjetas y se ocultan botones.", porque: "Se puede imprimir el catálogo completo para consulta fuera de la PC." },
-      { tipo: "nuevo", texto: "Si el navegador bloquea la copia automática, el texto se muestra en un cuadro seleccionable con instrucciones.", porque: "Garantiza que el mensaje siempre se pueda obtener, en cualquier navegador o WebView." },
-      { tipo: "nuevo", texto: "Desplazamiento determinista e instantáneo al abrir trámites o navegar: el destino queda siempre visible bajo las barras fijas.", porque: "No depende de animaciones ni timers: funciona igual en cualquier dispositivo, pestaña o WebView." },
-      { tipo: "mejora", texto: "Diseño visual renovado: tarjetas, filtros fijos, chips, tablas de multas, hero con métricas y pie.", porque: "Lectura más clara y aspecto profesional sin perder ninguna información." },
-      { tipo: "mejora", texto: "Layout responsive probado en móvil (360px), tablet (768px) y escritorio (1440px); áreas táctiles ≥ 44px.", porque: "La página se usa también en celular y tablet del servicio." },
-      { tipo: "mejora", texto: "Etiqueta «Pendiente de validar» visible en los 8 trámites transversales.", porque: "Ese estado ya existía en los datos pero no se mostraba; evita responder con texto sin validar." },
-      { tipo: "mejora", texto: "Modo lectura y tema quedan guardados entre sesiones.", porque: "No hay que reconfigurar la vista cada vez que se abre la página." },
-      { tipo: "fix", texto: "Las ediciones de trámites transversales (T1–T11) ahora se reflejan en el catálogo y en Preguntas frecuentes.", porque: "En v1 el catálogo usaba copias internas de los transversales y las ediciones no se veían." },
-      { tipo: "fix", texto: "Los transversales T5, T9 y T10 (Vehículos) y T8 (Discapacidad) se muestran en la categoría que sus datos declaran; en v1 se forzaba «Multas» para todos.", porque: "Cada trámite aparece donde el usuario lo buscaría, según el propio dataset." },
-      { tipo: "fix", texto: "Barra de favoritos y contadores se sincronizan al eliminar/restaurar trámites.", porque: "Evita favoritos fantasma de trámites eliminados." },
-      { tipo: "limpieza", texto: "Proyecto depurado: duplicados byte-a-byte eliminados; versiones anteriores respaldadas en la carpeta backup/ con hashes SHA-256.", porque: "Sin archivos de sobra y con trazabilidad completa de cada versión." },
-    ],
-  },
-  {
-    version: "v1.1.0",
-    fecha: "05/12/2026",
-    titulo: "Versión estable con correcciones de accesibilidad táctil",
-    cambios: [
-      { tipo: "fix", texto: "Área táctil del enlace «Fuente oficial» ampliada (se detectó un objetivo de 68×18px en móvil).", porque: "Facilita tocar la fuente sin ampliar la página." },
-      { tipo: "limpieza", texto: "Registro de integridad con SHA-256 del archivo estable, el original y la copia.", porque: "Garantiza que ningún archivo fue alterado sin registro." },
-    ],
-  },
-  {
-    version: "v1.0.0",
-    fecha: "26/11/2026",
-    titulo: "Versión original del catálogo",
-    cambios: [
-      { tipo: "nuevo", texto: "Catálogo de 112 trámites con mensajes verbatim, buscador difuso, FAQ pregunta→trámite, costos de multas (Resolución 68/2022) con PDF, categorías de licencias (Manual 2025), departamentos y persistencia local.", porque: "Herramienta inicial para responder al público sin reescribir mensajes." },
-    ],
-  },
-];
-
-function renderChangelogs() {
-  const box = document.getElementById("changelogs-list");
-  const count = document.getElementById("changelogs-count");
-  if (!box) return;
-  if (count) count.textContent = CHANGES.length + " versiones";
-  box.innerHTML = "";
-  for (const c of CHANGES) {
-    const item = document.createElement("article");
-    item.className = "cl-item";
-    const head = document.createElement("div");
-    head.className = "cl-head";
-    const ver = document.createElement("span");
-    ver.className = "cl-version";
-    ver.textContent = c.version;
-    const fecha = document.createElement("span");
-    fecha.className = "cl-fecha";
-    fecha.textContent = c.fecha;
-    head.append(ver, fecha);
-    const titulo = document.createElement("h3");
-    titulo.className = "cl-titulo";
-    titulo.textContent = c.titulo;
-    const ul = document.createElement("ul");
-    ul.className = "cl-cambios";
-    for (const ch of c.cambios) {
-      const li = document.createElement("li");
-      const tipo = document.createElement("span");
-      tipo.className = "cl-tipo " + ch.tipo;
-      tipo.textContent = ch.tipo;
-      const cuerpo = document.createElement("span");
-      cuerpo.textContent = ch.texto;
-      const porque = document.createElement("span");
-      porque.className = "cl-porque";
-      porque.textContent = "Por qué: " + ch.porque;
-      cuerpo.appendChild(porque);
-      li.append(tipo, cuerpo);
-      ul.appendChild(li);
-    }
-    item.append(head, titulo, ul);
-    box.appendChild(item);
-  }
-}
-
-/* ============================ 18. RENDER PRINCIPAL ============================ */
 function render() {
   if (!Array.isArray(MESSAGES) || MESSAGES.length === 0) throw new Error("MESSAGES is empty");
   // Se recuerda cuál tarjeta estaba abierta para no cerrarla al repintar.
@@ -4072,7 +3834,6 @@ function initApp() {
   migrarPerfiles(); aplicarPrefijo(); buildPerfilUI(); wireCambios(); wireErrores();
   initTema();
   render();
-  renderChangelogs();
   renderErrores();
   renderHistorial();
   abrirDesdeHash();
@@ -4326,10 +4087,12 @@ function faqGuardar(pregunta, id) {
   return lista;
 }
 function faqBorrar(id) {
-  const lista = faqGuardadas().filter((f) => f.id !== String(id));
-  LS.set(FAQ_KEY, lista);
-  registrarCambio("faq", "Pregunta borrada", { id: String(id) });
-  return lista;
+  const lista = faqGuardadas();
+  const removed = lista.find((f) => f.id === String(id));
+  const nueva = lista.filter((f) => f.id !== String(id));
+  LS.set(FAQ_KEY, nueva);
+  registrarCambio("faq", "Pregunta borrada" + (removed ? ": " + removed.pregunta : ""), { id: String(id), pregunta: removed ? removed.pregunta : "" });
+  return nueva;
 }
 
 globalThis.__faqExport = () => faqGuardadas();
@@ -4352,8 +4115,7 @@ function faqResultadoNode(item, destacado) {
   const t1 = document.createElement("span"); t1.className = "tag"; t1.textContent = item.categoria || "";
   meta.append(t1);
   if (item.codigoMulta) { const t2 = document.createElement("span"); t2.className = "tag tag-codigo"; t2.textContent = "Art. " + item.codigoMulta; meta.append(t2); }
-  if (item.estado === "pendiente") meta.append(tagNode("Pendiente de validar", "tag tag-pendiente"));
-  const p = document.createElement("p");
+    const p = document.createElement("p");
   p.className = "texto";
   p.textContent = item.texto;
   const foot = document.createElement("div");
@@ -4587,7 +4349,7 @@ function fbDocId(nombre, pin) {
 }
 function fbSnapshots() {
   const datos = {};
-  for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-faqs", "im-depto-msgs"]) datos[k] = LS.get(k, null);
+  for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-faqs", "im-depto-msgs", "im-cambios", "im-errores"]) datos[k] = LS.get(k, null);
   const edits = {};
   if (CRYPTO_OK) {
     for (const k of Object.keys(MEM)) if (k.indexOf("im-edit-") === 0) edits[k.slice(8)] = MEM[k];
@@ -4622,7 +4384,7 @@ async function fbPull() {
     } else if (remoto.datos) datos = remoto.datos;
     if (!datos) return;
     _fbMerging = true;
-    for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-faqs", "im-depto-msgs"]) {
+    for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-faqs", "im-depto-msgs", "im-cambios", "im-errores"]) {
       if (datos[k] !== null && datos[k] !== undefined) LS.set(k, datos[k]);
     }
     for (const id of Object.keys(datos["im-edits"] || {})) LS.set("im-edit-" + id, datos["im-edits"][id]);

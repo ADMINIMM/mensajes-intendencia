@@ -5,10 +5,10 @@ Página única autocontenida (`Mensajes-Intendencia.html`), funciona offline en 
 
 - **Repo:** `franco1899/mensajes-intendencia` (público).
 - **Pages:** `https://franco1899.github.io/mensajes-intendencia/` (publica `index.html`).
-- **Estado:** v2.7.0 — `Mensajes-Intendencia.html` 1.455.008 B, SHA-256 `59fefdd13422f69288c93596f6ee42b1f91685d0934c52d698e4f6aa1c65af39`.
+- **Estado:** v2.8.0 — `Mensajes-Intendencia.html` 1.438.003 B, SHA-256 `2c136b408731fb282d9a6b9be5ef81789782eb0540bc8ac3f8efcaa96f002bd3`.
 - **Último commit:** v2.5.0 (local, aún sin publicar — pendiente auth). Working tree limpio.
 
-## Qué tiene (v2.7.0)
+## Qué tiene (v2.8.0)
 
 - **112 mensajes en estilo estructurado** (bloques con títulos contextuales: «Qué necesita:», «Costos:», «Dónde:», «Tenga en cuenta:»…), abren con «Referente a su consulta…» y terminan con «Más información». #95 = versión «mensaje 1» aprobada por el usuario.
 - Frase de reserva con la agenda propia en los 74 trámites con turno (3 solo teléfono).
@@ -18,7 +18,7 @@ Página única autocontenida (`Mensajes-Intendencia.html`), funciona offline en 
 - **Perfiles** con favoritos/ediciones/votos/cambios independientes + **PIN de 1–8 números**; pantalla de selección tipo streaming (avatar, ✎ editar, «Nuevo perfil», «Listo»), overlay opaco que cubre todo al abrir.
 - **Cambios automáticos por perfil**: notificación abajo a la derecha + botón «Cambios» abajo a la izquierda con «Descartar» 1 a 1.
 - **Sección «Errores»** (junto a Changelogs): formulario que guarda en el perfil y «Publicar en GitHub» (issue precargado).
-- «Guía rápida» reemplaza a «Preguntas frecuentes»; comparativo «original → actual» en Changelogs.
+- «Guía rápida» en 6 pasos simples; sección Changelogs eliminada de la página (historia en CHANGELOG.md).
 - Votos 👍/👎 guardados por perfil; filtros ocultables con píldora; botones/chips grandes; hero con métricas; responsive.
 
 ## Pendiente (TODO para la próxima sesión)

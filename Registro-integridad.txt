@@ -2,6 +2,26 @@ REGISTRO DE INTEGRIDAD — VERSIÓN ESTABLE v2.0.0 (rediseño completo)
 Fecha de registro: 2026-12-10 (America/Montevideo)
 
 ==================================================================
+REGISTRO v2.8.0 (12/12/2026) — cambios completos en nube + UI profesional
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1438003 bytes (saltos LF)
+SHA-256: 2c136b408731fb282d9a6b9be5ef81789782eb0540bc8ac3f8efcaa96f002bd3
+
+Cambios: logging de elimino/restaurar/orden/depto/error en im-cambios;
+tope de 80 quitado; Descartar marca descartado + Recuperar revierte;
+snapshot sync incluye im-cambios e im-errores (por perfil, cifrado);
+hero simplificado (sin eyebrow ni grilla de métricas, línea de métricas);
+Errores rediseñado (fila tipo+trámite, badge, botón primario); guía
+reescrita (6 pasos); topbar: brand-text oculto <900px; tag "Pendiente de
+validar" eliminado (tarjetas y licencias); sección Changelogs eliminada
+de la página (historia en CHANGELOG.md); tema claro refinado.
+
+Pruebas: node --check 5 scripts; navegador: flujo completo de cambios
+(eliminar/descartar/recuperar/fav, 102 entradas), hero, guía, errores,
+brand-text oculto, vars de tema, snapshot keys, tag fuera.
+
+==================================================================
 REGISTRO v2.7.0 (12/12/2026) — cifrado en reposo + botón perfil con avatar
 ==================================================================
 Mensajes-Intendencia.html / index.html
