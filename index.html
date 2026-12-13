@@ -1349,6 +1349,7 @@ section[id] { scroll-margin-top: calc(var(--topbar-h) + 12px); }
       <h2 class="perfil-overlay-title">¿Quién usa esta página?</h2>
       <div id="perfil-grid" class="perfil-grid" role="listbox" aria-label="Perfiles"></div>
       <button id="perfil-listo" class="btn btn-primary" type="button" hidden>Listo</button>
+<button id="perfil-guia" class="btn-guia" type="button">Ver guía rápida</button>
     </div>
   </div>
   <div id="perfil-modal" class="perfil-modal" hidden>
@@ -1910,8 +1911,9 @@ function importarPerfil(inp) {
 }
 // ---- Panel de cambios (abajo a la izquierda) ----
 function wireGuia() {
-  const b = document.getElementById("btn-guia");
-  if (b) b.addEventListener("click", () => { const g = document.getElementById("preguntas"); if (g) g.scrollIntoView({ behavior: "smooth", block: "start" }); });
+  const abrirGuia = () => { const o = document.getElementById("perfil-overlay"); if (o) o.hidden = true; const g = document.getElementById("preguntas"); if (g) g.scrollIntoView({ behavior: "smooth", block: "start" }); };
+  const b = document.getElementById("btn-guia"); if (b) b.addEventListener("click", abrirGuia);
+  const bg = document.getElementById("perfil-guia"); if (bg) bg.addEventListener("click", abrirGuia);
 }
 function wireCambios() {
   const btn = document.getElementById("btn-cambios");
