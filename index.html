@@ -4467,7 +4467,9 @@ async function fbPullLista() {
     if (remoteTs <= LS.get("lista-ts", 0)) return; // LWW: solo si el remoto es más nuevo
     guardarListaPerfiles(data.nombres || []); // REPLACE (no union) -> renombres no duplican
     LS.set("lista-ts", remoteTs);
-    if (typeof mostrarSelectorPerfiles === "function") mostrarSelectorPerfiles();
+    // Solo refresca el grid si el overlay YA está visible (no lo re-abra tras entrar)
+    const _ov = document.getElementById("perfil-overlay");
+    if (_ov && !_ov.hidden && typeof mostrarSelectorPerfiles === "function") mostrarSelectorPerfiles();
   } catch {}
 }
 function fbReportarError(tipo, tramite, desc) {
