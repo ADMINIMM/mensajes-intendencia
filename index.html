@@ -2118,6 +2118,18 @@ function nuevoPerfil() {
     })();
   });
 }
+
+// v3.1.0: logos predefinidos para el icono del perfil
+const PRESET_LOGOS = [
+  { id: "star",  svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="%23f5b301" d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.8 5.9 21.4l1.4-6.8L2.2 9.9l6.9-.8z"/></svg>' },
+  { id: "shield",svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="%232f855a" d="M12 2l8 3v6c0 5-3.4 8.4-8 11-4.6-2.6-8-6-8-11V5z"/></svg>' },
+  { id: "bolt",  svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="%23d53f8c" d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg>' },
+  { id: "car",   svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="%233182ce" d="M5 11l1.5-4.5h11L19 11v6h-2v-2H7v2H5z"/></svg>' },
+  { id: "doc",   svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="%23718096" d="M6 2h9l5 5v15H6z"/></svg>' },
+  { id: "heart", svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="%23e53e3e" d="M12 21s-8-5.3-8-11a4.6 4.6 0 0 1 8-3.2A4.6 4.6 0 0 1 20 10c0 5.7-8 11-8 11z"/></svg>' },
+];
+function logoDataURL(svg) { return "data:image/svg+xml;utf8," + svg; }
+
 function editarPerfil(nombre) {
   abrirPerfilModal("Editar " + nombre, [
     { name: "nombre", label: "Nombre", value: nombre },
@@ -2157,6 +2169,27 @@ function editarPerfil(nombre) {
     if (perfilActivo() === nombre) { try { localStorage.setItem(PERFIL_ACTIVO_KEY, nuevo); } catch {} aplicarPrefijo(); }
     mostrarSelectorPerfiles(); buildPerfilUI();
   });
+  // v3.1.0: sección de icono (preview + logos predefinidos) en el modal
+  const _body = document.getElementById("perfil-modal-body");
+  if (_body) {
+    const sec = document.createElement("div"); sec.className = "field"; sec.style.marginTop = "6px";
+    const cur = LS.get("im-avatar", null);
+    const prev = document.createElement("div");
+    prev.style.cssText = "width:64px;height:64px;border-radius:50%;overflow:hidden;border:2px solid var(--border);display:flex;align-items:center;justify-content:center;background:var(--surface);font-weight:700";
+    const setPrev = (src) => { prev.innerHTML = ""; if (src) { const im = document.createElement("img"); im.src = src; im.style.cssText = "width:100%;height:100%;object-fit:cover"; prev.appendChild(im); } else prev.textContent = iniciales(nombre); };
+    setPrev(cur && typeof cur === "string" && cur.indexOf("data:") === 0 ? cur : null);
+    sec.appendChild(prev);
+    const row = document.createElement("div"); row.style.cssText = "display:flex;gap:8px;flex-wrap:wrap;margin-top:8px";
+    for (const lg of PRESET_LOGOS) {
+      const b = document.createElement("button"); b.type = "button"; b.title = lg.id;
+      b.style.cssText = "width:40px;height:40px;border-radius:50%;border:1px solid var(--border);background:var(--surface);cursor:pointer;padding:5px";
+      b.innerHTML = lg.svg;
+      b.onclick = () => { LS.set("im-avatar", logoDataURL(lg.svg)); setPrev(logoDataURL(lg.svg)); };
+      row.appendChild(b);
+    }
+    sec.appendChild(row);
+    _body.appendChild(sec);
+  }
 }
 function mostrarSelectorPerfiles() {
   const grid = document.getElementById("perfil-grid");
