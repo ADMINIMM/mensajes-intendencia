@@ -4451,7 +4451,9 @@ async function fbPush() {
 function fbSyncLista() {
   if (!window_FB) return;
   try {
-    window_FB.setDoc(window_FB.doc(window_FB.db, "lista", "global"), { nombres: listaPerfiles(), actualizado: Date.now() }).catch(() => {});
+    const ts = Date.now();
+    window_FB.setDoc(window_FB.doc(window_FB.db, "lista", "global"), { nombres: listaPerfiles(), actualizado: ts }).catch(() => {});
+    try { localStorage.setItem("lista-ts", String(ts)); } catch {} // evita el eco (no dispara push de perfil)
   } catch {}
 }
 async function fbPullLista() {
@@ -4464,7 +4466,7 @@ async function fbPullLista() {
     if (remoteTs <= LS.get("lista-ts", 0)) return; // LWW: solo si el remoto es más nuevo
     guardarListaPerfiles(data.nombres || []); // REPLACE (no union) -> renombres no duplican
     LS.set("lista-ts", remoteTs);
-    if (typeof renderPerfilGrid === "function") renderPerfilGrid();
+    if (typeof mostrarSelectorPerfiles === "function") mostrarSelectorPerfiles();
   } catch {}
 }
 function fbReportarError(tipo, tramite, desc) {
