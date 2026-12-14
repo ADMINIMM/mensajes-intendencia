@@ -1,6 +1,10 @@
 # Los 115 mensajes tal cual están (con links)
 
-## 1 — Habilitación de ambulancias  \[Vehículos\]
+## 1 — Habilitación de ambulancias  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/habilitacion/ambulancias
 
@@ -37,7 +41,11 @@ Reserve día y hora en la agenda web: https://www.montevideo.gub.uy/sae/agendarR
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/habilitacion/ambulancias
 
-## 2 — Adjudicación de matrículas  \[Vehículos\]
+## 2 — Adjudicación de matrículas  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/adjudicacion-de-matriculas
 
@@ -66,7 +74,11 @@ Si en Sucive el vehículo figura como "SIN TITULAR ASIGNADO – DESVINCULACIÓN"
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/adjudicacion-de-matriculas
 
-## 3 — Cuidadores de vehículos  \[Estacionamiento\]
+## 3 — Cuidadores de vehículos  
+
+$$
+Estacionamiento
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/permiso/cuidadores-de-vehiculos
 
@@ -94,7 +106,11 @@ El trámite se realiza únicamente con agenda previa solicitada por vía telefó
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/permiso/cuidadores-de-vehiculos
 
-## 4 — Desafectación de permisos de ambulancias, remises, taxis y escolares  \[Vehículos\]
+## 4 — Desafectación de permisos de ambulancias, remises, taxis y escolares  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/desafectacion-de-ambulancia
 
@@ -123,7 +139,11 @@ Reserve día y hora en la agenda web: https://www.montevideo.gub.uy/sae/agendarR
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/desafectacion-de-ambulancia
 
-## 5 — Exoneración de patente de vehículos eléctricos  \[Vehículos\]
+## 5 — Exoneración de patente de vehículos eléctricos  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-vehiculos-electricos
 
@@ -144,7 +164,11 @@ Tenga en cuenta:
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-vehiculos-electricos
 
-## 6 — Matrícula de prueba  \[Vehículos\]
+## 6 — Matrícula de prueba  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/registro/matricula-de-prueba
 
@@ -160,7 +184,7 @@ Qué necesita:
 
 Costos:
 
-* \$3.304,82 por chapa y \$41.826 de patente anual (importes reajustables anualmente).
+* \$3.304,82 por chapa y $41.826 de patente anual (importes reajustables anualmente).
 
 Dónde:
 Se tramita con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
@@ -172,7 +196,11 @@ Para reservar día y hora: puede agendarse por WhatsApp al 099 019 500, llamando
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/registro/matricula-de-prueba
 
-## 7 — Rebaje de cordón  \[Estacionamiento\]
+## 7 — Rebaje de cordón  
+
+$$
+Estacionamiento
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/rebaje-de-cordon
 
@@ -204,7 +232,11 @@ La obra la ejecuta quien solicita el trámite. La Intendencia dispone de 5 días
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/rebaje-de-cordon
 
-## 8 — Registro de academias de conducir  \[Licencias\]
+## 8 — Registro de academias de conducir  
+
+$$
+Licencias
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/registro/academias-de-conducir
 
@@ -228,7 +260,11 @@ La documentación se presenta en formato digital (PDF o JPG) al correo solicitud
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/registro/academias-de-conducir
 
-## 9 — Servicio de guinche  \[Vehículos\]
+## 9 — Servicio de guinche  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/denuncia/servicio-de-guinche
 
@@ -250,7 +286,11 @@ Se priorizan las denuncias de entradas de garaje obstruidas. Debe aguardar en el
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/denuncia/servicio-de-guinche
 
-## 10 — Abono residente (estacionamiento tarifado)  \[Estacionamiento\]
+## 10 — Abono residente (estacionamiento tarifado)  
+
+$$
+Estacionamiento
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/abono-residente-estacionamiento-tarifado
 
@@ -278,7 +318,11 @@ Reserve día y hora en la agenda web: https://www.montevideo.gub.uy/sae/agendarR
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/abono-residente-estacionamiento-tarifado
 
-## 11 — Baja total del vehículo  \[Vehículos\]
+## 11 — Baja total del vehículo  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/baja-total-del-vehiculo
 
@@ -320,7 +364,11 @@ En caso de hurto o restos dispone de 90 días corridos desde la denuncia para tr
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/baja-total-del-vehiculo
 
-## 12 — Cambio de afectación (matrículas)  \[Vehículos\]
+## 12 — Cambio de afectación (matrículas)  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-afectacion-matriculas
 
@@ -350,7 +398,11 @@ Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (P
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-afectacion-matriculas
 
-## 13 — Constancia de matrículas anteriores  \[Vehículos\]
+## 13 — Constancia de matrículas anteriores  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/constancia-de-matriculas-anteriores
 
@@ -364,7 +416,11 @@ El trámite no tiene costo y se gestiona 100% en línea ingresando al sitio web 
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/constancia-de-matriculas-anteriores
 
-## 14 — Empadronamiento de vehículos importados  \[Vehículos\]
+## 14 — Empadronamiento de vehículos importados  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-importados
 
@@ -395,7 +451,11 @@ Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (P
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-importados
 
-## 15 — Empadronamiento de vehículos nacionales  \[Vehículos\]
+## 15 — Empadronamiento de vehículos nacionales  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-nacionales
 
@@ -426,7 +486,11 @@ Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (P
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-nacionales
 
-## 16 — Entrega transitoria de matrículas  \[Vehículos\]
+## 16 — Entrega transitoria de matrículas  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/entrega-transitoria-de-matriculas
 
@@ -449,7 +513,11 @@ Para reservar día y hora: puede agendarse por WhatsApp al 099 019 500, llamando
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/entrega-transitoria-de-matriculas
 
-## 17 — Inspección anual de ambulancias  \[Vehículos\]
+## 17 — Inspección anual de ambulancias  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/inspeccion/inspeccion-anual-de-ambulancias
 
@@ -480,7 +548,11 @@ Reserve día y hora en la agenda web: https://www.montevideo.gub.uy/sae/agendarR
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/inspeccion/inspeccion-anual-de-ambulancias
 
-## 18 — Inspección anual de taxímetros  \[Vehículos\]
+## 18 — Inspección anual de taxímetros  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/inspeccion/inspeccion-anual-de-taximetros
 
@@ -513,7 +585,11 @@ Según el cronograma vigente, pasan por inspección técnica presencial en Peder
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/inspeccion/inspeccion-anual-de-taximetros
 
-## 19 — Inspección de remises  \[Vehículos\]
+## 19 — Inspección de remises  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/inspeccion/inspeccion-anual-de-remises
 
@@ -542,7 +618,11 @@ Reserve día y hora en la agenda web: https://www.montevideo.gub.uy/sae/agendarR
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/inspeccion/inspeccion-anual-de-remises
 
-## 20 — Modificación de domicilio constituido (Sucive)  \[Vehículos\]
+## 20 — Modificación de domicilio constituido (Sucive)  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/modificacion-domicilio-constituido-sucive
 
@@ -563,7 +643,11 @@ El trámite no tiene costo. Puede realizarlo de forma presencial en el Servicio 
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/modificacion-domicilio-constituido-sucive
 
-## 21 — Re-alta del vehículo  \[Vehículos\]
+## 21 — Re-alta del vehículo  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/re-alta-del-vehiculo
 
@@ -598,7 +682,11 @@ Los vehículos adquiridos en remate que estaban dados de baja se atienden sin ag
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/re-alta-del-vehiculo
 
-## 22 — Vehículo abandonado (reclamo)  \[Vehículos\]
+## 22 — Vehículo abandonado (reclamo)  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/denuncia/reclamo-de-vehiculo-abandonado
 
@@ -618,7 +706,11 @@ Complete el formulario web disponible en el enlace de más información (o comun
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/denuncia/reclamo-de-vehiculo-abandonado
 
-## 23 — Antecedente de licencia de conducir  \[Licencias\]
+## 23 — Antecedente de licencia de conducir  
+
+$$
+Licencias
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/certificado/antecedente-de-licencia-de-conducir
 
@@ -639,13 +731,17 @@ Canje en el exterior:
 
 * España: el trámite lo inicia directamente la Dirección General de Tráfico (DGT) en España y está exonerado de pago.
 
-* Otros países sin convenio: el certificado se retira aproximadamente a los 10 días hábiles y luego debe apostillarse en el Ministerio de Relaciones Exteriores (trámite con costo).
+* Otros países sin convenio: el certificado se retira aproximadamente a los 10 días hiles y luego debe apostillarse en el Ministerio de Relaciones Exteriores (trámite con costo).
 
 Para reservar día y hora: puede agendarse por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/certificado/antecedente-de-licencia-de-conducir
 
-## 24 — Análisis de impacto de tránsito  \[Vehículos\]
+## 24 — Análisis de impacto de tránsito  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/analisis-de-impacto-de-transito
 
@@ -673,7 +769,11 @@ En locales industriales de 3.000 a 6.000 m², comercios de abastecimiento de má
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/analisis-de-impacto-de-transito
 
-## 25 — Cese de espacio para estacionamiento  \[Estacionamiento\]
+## 25 — Cese de espacio para estacionamiento  
+
+$$
+Estacionamiento
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cese-de-espacio-para-estacionamiento
 
@@ -686,7 +786,11 @@ Por consultas o seguimiento: puede comunicarse con el Servicio de Ingeniería de
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cese-de-espacio-para-estacionamiento
 
-## 26 — Contravención por circular sin libreta  \[Multas\]
+## 26 — Contravención por circular sin libreta  
+
+$$
+Multas
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/contravencion-por-circular-sin-libreta
 
@@ -703,7 +807,11 @@ Si quien conducía contaba con libreta vigente al momento de la infracción, el 
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/contravencion-por-circular-sin-libreta
 
-## 27 — Descargo de contravenciones de tránsito  \[Multas\]
+## 27 — Descargo de contravenciones de tránsito  
+
+$$
+Multas
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/descargo-de-contravenciones-de-transito
 
@@ -729,7 +837,11 @@ Reserve día y hora en la agenda web: https://www.montevideo.gub.uy/sae/agendarR
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/descargo-de-contravenciones-de-transito
 
-## 28 — Empadronamiento de vehículos de remate  \[Vehículos\]
+## 28 — Empadronamiento de vehículos de remate  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-de-remate
 
@@ -761,7 +873,11 @@ Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (P
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-de-remate
 
-## 29 — Empadronamiento de vehículos de turismo  \[Vehículos\]
+## 29 — Empadronamiento de vehículos de turismo  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-afectacion-turismo
 
@@ -795,7 +911,11 @@ Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (P
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-afectacion-turismo
 
-## 30 — Empadronamiento de vehículos diplomáticos  \[Vehículos\]
+## 30 — Empadronamiento de vehículos diplomáticos  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-afectacion-diplomatico
 
@@ -822,7 +942,11 @@ Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (P
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-afectacion-diplomatico
 
-## 31 — Empadronamiento de vehículos para ediles y edilas  \[Vehículos\]
+## 31 — Empadronamiento de vehículos para ediles y edilas  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-afectacion-edil
 
@@ -849,7 +973,11 @@ Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (P
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-afectacion-edil
 
-## 32 — Empadronamiento de vehículos para médicos y médicas  \[Vehículos\]
+## 32 — Empadronamiento de vehículos para médicos y médicas  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-afectacion-medico
 
@@ -878,7 +1006,11 @@ Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (P
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-afectacion-medico
 
-## 33 — Exoneración de patente de rodados por hurto o siniestro  \[Vehículos\]
+## 33 — Exoneración de patente de rodados por hurto o siniestro  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-de-rodados-por-hurto
 
@@ -900,7 +1032,11 @@ Por consultas: ingresos.vehiculares@imm.gub.uy o al teléfono 1950 (internos 953
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-de-rodados-por-hurto
 
-## 34 — Inspección anual de vehículos escolares  \[Vehículos\]
+## 34 — Inspección anual de vehículos escolares  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/inspeccion/inspeccion-anual-de-vehiculos-escolares
 
@@ -936,7 +1072,11 @@ Reserve día y hora en la agenda web: https://www.montevideo.gub.uy/sae/agendarR
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/inspeccion/inspeccion-anual-de-vehiculos-escolares
 
-## 35 — Modificación de reserva de espacio para estacionamiento  \[Estacionamiento\]
+## 35 — Modificación de reserva de espacio para estacionamiento  
+
+$$
+Estacionamiento
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/modificacion-de-espacio-para-estacionamiento
 
@@ -963,7 +1103,11 @@ Complete y envíe el formulario web disponible en el enlace de más información
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/modificacion-de-espacio-para-estacionamiento
 
-## 36 — Reserva de espacio para estacionamiento  \[Estacionamiento\]
+## 36 — Reserva de espacio para estacionamiento  
+
+$$
+Estacionamiento
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/reserva-de-espacio-para-estacionamiento
 
@@ -990,7 +1134,11 @@ Complete y envíe el formulario web disponible en el enlace de más información
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/reserva-de-espacio-para-estacionamiento
 
-## 37 — Retiro y adjudicación de matrículas  \[Vehículos\]
+## 37 — Retiro y adjudicación de matrículas  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/retiro-y-adjudicacion-de-matriculas
 
@@ -1022,7 +1170,11 @@ Si en Sucive el vehículo figura como "SIN TITULAR ASIGNADO – DESVINCULACIÓN"
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/retiro-y-adjudicacion-de-matriculas
 
-## 38 — Baja de abono de estacionamiento tarifado  \[Estacionamiento\]
+## 38 — Baja de abono de estacionamiento tarifado  
+
+$$
+Estacionamiento
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cese-de-abono-de-estacionamiento-tarifado
 
@@ -1041,7 +1193,11 @@ Tenga en cuenta:
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cese-de-abono-de-estacionamiento-tarifado
 
-## 39 — Duplicado de licencia de conducir  \[Licencias\]
+## 39 — Duplicado de licencia de conducir  
+
+$$
+Licencias
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/duplicado-de-la-licencia-de-conducir
 
@@ -1069,7 +1225,11 @@ Se realiza con agenda previa en el Despacho de Conductores (Intendencia de Monte
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/duplicado-de-la-licencia-de-conducir
 
-## 40 — Empadronamiento de transporte profesional de carga  \[Vehículos\]
+## 40 — Empadronamiento de transporte profesional de carga  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-importados-afectacion-transporte
 
@@ -1099,7 +1259,11 @@ Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (P
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-importados-afectacion-transporte
 
-## 41 — Evaluación médica para afectación por Ley 13.102 o Decreto 22.515  \[Discapacidad\]
+## 41 — Evaluación médica para afectación por Ley 13.102 o Decreto 22.515  
+
+$$
+Discapacidad
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/evaluacion-medica-para-personas-con-discapacidad
 
@@ -1126,7 +1290,11 @@ Se realiza con agenda previa en el Edificio Sede (Av. 18 de Julio 1360, primer s
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/evaluacion-medica-para-personas-con-discapacidad
 
-## 42 — Exoneración de patente de institución social  \[Vehículos\]
+## 42 — Exoneración de patente de institución social  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-de-rodados-de-institucion-social
 
@@ -1158,7 +1326,11 @@ Reserve día y hora en la agenda web: https://www.montevideo.gub.uy/sae/agendarR
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-de-rodados-de-institucion-social
 
-## 43 — Exoneración de patente para matrículas SDI  \[Discapacidad\]
+## 43 — Exoneración de patente para matrículas SDI  
+
+$$
+Discapacidad
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-de-rodados-por-afectacion-discapacitado
 
@@ -1179,7 +1351,11 @@ Tenga en cuenta:
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-de-rodados-por-afectacion-discapacitado
 
-## 44 — Exoneración de patente por secuestro judicial  \[Vehículos\]
+## 44 — Exoneración de patente por secuestro judicial  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-de-rodados-por-secuestro-judicial
 
@@ -1205,7 +1381,11 @@ Reserve día y hora en la agenda web: https://www.montevideo.gub.uy/sae/agendarR
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-de-rodados-por-secuestro-judicial
 
-## 45 — Liberación de vehículos guinchados (excepto estacionamiento)  \[Multas\]
+## 45 — Liberación de vehículos guinchados (excepto estacionamiento)  
+
+$$
+Multas
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/liberacion-vehiculos-guinchados-excepto-por-estacionamiento
 
@@ -1221,7 +1401,6 @@ Qué necesita:
 
 * Licencia de conducir vigente de quien retira el vehículo (debe ser el conductor identificado en el procedimiento, el titular municipal, el titular registral o el poseedor certificado).
 
-
 Cómo se hace:
 Reserve día y hora en la agenda web y preséntese en el Servicio de Inspección de Tránsito (San José 1390), de lunes a viernes de 10:15 a 15:45 h, para obtener la orden de liberación con la cual retirar el vehículo en el depósito municipal (General Flores 3828 bis, de lunes a viernes de 8:00 a 15:00 h).
 
@@ -1231,7 +1410,11 @@ Reserve día y hora en la agenda web: https://www.montevideo.gub.uy/sae/agendarR
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/liberacion-vehiculos-guinchados-excepto-por-estacionamiento
 
-## 46 — Cambio de datos técnicos: baja de motor  \[Vehículos\]
+## 46 — Cambio de datos técnicos: baja de motor  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-baja-de-motor
 
@@ -1249,14 +1432,18 @@ Qué necesita:
 
 Costos:
 
-* \$1.779,52 por la nueva libreta de circulación y \$1.271,09 por el certificado de baja de motor (valores ajustables en enero).
+* \$1.779,52 por la nueva libreta de circulación y $1.271,09 por el certificado de baja de motor (valores ajustables en enero).
 
 Dónde y cómo se agenda:
 Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219). Reserve por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-baja-de-motor
 
-## 47 — Cambio de datos técnicos: cambio de carrocería  \[Vehículos\]
+## 47 — Cambio de datos técnicos: cambio de carrocería  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-cambio-de-carroceria
 
@@ -1285,7 +1472,11 @@ Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (P
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-cambio-de-carroceria
 
-## 48 — Cambio de datos técnicos: cambio de combustible  \[Vehículos\]
+## 48 — Cambio de datos técnicos: cambio de combustible  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-cambio-de-combustible
 
@@ -1314,7 +1505,11 @@ Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (P
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-cambio-de-combustible
 
-## 49 — Cambio de datos técnicos: cambio de ejes  \[Vehículos\]
+## 49 — Cambio de datos técnicos: cambio de ejes  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-cambio-de-ejes
 
@@ -1343,7 +1538,11 @@ Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (P
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-cambio-de-ejes
 
-## 50 — Cambio de datos técnicos: supletorio de chasis  \[Vehículos\]
+## 50 — Cambio de datos técnicos: supletorio de chasis  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-supletorio-de-chasis
 
@@ -1380,7 +1579,11 @@ Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (P
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-supletorio-de-chasis
 
-## 51 — Cambio de datos técnicos: supletorio de motor  \[Vehículos\]
+## 51 — Cambio de datos técnicos: supletorio de motor  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-supletorio-de-motor
 
@@ -1415,7 +1618,11 @@ Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (P
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-supletorio-de-motor
 
-## 52 — Devolución de importe de patente  \[Vehículos\]
+## 52 — Devolución de importe de patente  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/devolucion-de-importe-de-patente-de-rodados
 
@@ -1445,7 +1652,11 @@ Reserve día y hora en la agenda web: https://www.montevideo.gub.uy/sae/agendarR
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/devolucion-de-importe-de-patente-de-rodados
 
-## 53 — Duplicado de libreta de propiedad  \[Vehículos\]
+## 53 — Duplicado de libreta de propiedad  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/duplicado-de-libreta-de-propiedad-del-vehiculo
 
@@ -1474,7 +1685,11 @@ Casos especiales: Si actúa un representante o tercero, aporte poder o carta pod
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/duplicado-de-libreta-de-propiedad-del-vehiculo
 
-## 54 — Empadronamiento por discapacidad (Ley 13.102)  \[Discapacidad\]
+## 54 — Empadronamiento por discapacidad (Ley 13.102)  
+
+$$
+Discapacidad
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-importados-afectacion-discapacitado-por
 
@@ -1499,7 +1714,11 @@ Tenga en cuenta: La exoneración de patente aplica únicamente mientras el vehí
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-importados-afectacion-discapacitado-por
 
-## 55 — Extravío o hurto del carné de cuidadores de vehículos  \[Estacionamiento\]
+## 55 — Extravío o hurto del carné de cuidadores de vehículos  
+
+$$
+Estacionamiento
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/denuncia/extravio-del-carne-de-cuidadores-de-vehiculos
 
@@ -1516,7 +1735,11 @@ El trámite no tiene costo. Reserve día y hora llamando al 1950 (internos 9541 
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/denuncia/extravio-del-carne-de-cuidadores-de-vehiculos
 
-## 56 — Licencia de conducir para personas con discapacidad  \[Discapacidad\]
+## 56 — Licencia de conducir para personas con discapacidad  
+
+$$
+Discapacidad
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-para-personas-con-discapacidad
 
@@ -1548,7 +1771,7 @@ Costos:
 
 * Examen médico en IM: \$760.
 
-* Derecho de aspirante: \$2.393 (renovaciones posteriores según vigencia médica: \$3.032 por 10 años, \$1.082 por 5 años, \$593 por 2 años con diabetes).
+* Derecho de aspirante: \$2.393 (renovaciones posteriores según vigencia médica: $3.032 por 10 años, $1.082 por 5 años, $593 por 2 años con diabetes).
 
 * Se abona en Tesorería (piso 1), tótems de débito, RedPagos, Abitab o medios electrónicos.
 
@@ -1557,7 +1780,11 @@ La primera instancia es la evaluación médica en el Servicio de Contralor de Co
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-para-personas-con-discapacidad
 
-## 57 — Reempadronamiento de otras intendencias  \[Vehículos\]
+## 57 — Reempadronamiento de otras intendencias  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/reempadronamiento-de-vehiculos-provenientes-de-otras-intendencias
 
@@ -1590,7 +1817,11 @@ Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (P
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/reempadronamiento-de-vehiculos-provenientes-de-otras-intendencias
 
-## 58 — Sustitución de matrículas por defecto de fábrica  \[Vehículos\]
+## 58 — Sustitución de matrículas por defecto de fábrica  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramite/sustitucion-de-matriculas-por-defecto-de-fabrica
 
@@ -1621,7 +1852,11 @@ Cómo se hace:
 
 Más información: https://tramites.montevideo.gub.uy/tramite/sustitucion-de-matriculas-por-defecto-de-fabrica
 
-## 59 — Transferencia por subasta pública  \[Vehículos\]
+## 59 — Transferencia por subasta pública  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/transferencia-de-vehiculos-adquiridos-por-subasta-publica
 
@@ -1640,7 +1875,11 @@ Se realiza de forma presencial en Escribanía de la Intendencia (Edificio Sede, 
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/transferencia-de-vehiculos-adquiridos-por-subasta-publica
 
-## 60 — Examen práctico de manejo por academia  \[Licencias\]
+## 60 — Examen práctico de manejo por academia  
+
+$$
+Licencias
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-por-primera-vez-hasta-79-anos-categoria-a
 
@@ -1664,7 +1903,11 @@ Pista de pruebas del Servicio de Contralor de Conductores (Rambla Presidente Wil
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-por-primera-vez-hasta-79-anos-categoria-a
 
-## 61 — Examen práctico de manejo particular  \[Licencias\]
+## 61 — Examen práctico de manejo particular  
+
+$$
+Licencias
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-por-primera-vez-hasta-79-anos-categoria-a
 
@@ -1689,7 +1932,11 @@ No está permitido rendir el examen práctico con vehículos de matrícula STX (
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-por-primera-vez-hasta-79-anos-categoria-a
 
-## 62 — Cambio de categoría de licencia de conducir  \[Licencias\]
+## 62 — Cambio de categoría de licencia de conducir  
+
+$$
+Licencias
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-categoria-de-licencia-de-conducir
 
@@ -1707,14 +1954,18 @@ Qué necesita:
 
 Costos:
 
-* \$2.393 de derecho de trámite, más el examen médico: arancel de clínica habilitada para amateur o \$760 en la IM para profesional/G3.
+* \$2.393 de derecho de trámite, más el examen médico: arancel de clínica habilitada para amateur o $760 en la IM para profesional/G3.
 
 Dónde y cómo se agenda:
-Reserve por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web SAE, y concurra al Servicio de Contralor de Conductores (Edificio Sede, Av. 18 de Julio 1360, primer subsuelo). Los cupos se habilitan todos los días a las 8:00 h.
+Reserve por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml, y concurra al Servicio de Contralor de Conductores (Edificio Sede, Av. 18 de Julio 1360, primer subsuelo). Los cupos se habilitan todos los días a las 8:00 h.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-categoria-de-licencia-de-conducir
 
-## 63 — Cambio de datos técnicos: cambio de motor  \[Vehículos\]
+## 63 — Cambio de datos técnicos: cambio de motor  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-cambio-de-motor
 
@@ -1747,7 +1998,11 @@ Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (P
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-cambio-de-motor
 
-## 64 — Cambio de datos técnicos: modificación de características  \[Vehículos\]
+## 64 — Cambio de datos técnicos: modificación de características  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-modificacion-de-caracteristicas
 
@@ -1774,7 +2029,11 @@ Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (P
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-modificacion-de-caracteristicas
 
-## 65 — Modificación de datos del titular (vehículos)  \[Vehículos\]
+## 65 — Modificación de datos del titular (vehículos)  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-del-titular-vehiculos
 
@@ -1797,7 +2056,11 @@ Se realiza de forma presencial en el Servicio de Contralor y Registro Vehicular 
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-del-titular-vehiculos
 
-## 66 — Cambio de nombre de licencia de conducir  \[Licencias\]
+## 66 — Cambio de nombre de licencia de conducir  
+
+$$
+Licencias
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-nombre-de-licencia-de-conducir
 
@@ -1822,7 +2085,11 @@ Se realiza con agenda previa en el Despacho de Conductores (Edificio Sede, Av. 1
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-nombre-de-licencia-de-conducir
 
-## 67 — Certificado de afectación o desafectación de vehículo  \[Vehículos\]
+## 67 — Certificado de afectación o desafectación de vehículo  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/certificado/afectacion-o-desafectacion-de-vehiculo
 
@@ -1845,7 +2112,11 @@ Reserve día y hora en la agenda web: https://www.montevideo.gub.uy/sae/agendarR
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/certificado/afectacion-o-desafectacion-de-vehiculo
 
-## 68 — Certificado de empadronamiento / historial vehicular  \[Vehículos\]
+## 68 — Certificado de empadronamiento / historial vehicular  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/certificado/de-empadronamiento-de-vehiculo
 
@@ -1861,7 +2132,11 @@ Por consultas: vehiculos@imm.gub.uy.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/certificado/de-empadronamiento-de-vehiculo
 
-## 69 — Permiso de circulación provisorio (Sucive)  \[Vehículos\]
+## 69 — Permiso de circulación provisorio (Sucive)  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/permiso/de-circulacion-provisorio
 
@@ -1878,7 +2153,11 @@ Cómo se hace:
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/permiso/de-circulacion-provisorio
 
-## 70 — Convenio de pago de patente de rodados  \[Vehículos\]
+## 70 — Convenio de pago de patente de rodados  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramite/convenios-de-patente-de-rodados-y-multas-de-transito
 
@@ -1889,6 +2168,7 @@ Qué necesita:
 * Cédula de identidad vigente de quien firma el convenio.
 
 * Libreta de propiedad del vehículo (DIV) o documentación que acredite la titularidad o posesión (título, compraventa con firmas certificadas o certificado notarial).
+
 * Constancia de domicilio en Montevideo (factura de IM, UTE, OSE, Antel o certificado notarial; no se acepta constancia policial).
 
 * Abonar la entrega inicial (primera cuota) al momento de suscribir el convenio.
@@ -1905,7 +2185,11 @@ Reserve día y hora en la agenda web: https://www.montevideo.gub.uy/sae/agendarR
 
 Más información: https://tramites.montevideo.gub.uy/tramite/convenios-de-patente-de-rodados-y-multas-de-transito
 
-## 71 — Convenio de pago de multas de tránsito  \[Multas\]
+## 71 — Convenio de pago de multas de tránsito  
+
+$$
+Multas
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramite/convenios-de-patente-de-rodados-y-multas-de-transito
 
@@ -1932,7 +2216,11 @@ Reserve día y hora en la agenda web: https://www.montevideo.gub.uy/sae/agendarR
 
 Más información: https://tramites.montevideo.gub.uy/tramite/convenios-de-patente-de-rodados-y-multas-de-transito
 
-## 72 — Consulta de infracciones de tránsito y descarga de boletas  \[Multas\]
+## 72 — Consulta de infracciones de tránsito y descarga de boletas  
+
+$$
+Multas
+$$
 
 Link: https://tramites.montevideo.gub.uy/consultainfracciones
 
@@ -1953,7 +2241,11 @@ Tenga en cuenta:
 
 Más información: https://tramites.montevideo.gub.uy/consultainfracciones
 
-## 73 — Permiso de circulación en zona peatonal / calles cortadas  \[Vehículos\]
+## 73 — Permiso de circulación en zona peatonal / calles cortadas  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/permiso/circulacion-en-zona-peatonal
 
@@ -1974,7 +2266,11 @@ El trámite no tiene costo. Complete y envíe el formulario web disponible en el
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/permiso/circulacion-en-zona-peatonal
 
-## 74 — Autorización de corte de calle o desvío de tránsito  \[Vehículos\]
+## 74 — Autorización de corte de calle o desvío de tránsito  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/permiso/corte-de-calle
 
@@ -1997,7 +2293,11 @@ Por consultas: Servicio de Ingeniería de Tránsito, teléfono 1950 3870 (lunes 
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/permiso/corte-de-calle
 
-## 75 — Denuncia de vehículo mal estacionado (en vereda, rampa o cordón rojo)  \[Estacionamiento\]
+## 75 — Denuncia de vehículo mal estacionado (en vereda, rampa o cordón rojo)  
+
+$$
+Estacionamiento
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/denuncia/vehiculo-mal-estacionado
 
@@ -2019,7 +2319,11 @@ Qué datos debe aportar:
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/denuncia/vehiculo-mal-estacionado
 
-## 76 — Exoneración de patente de rodados por antigüedad (vehículos clásicos / anteriores a 1975)  \[Vehículos\]
+## 76 — Exoneración de patente de rodados por antigüedad (vehículos clásicos / anteriores a 1975)  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-por-antiguedad
 
@@ -2037,7 +2341,11 @@ Por consultas: ingresos.vehiculares@imm.gub.uy o al teléfono 1950 (internos 953
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-por-antiguedad
 
-## 77 — Exoneración de patente para taxis y remises  \[Vehículos\]
+## 77 — Exoneración de patente para taxis y remises  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-taxis-y-remises
 
@@ -2055,7 +2363,11 @@ Por consultas: ingresos.vehiculares@imm.gub.uy o al teléfono 1950 (interno 9536
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-taxis-y-remises
 
-## 78 — Libre de deuda / Certificado único de vehículo (Sucive)  \[Vehículos\]
+## 78 — Libre de deuda / Certificado único de vehículo (Sucive)  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/certificado/libre-de-deuda-vehicular
 
@@ -2069,7 +2381,11 @@ Cómo se hace:
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/certificado/libre-de-deuda-vehicular
 
-## 79 — Licencia de conducir categoría A (automóvil particular por primera vez)  \[Licencias\]
+## 79 — Licencia de conducir categoría A (automóvil particular por primera vez)  
+
+$$
+Licencias
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-por-primera-vez-hasta-79-anos-categoria-a
 
@@ -2107,7 +2423,11 @@ Multa por inasistencia ("Ausente"): si no concurre al examen teórico o práctic
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-por-primera-vez-hasta-79-anos-categoria-a
 
-## 80 — Licencia de conducir categoría G1 (ciclomotores hasta 50 cc por primera vez)  \[Licencias\]
+## 80 — Licencia de conducir categoría G1 (ciclomotores hasta 50 cc por primera vez)  
+
+$$
+Licencias
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-por-primera-vez-categoria-g1-y-g2-motos-hasta-79-anos-inclusive
 
@@ -2140,7 +2460,11 @@ Multa por inasistencia ("Ausente"): si no concurre al examen teórico o práctic
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-por-primera-vez-categoria-g1-y-g2-motos-hasta-79-anos-inclusive
 
-## 81 — Licencia de conducir categoría G2 (motocicletas hasta 200 cc por primera vez)  \[Licencias\]
+## 81 — Licencia de conducir categoría G2 (motocicletas hasta 200 cc por primera vez)  
+
+$$
+Licencias
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-por-primera-vez-categoria-g1-y-g2-motos-hasta-79-anos-inclusive
 
@@ -2173,7 +2497,11 @@ Multa por inasistencia ("Ausente"): si no concurre al examen teórico o práctic
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-por-primera-vez-categoria-g1-y-g2-motos-hasta-79-anos-inclusive
 
-## 82 — Licencia de conducir categoría G3 (motocicletas de más de 200 cc)  \[Licencias]
+## 82 — Licencia de conducir categoría G3 (motocicletas de más de 200 cc)  
+
+$$
+Licencias
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-profesional-por-primera-vez-categoria-b-c-d-e-f-y-h-g3-con-examen-medico-en-la
 
@@ -2195,7 +2523,7 @@ Requisitos principales:
 
 Costos:
 
-* $2.393 de derecho de trámite + $760 de examen médico en la Intendencia de Montevideo. Multa por inasistencia injustificada ("Ausente"): $696.
+* \$2.393 de derecho de trámite + $760 de examen médico en la Intendencia de Montevideo. Multa por inasistencia injustificada ("Ausente"): $696.
 
 Dónde y cómo se agenda:
 
@@ -2203,8 +2531,11 @@ Dónde y cómo se agenda:
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-profesional-por-primera-vez-categoria-b-c-d-e-f-y-h-g3-con-examen-medico-en-la
 
+## 83 — Licencia de conducir profesional (categorías B, C, D, E, F, H)  
 
-## 83 — Licencia de conducir profesional (categorías B, C, D, E, F, H)  \[Licencias]
+$$
+Licencias
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-profesional-por-primera-vez-categoria-b-c-d-e-f-y-h-g3-con-examen-medico-en-la
 
@@ -2228,9 +2559,9 @@ Requisitos principales:
 
 Costos:
 
-* Obtención por primera vez en la categoría: $2.393 + $760 de examen médico en la IM.
+* Obtención por primera vez en la categoría: \$2.393 + $760 de examen médico en la IM.
 
-* Renovación profesional: $3.032 + $760 de examen médico en la IM. Multa por ausente: $696.
+* Renovación profesional: \$3.032 + $760 de examen médico en la IM. Multa por ausente: $696.
 
 Dónde y cómo se agenda:
 
@@ -2238,8 +2569,11 @@ Dónde y cómo se agenda:
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-profesional-por-primera-vez-categoria-b-c-d-e-f-y-h-g3-con-examen-medico-en-la
 
+## 84 — Permiso Internacional de Conducir  
 
-## 84 — Permiso Internacional de Conducir  \[Licencias]
+$$
+Licencias
+$$
 
 Link: https://acu.com.uy/
 
@@ -2263,8 +2597,11 @@ Tenga en cuenta:
 
 Más información: https://acu.com.uy/
 
+## 85 — Renovación de licencia de conducir  
 
-## 85 — Renovación de licencia de conducir  \[Licencias]
+$$
+Licencias
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/renovacion/licencia-de-conducir-categorias-a-g1-y-g2-hasta-74-anos-inclusive-sin-patologias-restrictivas
 
@@ -2276,9 +2613,9 @@ Qué necesita:
 
 * Licencia de conducir anterior (o denuncia policial en caso de hurto o extravío).
 
-* Examen médico vigente: en clínica habilitada para categorías amateur (A, G1, G2) hasta 79 años sin patologías restrictivas; en la Intendencia de Montevideo ($760) para categorías profesionales/G3, mayores de 80 años o patologías restrictivas.
+* Examen médico vigente: en clínica habilitada para categorías amateur (A, G1, G2) hasta 79 años sin patologías restrictivas; en la Intendencia de Montevideo (\$760) para categorías profesionales/G3, mayores de 80 años o patologías restrictivas.
 
-* A partir de los 56 años se reducen los plazos máximos de vigencia; a partir de los 75 años (si posee códigos médicos restrictivos 4, 24, 31 o 37) y desde los 80 años (en todos los casos, con examen médico en IM de $760) es obligatorio rendir examen práctico de manejo y la licencia se otorga por un máximo de 1 año ($1.082, o $593 con diabetes).
+* Reglas por edad y prueba práctica: a partir de los 56 años se reducen los plazos máximos de vigencia; toda persona de entre 75 y 79 años debe rendir prueba práctica de manejo (con vigencia máxima de 3 años entre los 70–78 y de 2 años a los 79); y desde los 80 años en adelante (con examen médico en la IM de \$760) también es obligatorio rendir prueba práctica y la licencia se otorga por un máximo de 1 año ($1.082, o $593 con diabetes).
 
 * No registrar multas impagas ni convenios vencidos. Los convenios por espirometría positiva (código 4.2.1) deben abonarse en su totalidad para poder renovar.
 
@@ -2288,26 +2625,35 @@ Tenga en cuenta (licencia vencida por más de 2 años):
 
 Costos (según vigencia otorgada):
 
-* Vigencia hasta 10 años: $3.032.
+* Vigencia hasta 10 años: \$3.032.
 
-* Vigencia hasta 5 años: $1.082.
+* Vigencia hasta 5 años: \$1.082.
 
-* Vigencia reducida por diabetes: $593 (hasta 2 años en amateur A, G1, G2; hasta 1 año en profesional/G3).
+* Vigencia reducida por diabetes: \$593 (hasta 2 años en amateur A, G1, G2; hasta 1 año en profesional/G3).
 
-* Examen médico en la IM (cuando corresponde por edad, patología o categoría): $760.
+* Examen médico en la IM (cuando corresponde por edad, patología o categoría): \$760.
 
 Dónde y cómo se agenda:
 
 * Reserve día y hora en el Servicio de Contralor de Conductores (Edificio Sede, Av. 18 de Julio 1360, primer subsuelo). Los cupos se habilitan diariamente a las 8:00 h por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml
 
-Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/renovacion/licencia-de-conducir-categorias-a-g1-y-g2-hasta-74-anos-inclusive-sin-patologias-restrictivas
+Enlaces oficiales según franja etaria:
 
+* Hasta 74 años sin patologías restrictivas: https://tramites.montevideo.gub.uy/tramites-y-tributos/renovacion/licencia-de-conducir-categorias-a-g1-y-g2-hasta-74-anos-inclusive-sin-patologias-restrictivas
 
-## 86 — Reválida / Homologación de licencia de conducir extranjera  \[Licencias]
+* Entre 75 y 79 años: https://tramites.montevideo.gub.uy/tramites-y-tributos/renovacion/licencia-de-conducir-categorias-a-g1-y-g2-entre-75-y-79-anos
+
+* A partir de 80 años: https://tramites.montevideo.gub.uy/tramites-y-tributos/renovacion/licencia-de-conducir-categorias-a-g1-y-g2-a-partir-de-80-anos-con-examen-medico-en-la-intendencia
+
+## 86 — Reválida / Homologación de licencia de conducir extranjera  
+
+$$
+Licencias
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/homologacion-de-licencia-de-conducir-categorias-a-g1-y-g2
 
-Referente a su consulta, le comunico cómo homologar en Montevideo una licencia de conducir emitida en el extranjero. Este trámite aplica para categorías amateur (A, G1 y G2); si requiere homologar categorías profesionales (B–H) o G3, corresponde iniciar el trámite específico de reválida profesional.
+Referente a su consulta, le comunico cómo homologar en Montevideo una licencia de conducir emitida en el extranjero. Las licencias del exterior (excepto España, que se rige por su convenio bilateral de canje) se homologan únicamente en las categorías amateur (A, G1 y G2), reconociendo su antigüedad previa.
 
 Qué necesita:
 
@@ -2321,11 +2667,11 @@ Qué necesita:
 
 * Para el resto de los países: licencia vigente + certificado de antecedentes apostillado/legalizado por el Ministerio de Relaciones Exteriores; o rendir los exámenes teórico y práctico como aspirante en Montevideo.
 
-* Examen médico vigente: en clínica habilitada para amateur hasta 79 años sin patologías restrictivas, o en la Intendencia de Montevideo ($760) para mayores de 80 años, patologías restrictivas o categorías profesionales/G3.
+* Examen médico vigente: en clínica habilitada para amateur hasta 79 años sin patologías restrictivas, o en la Intendencia de Montevideo (\$760) para mayores de 80 años o patologías restrictivas.
 
 Costos:
 
-* Derecho de homologación amateur (A, G1, G2): $2.393. Profesional/G3: $2.627. Más el costo del examen médico correspondiente.
+* Derecho de homologación amateur (A, G1, G2): \$2.627 (más el costo del examen médico correspondiente).
 
 Dónde y cómo se agenda:
 
@@ -2333,8 +2679,11 @@ Dónde y cómo se agenda:
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/homologacion-de-licencia-de-conducir-categorias-a-g1-y-g2
 
+## 87 — Homologación de licencia de conducir de otro departamento del interior  
 
-## 87 — Homologación de licencia de conducir de otro departamento del interior  \[Licencias]
+$$
+Licencias
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/homologacion-de-licencia-de-conducir-categorias-a-g1-y-g2
 
@@ -2350,7 +2699,7 @@ Qué necesita:
 
 * Licencia de conducir del departamento de origen vigente (o denuncia policial en caso de hurto o extravío).
 
-* Certificado médico: en clínica habilitada para amateur hasta 79 años sin patologías restrictivas, o en la Intendencia de Montevideo ($760) para profesionales/G3, mayores de 80 años o patologías restrictivas.
+* Certificado médico: en clínica habilitada para amateur hasta 79 años sin patologías restrictivas, o en la Intendencia de Montevideo (\$760) para profesionales/G3, mayores de 80 años o patologías restrictivas.
 
 * Constancia de domicilio en Montevideo (factura de servicio público a su nombre, recibo de sueldo o certificado de vecindad).
 
@@ -2358,7 +2707,7 @@ Qué necesita:
 
 Costos:
 
-* Derecho de homologación amateur (A, G1, G2): $2.393. Profesional/G3: $2.627. Más el costo del examen médico correspondiente.
+* Derecho de homologación: \$2.627 (tanto para categorías amateur A, G1, G2 como para profesionales/G3), más el costo del examen médico correspondiente.
 
 Dónde y cómo se agenda:
 
@@ -2366,8 +2715,11 @@ Dónde y cómo se agenda:
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/homologacion-de-licencia-de-conducir-categorias-a-g1-y-g2
 
+## 88 — Transferencia de propiedad de vehículo  
 
-## 88 — Transferencia de propiedad de vehículo  \[Vehículos]
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-titularidad-de-vehiculos-registrables-automovil-camioneta-camion-omnibus-etc
 
@@ -2391,7 +2743,7 @@ Qué necesita:
 
 Costos:
 
-* $1.779,52 por la emisión de la nueva libreta de circulación (valor ajustable en enero de cada año).
+* \$1.779,52 por la emisión de la nueva libreta de circulación (valor ajustable en enero de cada año).
 
 Dónde y cómo se agenda:
 
@@ -2401,8 +2753,11 @@ Tenga en cuenta: La transferencia municipal debe realizarse dentro de los 30 dí
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-titularidad-de-vehiculos-registrables-automovil-camioneta-camion-omnibus-etc
 
+## 89 — Transferencia de vehículo por sucesión  
 
-## 89 — Transferencia de vehículo por sucesión  \[Vehículos]
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-titularidad-de-vehiculos-registrables-automovil-camioneta-camion-omnibus-etc
 
@@ -2410,7 +2765,7 @@ Referente a su consulta, le comunico cómo realizar la transferencia de titulari
 
 Qué necesita:
 
-* Certificado de resultancias de autos sucesorios o testimonio notarial que acredite la sucesión y los herederos.
+* Certificado de resultancias de autos sucesorios (CRA), testimonio notarial o certificado notarial de presuntos herederos firmado por todos ellos (original y fotocopia en blanco y negro, tamaño A4).
 
 * Libreta de circulación del vehículo (DIV) o denuncia policial con padrón o matrícula.
 
@@ -2418,22 +2773,27 @@ Qué necesita:
 
 * Seguro Obligatorio (SOA) vigente a nombre de los herederos.
 
-* Cédulas de identidad de los herederos (original y fotocopia).
+* Inspección Técnica Vehicular (ITV) vigente, obligatoria cuando el vehículo tiene 5 años o más contados desde su primer empadronamiento.
+
+* Cédulas de identidad de los herederos (original y fotocopia en blanco y negro, tamaño A4).
 
 * Formulario de transferencia completo y firmado por los herederos.
 
 Costos:
 
-* $1.779,52 por la emisión de la nueva libreta de circulación (valor ajustable en enero).
+* \$1.779,52 por la emisión de la nueva libreta de circulación (valor ajustable en enero).
 
 Dónde y cómo se agenda:
 
-* Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219). Reserve por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web SAE.
+* Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219). Reserve por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-titularidad-de-vehiculos-registrables-automovil-camioneta-camion-omnibus-etc
 
+## 90 — Baja o desafectación de matrícula SDI (discapacidad)  
 
-## 90 — Baja o desafectación de matrícula SDI (discapacidad)  \[Discapacidad]
+$$
+Discapacidad
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-afectacion-matriculas
 
@@ -2453,16 +2813,19 @@ Qué necesita:
 
 Costos:
 
-* $5.084,34 por adjudicación de 2 chapas y libreta particulares (autos, camionetas, camiones y similares).
+* \$5.084,34 por adjudicación de 2 chapas y libreta particulares (autos, camionetas, camiones y similares).
 
 Dónde y cómo se agenda:
 
-* Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219). Reserve por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web SAE.
+* Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219). Reserve por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-afectacion-matriculas
 
+## 91 — Tarjeta STM Común  
 
-## 91 — Tarjeta STM Común  \[Transporte]
+$$
+Transporte
+$$
 
 Link: https://montevideo.gub.uy/areas-tematicas/sistema-de-transporte-metropolitano/tarjetas-stm/tarjeta-comun
 
@@ -2476,7 +2839,7 @@ Qué necesita y costo:
 
 * La primera emisión es gratuita en los Centros de Atención Integral STM y locales habilitados.
 
-* La recarga mínima es de $100 y la máxima de $8.000. Puede adherirse al sistema pospago sin costo adicional.
+* La recarga mínima es de \$100 y la máxima de $8.000. Puede adherirse al sistema pospago sin costo adicional.
 
 * En caso de reposición por extravío, hurto o rotura, tiene un costo equivalente a 2 viajes comunes.
 
@@ -2490,8 +2853,11 @@ Beneficios principales:
 
 Más información: https://montevideo.gub.uy/areas-tematicas/sistema-de-transporte-metropolitano/tarjetas-stm/tarjeta-comun
 
+## 92 — Tarjeta STM Jubilado o Pensionista  
 
-## 92 — Tarjeta STM Jubilado o Pensionista  \[Transporte]
+$$
+Transporte
+$$
 
 Link: https://montevideo.gub.uy/areas-tematicas/sistema-de-transporte-metropolitano/tarjetas-stm/tarjeta-jubilados
 
@@ -2501,7 +2867,7 @@ Quiénes acceden:
 
 * Jubilados y pensionistas (incluyendo pensiones por invalidez o vejez), con 55 años mujeres y 60 años hombres (excepto pensiones por invalidez).
 
-* Topes de ingresos nominales mensuales vigentes: Categoría A hasta $24.024 y Categoría B hasta $37.752.
+* Topes de ingresos nominales mensuales vigentes: Categoría A hasta \$24.024 y Categoría B hasta $37.752.
 
 Qué necesita:
 
@@ -2517,8 +2883,11 @@ Costos y dónde se hace:
 
 Más información: https://montevideo.gub.uy/areas-tematicas/sistema-de-transporte-metropolitano/tarjetas-stm/tarjeta-jubilados
 
+## 93 — Extravío, hurto o rotura de tarjeta STM  
 
-## 93 — Extravío, hurto o rotura de tarjeta STM  \[Transporte]
+$$
+Transporte
+$$
 
 Link: https://montevideo.gub.uy/area-tematica/sistema-de-transporte-metropolitano/tarjetas-stm/tipos-de-tarjetas-stm
 
@@ -2540,8 +2909,11 @@ Costos:
 
 Más información: https://montevideo.gub.uy/area-tematica/sistema-de-transporte-metropolitano/tarjetas-stm/tipos-de-tarjetas-stm
 
+## 94 — Tarjeta STM Estudiante  
 
-## 94 — Tarjeta STM Estudiante  \[Transporte]
+$$
+Transporte
+$$
 
 Link: https://montevideo.gub.uy/areas-tematicas/sistema-de-transporte-metropolitano/tarjetas-stm/tarjeta-estudiantes
 
@@ -2575,8 +2947,11 @@ Tenga en cuenta: La habilitación estudiantil se renueva anualmente al confirmar
 
 Más información: https://montevideo.gub.uy/areas-tematicas/sistema-de-transporte-metropolitano/tarjetas-stm/tarjeta-estudiantes
 
+## 95 — Tarjeta STM Mayor de 70 años  
 
-## 95 — Tarjeta STM Mayor de 70 años  \[Transporte]
+$$
+Transporte
+$$
 
 Link: https://montevideo.gub.uy/area-tematica/sistema-de-transporte-metropolitano/tarjetas-stm/tipos-de-tarjetas-stm
 
@@ -2600,8 +2975,11 @@ Costos y dónde se hace:
 
 Más información: https://montevideo.gub.uy/area-tematica/sistema-de-transporte-metropolitano/tarjetas-stm/tipos-de-tarjetas-stm
 
+## 96 — Pase Libre STM (personas con discapacidad / acompañante)  
 
-## 96 — Pase Libre STM (personas con discapacidad / acompañante)  \[Transporte]
+$$
+Transporte
+$$
 
 Link: https://montevideo.gub.uy/area-tematica/sistema-de-transporte-metropolitano/tarjetas-stm/tipos-de-tarjetas-stm
 
@@ -2621,8 +2999,11 @@ Dónde se gestiona:
 
 Más información: https://montevideo.gub.uy/area-tematica/sistema-de-transporte-metropolitano/tarjetas-stm/tipos-de-tarjetas-stm
 
+## 97 — Liberación de vehículos guinchados por mal estacionamiento  
 
-## 97 — Liberación de vehículos guinchados por mal estacionamiento  \[Estacionamiento]
+$$
+Estacionamiento
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/liberacion-de-vehiculos-guinchados-por-mal-estacionamiento
 
@@ -2646,8 +3027,11 @@ Cómo se hace:
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/liberacion-de-vehiculos-guinchados-por-mal-estacionamiento
 
+## 98 — Habilitación de transporte escolar  
 
-## 98 — Habilitación de transporte escolar  \[Vehículos]
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/habilitacion/transporte-escolar
 
@@ -2665,12 +3049,15 @@ Qué necesita:
 
 Dónde y cómo se hace:
 
-* Se gestiona con agenda previa en la Unidad Administración de Transporte (Juan Campisteguy 2872 esquina Pedernal), de lunes a viernes de 9:15 a 14:45 h. Reserve por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web SAE.
+* Se gestiona con agenda previa en la Unidad Administración de Transporte (Juan Campisteguy 2872 esquina Pedernal), de lunes a viernes de 9:15 a 14:45 h. Reserve por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/habilitacion/transporte-escolar
 
+## 99 — Habilitación de taxímetro o remise  
 
-## 99 — Habilitación de taxímetro o remise  \[Vehículos]
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/habilitacion/taximetros
 
@@ -2688,12 +3075,15 @@ Qué necesita:
 
 Dónde y cómo se hace:
 
-* Se gestiona ante la Unidad Administración de Transporte (Juan Campisteguy 2872) y el Servicio de Contralor y Registro Vehicular (Pedernal 2219) según la etapa del trámite. Reserve agenda por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web SAE.
+* Se gestiona ante la Unidad Administración de Transporte (Juan Campisteguy 2872) y el Servicio de Contralor y Registro Vehicular (Pedernal 2219) según la etapa del trámite. Reserve agenda por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/habilitacion/taximetros
 
+## 100 — Transferencia de permiso de taxímetro / remise / escolar  
 
-## 100 — Transferencia de permiso de taxímetro / remise / escolar  \[Vehículos]
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/transferencia-de-permiso-de-taximetro
 
@@ -2711,12 +3101,15 @@ Qué necesita:
 
 Dónde y cómo se hace:
 
-* Se gestiona ante la Unidad Administración de Transporte (Juan Campisteguy 2872). Reserve agenda por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web SAE.
+* Se gestiona ante la Unidad Administración de Transporte (Juan Campisteguy 2872). Reserve agenda por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/transferencia-de-permiso-de-taximetro
 
+## 101 — Permiso de estacionamiento para personas con discapacidad (cartón/distintivo)  
 
-## 101 — Permiso de estacionamiento para personas con discapacidad (cartón/distintivo)  \[Discapacidad]
+$$
+Discapacidad
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/permiso-de-estacionamiento-para-personas-con-discapacidad
 
@@ -2740,8 +3133,11 @@ Tenga en cuenta: El distintivo es personal e intransferible y habilita a estacio
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/permiso-de-estacionamiento-para-personas-con-discapacidad
 
+## 102 — Estacionamiento tarifado: consulta, horarios y formas de pago  
 
-## 102 — Estacionamiento tarifado: consulta, horarios y formas de pago  \[Estacionamiento]
+$$
+Estacionamiento
+$$
 
 Link: https://montevideo.gub.uy/area-tematica/movilidad/estacionamiento-tarifado
 
@@ -2749,16 +3145,17 @@ Referente a su consulta, le comunico cómo funciona el sistema de estacionamient
 
 Horario y zonas vigentes:
 
-* Rige de lunes a viernes de 10:00 a 18:00 h en las zonas delimitadas de Centro, Cordón y Ciudad Vieja (no rige sábados, domingos ni feriados).
+* Rige de lunes a viernes de 10:00 a 18:00 h en las zonas delimitadas de Centro, Cordón y Ciudad Vieja (no rige sábados, domingos ni feriados no laborables).
 
 Cómo abonar el estacionamiento (sin costo adicional de gestión):
 
-* Por WhatsApp: escribiendo al 099 019 500 (contra cuenta Sucive, sin registro previo).
+* Por WhatsApp: escribiendo al 099 019 500 (se carga en la cuenta de Sucive; requiere registrar el vehículo por única vez enviando "estacionamiento" con matrícula y padrón, e iniciar/cerrar el estacionamiento enviando "fin", con un mínimo de 15 minutos).
+
 * Por llamada de voz: al 2999 9016 (desde líneas Antel).
-* Por SMS: enviando un mensaje de texto al 466 con la letra E, espacio, la matrícula y la cantidad de minutos.
-* Por aplicación móvil: T2Parking, BITS, App OCA y apps de Antel/Movistar/Claro.
 
 * Por SMS: enviando un mensaje de texto al 466 con la letra E, espacio, la matrícula (sin espacios ni guiones) y la cantidad de minutos (ej.: E ABC1234 60).
+
+* Por aplicación móvil: T2Parking, BITS, App OCA y apps de Antel, Movistar y Claro.
 
 * En comercios habilitados: en locales de Abitab, RedPagos y comercios adheridos con el distintivo de estacionamiento tarifado.
 
@@ -2766,8 +3163,11 @@ Tenga en cuenta: El pago debe activarse inmediatamente al estacionar. En el Día
 
 Más información: https://montevideo.gub.uy/area-tematica/movilidad/estacionamiento-tarifado
 
+## 103 — Pago de patente de rodados y consulta de vencimientos (Sucive)  
 
-## 103 — Pago de patente de rodados y consulta de vencimientos (Sucive)  \[Vehículos]
+$$
+Vehículos
+$$
 
 Link: https://www.sucive.gub.uy
 
@@ -2787,8 +3187,11 @@ Cómo consultar y pagar:
 
 Más información: https://www.sucive.gub.uy
 
+## 104 — Consulta y pago de multas de tránsito (Sucive / IM)  
 
-## 104 — Consulta y pago de multas de tránsito (Sucive / IM)  \[Multas]
+$$
+Multas
+$$
 
 Link: https://www.sucive.gub.uy
 
@@ -2808,8 +3211,11 @@ Tenga en cuenta:
 
 Más información: https://www.sucive.gub.uy
 
+## T1 — Horarios y canales de atención de Movilidad (IM)  
 
-## T1 — Horarios y canales de atención de Movilidad (IM)  \[Información General\]
+$$
+Información General
+$$
 
 Link: https://montevideo.gub.uy/areas-tematicas/movilidad
 
@@ -2837,7 +3243,11 @@ Canales de contacto y agenda:
 
 Más información: https://montevideo.gub.uy/areas-tematicas/movilidad
 
-## T2 — Cómo agendar, consultar o cancelar turno en SAE  \[Información General\]
+## T2 — Cómo agendar, consultar o cancelar turno en SAE  
+
+$$
+Información General
+$$
 
 Link: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml
 
@@ -2861,7 +3271,11 @@ Tenga en cuenta: En trámites de licencia de conducir, los cupos diarios se libe
 
 Más información: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml
 
-## T3 — Medios de pago habilitados para trámites de Movilidad  \[Información General\]
+## T3 — Medios de pago habilitados para trámites de Movilidad  
+
+$$
+Información General
+$$
 
 Link: https://montevideo.gub.uy/tramites-y-tributos
 
@@ -2879,7 +3293,11 @@ Tenga en cuenta: En los trámites de Pedernal 2219 (chapas, libretas, transferen
 
 Más información: https://montevideo.gub.uy/tramites-y-tributos
 
-## T4 — Clínicas médicas habilitadas para licencia de conducir  \[Licencias\]
+## T4 — Clínicas médicas habilitadas para licencia de conducir  
+
+$$
+Licencias
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-por-primera-vez-hasta-79-anos-categoria-a
 
@@ -2901,7 +3319,11 @@ Cuándo debe realizarse el examen médico en la Intendencia de Montevideo (\$760
 
 Listado completo de clínicas habilitadas (con direcciones y teléfonos): https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-por-primera-vez-hasta-79-anos-categoria-a
 
-## T5 — Academias de conducir habilitadas en Montevideo  \[Licencias\]
+## T5 — Academias de conducir habilitadas en Montevideo  
+
+$$
+Licencias
+$$
 
 Link: https://montevideo.gub.uy/areas-tematicas/movilidad/transito
 
@@ -2915,7 +3337,11 @@ Por qué es importante verificar la habilitación:
 
 Consulte el listado actualizado de academias habilitadas (con dirección, teléfono y estado vigente) en: https://montevideo.gub.uy/areas-tematicas/movilidad/transito
 
-## T6 — Requisitos generales para trámites vehiculares por apoderado o empresa  \[Vehículos\]
+## T6 — Requisitos generales para trámites vehiculares por apoderado o empresa  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos
 
@@ -2935,7 +3361,11 @@ Si el titular es una persona jurídica (empresa, asociación o cooperativa):
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos
 
-## T7 — Qué hacer en caso de hurto o extravío de documentación vehicular o licencia  \[Información General\]
+## T7 — Qué hacer en caso de hurto o extravío de documentación vehicular o licencia  
+
+$$
+Información General
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos
 
@@ -2950,13 +3380,17 @@ Referente a su consulta, le comunico los pasos a seguir si sufrió el hurto o ex
 
    * *Libreta de propiedad (DIV):* concurra sin agenda previa a Pedernal 2219 (lunes a viernes de 8:15 a 15:00 h) para tramitar el **Duplicado de libreta de propiedad** (\$1.779,52).
 
-   * *Una o ambas matrículas:* concurra sin agenda previa a Pedernal 2219 (lunes a viernes de 8:15 a 15:00 h) para solicitar la **Adjudicación de matrículas** (\$5.084,34 autos / \$3.304,82 motos); si queda una chapa, debe entregarla.
+   * *Una o ambas matrículas:* concurra sin agenda previa a Pedernal 2219 (lunes a viernes de 8:15 a 15:00 h) para solicitar la **Adjudicación de matrículas** (\$5.084,34 autos / $3.304,82 motos); si queda una chapa, debe entregarla.
 
    * *Vehículo completo hurtado:* dentro de los **90 días** posteriores al hecho, solicite en línea la **Exoneración de patente por hurto** y posteriormente la **Baja total del vehículo**.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos
 
-## T8 — Aplicación móvil Sucive y domicilio electrónico (e-Notificaciones)  \[Información General\]
+## T8 — Aplicación móvil Sucive y domicilio electrónico (e-Notificaciones)  
+
+$$
+Información General
+$$
 
 Link: https://www.sucive.gub.uy
 
@@ -2976,7 +3410,11 @@ Domicilio electrónico constituido (e-Notificaciones / usuario gub.uy):
 
 Más información: https://www.sucive.gub.uy
 
-## T9 — Seguro Obligatorio de Automotores (SOA): cuándo se exige  \[Vehículos\]
+## T9 — Seguro Obligatorio de Automotores (SOA): cuándo se exige  
+
+$$
+Vehículos
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos
 
@@ -2996,7 +3434,11 @@ Tenga en cuenta: Para empadronar un vehículo que aún no tiene matrícula, la p
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos
 
-## T10 — Regularización de deudas antes de tramitar licencia o vehículo  \[Información General\]
+## T10 — Regularización de deudas antes de tramitar licencia o vehículo  
+
+$$
+Información General
+$$
 
 Link: https://tramites.montevideo.gub.uy/tramite/convenios-de-patente-de-rodados-y-multas-de-transito
 
@@ -3018,7 +3460,11 @@ En trámites vehiculares (Pedernal 2219):
 
 Más información: https://tramites.montevideo.gub.uy/tramite/convenios-de-patente-de-rodados-y-multas-de-transito
 
-## T11 — Contacto y derivación de consultas específicas  \[Información General\]
+## T11 — Contacto y derivación de consultas específicas  
+
+$$
+Información General
+$$
 
 Link: https://montevideo.gub.uy/areas-tematicas/movilidad
 

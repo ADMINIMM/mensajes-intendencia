@@ -7,6 +7,18 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.3.0 — 14/12/2026
+
+**Catálogo completo v11 adoptado**
+
+- Se adopta `cat_logo_completo_im_movilidad_115_mensajes_v11.md` como versión del proyecto.
+- 115 mensajes (104 numerados + T1–T11), 0 duplicados, 0 etiquetas internas, 0 contenido tras "Más información:", 0 corchetes huérfanos.
+- Categorías actualizadas en formato `$$` del markdown maestro; HTML conserva categoría en texto plano.
+
+### Archivos
+- `Mensajes-Intendencia.html` / `index.html`: 1461425 B, SHA-256 `b1f8b666fce18a9177d55049d00a056ddd6e8518afa5b72e9e226f859b3332b6`.
+- `mensajes-completos.md` (maestro) y `mensajes-para-reescribir.md` actualizados.
+
 ## v4.2.0 — 14/12/2026
 
 **Archivo Reparador Maestro v9→v10**
