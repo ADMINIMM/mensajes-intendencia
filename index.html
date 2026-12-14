@@ -2231,13 +2231,24 @@ function makeColorSwatch(value, onchange) {
 
 function editarPerfil(nombre) {
   abrirPerfilModal("Editar " + nombre, [
+    { name: "actual", label: "Contraseña actual (para confirmar el cambio)", type: "password", placeholder: "contraseña del perfil" },
     { name: "nombre", label: "Nombre", value: nombre },
     { name: "pin", label: "Nueva contraseña (dejar vacío para no cambiar)", type: "password" },
     { name: "icono", label: "Icono del perfil (imagen)", type: "file", accept: "image/*" }
   ], async (inputs, err) => {
     const nuevo = (inputs.nombre.value || "").trim();
     const pin = (inputs.pin.value || "").trim();
+    const actual = (inputs.actual.value || "").trim();
     if (!nuevo) { err.textContent = "El nombre no puede quedar vacío."; return false; }
+    // v3.1.2: exigir la contraseña actual para poder editar (logo/nombre/contraseña)
+    if (!actual) { err.textContent = "Ingresá la contraseña actual para confirmar."; return false; }
+    const _tp = pinesGet()[nombre];
+    if (_tp) {
+      let okPass = false;
+      if (typeof _tp === "string") okPass = (actual === _tp);
+      else { try { const bits = await deriveBits(actual, _tp.s); okPass = (b64(bits) === _tp.v); } catch {} }
+      if (!okPass) { err.textContent = "Contraseña actual incorrecta."; return false; }
+    }
     
     if (pin && CRYPTO_OK && !(KEY_PERFIL && perfilActivo() === nombre)) { err.textContent = "Para cambiar el PIN, entrá a ese perfil primero."; return false; }
     const file = inputs.icono && inputs.icono.files && inputs.icono.files[0];
