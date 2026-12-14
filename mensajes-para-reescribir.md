@@ -160,7 +160,7 @@ Qué necesita:
 
 Costos:
 
-* \\$3.304,82 por chapa y \$41.826 de patente anual (importes reajustables anualmente).
+* \$3.304,82 por chapa y \$41.826 de patente anual (importes reajustables anualmente).
 
 Dónde:
 Se tramita con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
@@ -1248,7 +1248,7 @@ Qué necesita:
 
 Costos:
 
-* \\$1.779,52 por la nueva libreta de circulación y \$1.271,09 por el certificado de baja de motor (valores ajustables en enero).
+* \$1.779,52 por la nueva libreta de circulación y \$1.271,09 por el certificado de baja de motor (valores ajustables en enero).
 
 Dónde y cómo se agenda:
 Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219). Reserve por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
@@ -1547,7 +1547,7 @@ Costos:
 
 * Examen médico en IM: \$760.
 
-* Derecho de aspirante: \\$2.393 (renovaciones posteriores según vigencia médica: \$3.032 por 10 años, \$1.082 por 5 años, \$593 por 2 años con diabetes).
+* Derecho de aspirante: \$2.393 (renovaciones posteriores según vigencia médica: \$3.032 por 10 años, \$1.082 por 5 años, \$593 por 2 años con diabetes).
 
 * Se abona en Tesorería (piso 1), tótems de débito, RedPagos, Abitab o medios electrónicos.
 
@@ -1706,7 +1706,7 @@ Qué necesita:
 
 Costos:
 
-* \\$2.393 de derecho de trámite, más el examen médico: arancel de clínica habilitada para amateur o \$760 en la IM para profesional/G3.
+* \$2.393 de derecho de trámite, más el examen médico: arancel de clínica habilitada para amateur o \$760 en la IM para profesional/G3.
 
 Dónde y cómo se agenda:
 Reserve por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml, y concurra al Servicio de Contralor de Conductores (Edificio Sede, Av. 18 de Julio 1360, primer subsuelo). Los cupos se habilitan todos los días a las 8:00 h.
@@ -2195,7 +2195,7 @@ Requisitos principales:
 
 Costos:
 
-* \\$2.393 de derecho de trámite + \$760 de examen médico en la Intendencia de Montevideo. Multa por inasistencia injustificada ("Ausente"): \$696.
+* \$2.393 de derecho de trámite + \$760 de examen médico en la Intendencia de Montevideo. Multa por inasistencia injustificada ("Ausente"): \$696.
 
 Dónde y cómo se agenda:
 
@@ -2227,9 +2227,9 @@ Requisitos principales:
 
 Costos:
 
-* Obtención por primera vez en la categoría: \\$2.393 + \$760 de examen médico en la IM.
+* Obtención por primera vez en la categoría: \$2.393 + \$760 de examen médico en la IM.
 
-* Renovación profesional: \\$3.032 + \$760 de examen médico en la IM. Multa por ausente: \$696.
+* Renovación profesional: \$3.032 + \$760 de examen médico en la IM. Multa por ausente: \$696.
 
 Dónde y cómo se agenda:
 
@@ -2275,7 +2275,7 @@ Qué necesita:
 
 * Examen médico vigente: en clínica habilitada para categorías amateur (A, G1, G2) hasta 79 años sin patologías restrictivas; en la Intendencia de Montevideo (\$760) para categorías profesionales/G3, mayores de 80 años o patologías restrictivas.
 
-* Reglas por edad y prueba práctica: a partir de los 56 años se reducen los plazos máximos de vigencia; toda persona de entre 75 y 79 años debe rendir prueba práctica de manejo (con vigencia máxima de 3 años entre los 70–78 y de 2 años a los 79); y desde los 80 años en adelante (con examen médico en la IM de \$760) también es obligatorio rendir prueba práctica y la licencia se otorga por un máximo de 1 año ($1.082, o $593 con diabetes).
+* Reglas por edad y prueba práctica: a partir de los 56 años se reducen los plazos máximos de vigencia; toda persona de entre 75 y 79 años debe rendir prueba práctica de manejo (con vigencia máxima de 3 años entre los 70–78 y de 2 años a los 79); y desde los 80 años en adelante (con examen médico en la IM de \$760) también es obligatorio rendir prueba práctica y la licencia se otorga por un máximo de 1 año (\$1.082, o \$593 con diabetes).
 
 * No registrar multas impagas ni convenios vencidos. Los convenios por espirometría positiva (código 4.2.1) deben abonarse en su totalidad para poder renovar.
 
@@ -2477,7 +2477,7 @@ Qué necesita y costo:
 
 * La primera emisión es gratuita en los Centros de Atención Integral STM y locales habilitados.
 
-* La recarga mínima es de \\$100 y la máxima de \$8.000. Puede adherirse al sistema pospago sin costo adicional.
+* La recarga mínima es de \$100 y la máxima de \$8.000. Puede adherirse al sistema pospago sin costo adicional.
 
 * En caso de reposición por extravío, hurto o rotura, tiene un costo equivalente a 2 viajes comunes.
 
@@ -2501,7 +2501,7 @@ Quiénes acceden:
 
 * Jubilados y pensionistas (incluyendo pensiones por invalidez o vejez), con 55 años mujeres y 60 años hombres (excepto pensiones por invalidez).
 
-* Topes de ingresos nominales mensuales vigentes: Categoría A hasta \\$24.024 y Categoría B hasta \$37.752.
+* Topes de ingresos nominales mensuales vigentes: Categoría A hasta \$24.024 y Categoría B hasta \$37.752.
 
 Qué necesita:
 
@@ -2938,7 +2938,7 @@ Referente a su consulta, le comunico los pasos a seguir si sufrió el hurto o ex
 
    * *Libreta de propiedad (DIV):* concurra sin agenda previa a Pedernal 2219 (lunes a viernes de 8:15 a 15:00 h) para tramitar el **Duplicado de libreta de propiedad** (\$1.779,52).
 
-   * *Una o ambas matrículas:* concurra sin agenda previa a Pedernal 2219 (lunes a viernes de 8:15 a 15:00 h) para solicitar la **Adjudicación de matrículas** (\\$5.084,34 autos / \$3.304,82 motos); si queda una chapa, debe entregarla.
+   * *Una o ambas matrículas:* concurra sin agenda previa a Pedernal 2219 (lunes a viernes de 8:15 a 15:00 h) para solicitar la **Adjudicación de matrículas** (\$5.084,34 autos / \$3.304,82 motos); si queda una chapa, debe entregarla.
 
    * *Vehículo completo hurtado:* dentro de los **90 días** posteriores al hecho, solicite en línea la **Exoneración de patente por hurto** y posteriormente la **Baja total del vehículo**.
 

@@ -7,6 +7,17 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.4.1 — 14/12/2026
+
+**Corrección de escape de `$`**
+
+- 9 mensajes: `\$` → `\$` (6, 46, 56, 62, 82, 83, 91, 92, T7).
+- Msg 85: escape de ambos `$` en `(\$1.082, o \$593 con diabetes)`.
+
+### Archivos
+- `Mensajes-Intendencia.html` / `index.html`: 1461779 B, SHA-256 `bf98e2e527e85d6d086e8d42e51b87557546c36709d60907ecec7432364c4dda`.
+- `mensajes-completos.md` y `mensajes-para-reescribir.md` actualizados.
+
 ## v4.4.0 — 14/12/2026
 
 **5 correcciones puntuales sobre v11**
