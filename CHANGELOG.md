@@ -7,6 +7,30 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v3.1.3 — 13/12/2026
+
+**Perfiles: iconos, video, contraseña, sesión, eliminación + limpieza de Firestore**
+
+### Nuevo
+
+- **Icono del perfil:** subir imagen o elegir entre **38 logos** predefinidos; **color del logo** y **color de fondo del círculo** personalizables (swatches en vivo); avatar por perfil (topbar + grilla).
+- **Video «Guía rápida»** (`guia-rapida.mp4`) en modal, abierto por «Ver guía rápida» (abajo a la izquierda + menú de perfiles).
+- **Sesión persistente:** tras recargar sigue abierto (TTL 30 min).
+- **Eliminar perfil** con advertencia.
+
+### Fix / seguridad
+
+- **Avatar por perfil** (antes se leía del activo → se compartía entre perfiles).
+- **Editor exige la contraseña actual** para cambiar logo/nombre/contraseña.
+- **Contraseña libre** (sin mínimo) reemplaza al PIN numérico.
+- **Sync tiempo real** (onSnapshot) + lista compartida LWW REPLACE.
+
+### Limpieza (13/12/2026)
+
+- **Borrados todos los perfiles de Firestore** (23 docs) + `lista/global`; reglas: `delete` permitido en `perfiles`/`lista` (list temporal para la limpieza, luego revertido a false). La página arranca de cero.
+
+---
+
 ## v2.9.0 — 12/12/2026
 
 **Log global de cambios (revisión general sin PIN)**

@@ -5,28 +5,27 @@ Página única autocontenida (`Mensajes-Intendencia.html`), funciona offline en 
 
 - **Repo:** `ADMINIMM/mensajes-intendencia` (público).
 - **Pages:** `https://adminimm.github.io/mensajes-intendencia/` (publica `index.html`).
-- **Estado:** v2.9.0 — `Mensajes-Intendencia.html` 1.438.545 B, SHA-256 `67d4e7088d26d090024f5a1bb9ae047944c6cdc468047c042d0f311ce6f5aba3`.
-- **Último commit:** v2.5.0 (local, aún sin publicar — pendiente auth). Working tree limpio.
+- **Estado:** v3.1.3 — `Mensajes-Intendencia.html` 1.466.054 B, SHA-256 `6efaef82b5f28d259bb398a35f6af02a30f41ff789a37ac65980a86b0508d143`.
+- **Perfiles:** todos borrados (13/12/2026) — la página arranca de cero (sin perfiles).
 
-## Qué tiene (v2.8.0)
+## Qué tiene (v3.1.3)
 
-- **112 mensajes en estilo estructurado** (bloques con títulos contextuales: «Qué necesita:», «Costos:», «Dónde:», «Tenga en cuenta:»…), abren con «Referente a su consulta…» y terminan con «Más información». #95 = versión «mensaje 1» aprobada por el usuario.
-- Frase de reserva con la agenda propia en los 74 trámites con turno (3 solo teléfono).
-- **Sync online (Firebase Firestore)**: perfiles cross-device (mismo nombre+PIN → mismo doc; pull al activar, push con debounce) y errores que se envían solos para revisión (sin cuenta GitHub). Offline: si no hay internet, todo queda en localStorage.
-- **Protección en reposo (v2.7.0)**: datos del perfil cifrados AES-GCM 256 (clave derivada del PIN, PBKDF2), PIN hasheado, sync cifrada en Firestore; localStorage solo guarda ciphertext.
-- **Botón de perfil con avatar** en la barra superior (click → pantalla de perfiles, pide PIN del destino).
-- **Perfiles** con favoritos/ediciones/votos/cambios independientes + **PIN de 1–8 números**; pantalla de selección tipo streaming (avatar, ✎ editar, «Nuevo perfil», «Listo»), overlay opaco que cubre todo al abrir.
-- **Cambios automáticos por perfil**: notificación abajo a la derecha + botón «Cambios» abajo a la izquierda con «Descartar» 1 a 1.
-- **Sección «Errores»** (junto a Changelogs): formulario que guarda en el perfil y «Publicar en GitHub» (issue precargado).
-- «Guía rápida» en 6 pasos simples; sección Changelogs eliminada de la página (historia en CHANGELOG.md).
-- Votos 👍/👎 guardados por perfil; filtros ocultables con píldora; botones/chips grandes; hero con métricas; responsive.
+- **112 mensajes** estructurados, copiar/pegar como respuesta. #95 = «mensaje 1» aprobado.
+- **Sync online (Firestore)** en tiempo real (onSnapshot) + lista de perfiles compartida (LWW REPLACE). Offline: localStorage.
+- **Cifrado AES-GCM** por perfil (clave = contraseña, PBKDF2); sync cifrada.
+- **Contraseña libre** (cualquier longitud/caracteres, sin mínimo) reemplaza al PIN numérico.
+- **Sesión persistente:** tras recargar, sigue abierto un rato (TTL 30 min), no para siempre.
+- **Icono del perfil:** subir imagen o elegir entre 38 logos predefinidos; color del logo + color de fondo del círculo personalizables (swatches en vivo); avatar por perfil (topbar + grilla).
+- **Editor de perfil exige la contraseña actual** para cambiar logo/nombre/contraseña.
+- **Eliminar perfil** con advertencia (borra lista, contraseña y datos).
+- **Video «Guía rápida»:** `guia-rapida.mp4` en un modal, abierto por el botón «Ver guía rápida» (abajo a la izquierda, también en el menú de perfiles).
+- Cambios automáticos por perfil + sección «Errores» (va a `global_log` para revisión).
+- Votos, filtros ocultables, hero con métricas, responsive.
 
-## Pendiente (TODO para la próxima sesión)
+## Pendiente
 
-1. **Publicar en GitHub (bloqueado por auth).** El push falla con `401 / password authentication not supported`. Falta el token del usuario o el device flow de `gh`. Las versiones v2.3.0 → v2.6.0 están commiteadas local pero **no publicadas** en Pages.
-2. ~~Reglas de Firestore~~ **HECHO (12/12/2026):** `firestore.rules` desplegado con Firebase CLI (login de francocaraballo287): list bloqueado en `perfiles` y `errores` (403), create/get/update/delete por id permitidos en `perfiles`, errores solo-create. E2E verificado post-deploy (push/pull/CRUD + limpieza).
-
-Hecho: **(2) sync Firebase** y **(3) errores sin cuenta GitHub** (v2.6.0); **(4)** estilo estructurado «mensaje 1» en los 112 mensajes (v2.5.0).
+- (ninguno crítico) — sync, errores, reglas, auth (opción B: solo contraseña), icons, video y eliminación de perfiles están hechos.
+- **Riesgo aceptado:** Firestore sin autenticación (lectura pública de `perfiles`); el usuario eligió «solo contraseña» (opción B).
 
 ## Errores / pitfalls encountered (lecciones)
 

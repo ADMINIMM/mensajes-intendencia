@@ -2,6 +2,19 @@ REGISTRO DE INTEGRIDAD — VERSIÓN ESTABLE v2.0.0 (rediseño completo)
 Fecha de registro: 2026-12-10 (America/Montevideo)
 
 ==================================================================
+REGISTRO v3.1.3 (13/12/2026) — iconos, video, contraseña, sesión, eliminación + limpieza Firestore
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1466054 bytes
+SHA-256: 6efaef82b5f28d259bb398a35f6af02a30f41ff789a37ac65980a86b0508d143
+
+Cambios: 38 logos + color logo/fondo (swatches en vivo); avatar por perfil;
+editor exige contraseña actual; sesión persistente (TTL 30min); eliminar
+perfil con advertencia; video guia-rapida.mp4 en modal.
+Limpieza: borrados 23 perfiles de Firestore + lista/global; reglas delete
+permitido (list temporal revertido a false). Página arranca de cero.
+
+==================================================================
 REGISTRO v2.9.0 (12/12/2026) — log global de cambios
 ==================================================================
 Mensajes-Intendencia.html / index.html

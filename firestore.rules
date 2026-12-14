@@ -7,7 +7,7 @@ service cloud.firestore {
       allow list: if false;
       allow get: if true;
       allow create, update: if true;
-      allow delete: if false;
+      allow delete: if true;
     }
 
     match /errores/{docId} {
@@ -18,7 +18,7 @@ service cloud.firestore {
 
     match /lista/{docId} {
       allow read, create, update: if true;
-      allow delete: if false;
+      allow delete: if true;
     }
 
     match /global_log/{docId} {
