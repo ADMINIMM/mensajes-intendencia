@@ -1331,8 +1331,8 @@ section[id] { scroll-margin-top: calc(var(--topbar-h) + 12px); }
 .icono-preview img{width:100%;height:100%;object-fit:cover}
 .icono-preview .glyph{color:#fff;font-size:1.6rem;font-weight:700}
 .icono-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin-top:10px;max-height:240px;overflow-y:auto}
-.icono-grid{grid-template-columns:repeat(10,1fr);gap:6px}
-.icono-grid button{width:100%;aspect-ratio:1;border-radius:50%;border:1px solid var(--border);background:var(--surface);cursor:pointer;padding:3px;display:flex;align-items:center;justify-content:center}
+.icono-grid{grid-template-columns:repeat(12,1fr);gap:5px}
+.icono-grid button{width:100%;aspect-ratio:1;border-radius:50%;border:1px solid var(--border);background:var(--surface);cursor:pointer;padding:2px;display:flex;align-items:center;justify-content:center}
 .icono-grid button:hover{border-color:var(--accent)}
 .icono-grid button.sel{border:2px solid var(--accent);box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 40%,transparent)}
 .icono-grid button svg{width:100%;height:100%}
@@ -2268,7 +2268,7 @@ function editarPerfil(nombre) {
     const colorRow = document.createElement("div"); colorRow.className = "icono-color"; colorRow.style.display = "none";
     const colorLbl = document.createElement("span"); colorLbl.textContent = "Color:"; colorRow.appendChild(colorLbl);
     const colorInp = document.createElement("input"); colorInp.type = "color"; colorInp.value = "#3182ce";
-    colorInp.oninput = () => { const sel = grid.querySelector("button.sel"); if (!sel) return; const idx = [...grid.children].indexOf(sel); const lg = PRESET_LOGOS[idx]; if (!lg) return; const newUrl = lg.svg.replace(/fill="(%23|#)[0-9a-fA-F]{6}"/g, 'fill="%23' + colorInp.value.substring(1) + '"' ); setAvatar(nombre, newUrl); setPrev(newUrl); };
+    colorInp.oninput = () => { const cur = avatarDe(nombre); if (!cur) return; const newUrl = cur.replace(/fill="(%23|#)[0-9a-fA-F]{3,6}"/g, 'fill="%23' + colorInp.value.substring(1) + '"' ); setAvatar(nombre, newUrl); setPrev(newUrl); };
     colorRow.appendChild(colorInp);
     for (const lg of PRESET_LOGOS) {
       const b = document.createElement("button"); b.type = "button"; b.title = lg.id; b.innerHTML = lg.svg;
