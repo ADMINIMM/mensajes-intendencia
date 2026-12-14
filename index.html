@@ -1331,7 +1331,8 @@ section[id] { scroll-margin-top: calc(var(--topbar-h) + 12px); }
 .icono-preview img{width:100%;height:100%;object-fit:cover}
 .icono-preview .glyph{color:#fff;font-size:1.6rem;font-weight:700}
 .icono-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin-top:10px;max-height:240px;overflow-y:auto}
-.icono-grid button{width:100%;aspect-ratio:1;border-radius:50%;border:1px solid var(--border);background:var(--surface);cursor:pointer;padding:6px;display:flex;align-items:center;justify-content:center}
+.icono-grid{grid-template-columns:repeat(10,1fr);gap:6px}
+.icono-grid button{width:100%;aspect-ratio:1;border-radius:50%;border:1px solid var(--border);background:var(--surface);cursor:pointer;padding:3px;display:flex;align-items:center;justify-content:center}
 .icono-grid button:hover{border-color:var(--accent)}
 .icono-grid button.sel{border:2px solid var(--accent);box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 40%,transparent)}
 .icono-grid button svg{width:100%;height:100%}
@@ -2166,7 +2167,7 @@ function nuevoPerfil() {
 }
 
 // v3.1.0: logos predefinidos para el icono del perfil
-const PRESET_LOGOS = [
+let PRESET_LOGOS = [
   { id: "star",  svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="%23f5b301" d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.8 5.9 21.4l1.4-6.8L2.2 9.9l6.9-.8z"/></svg>' },
   { id: "shield",svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="%232f855a" d="M12 2l8 3v6c0 5-3.4 8.4-8 11-4.6-2.6-8-6-8-11V5z"/></svg>' },
   { id: "bolt",  svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="%23d53f8c" d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg>' },
@@ -2209,6 +2210,7 @@ const PRESET_LOGOS_EXTRA = [
   { id: "anchor", svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%239b2c2c"><circle cx="12" cy="5" r="3"/><path d="M12 8v12M5 14a7 7 0 0 0 14 0" fill="none" stroke="%239b2c2c" stroke-width="2"/></svg>' },
 ];
 PRESET_LOGOS.push(...PRESET_LOGOS_EXTRA);
+(() => { const seen = new Set(); PRESET_LOGOS = PRESET_LOGOS.filter(l => { if (seen.has(l.id)) return false; seen.add(l.id); return true; }); })();
 function logoDataURL(svg) { return "data:image/svg+xml;utf8," + svg; }
 function setAvatar(nombre, dataURL) { try { localStorage.setItem("p:" + nombre + ":im-avatar", dataURL); } catch {} }
 function avatarDe(nombre) { try { return localStorage.getItem("p:" + nombre + ":im-avatar"); } catch { return null; } }
@@ -2266,7 +2268,7 @@ function editarPerfil(nombre) {
     const colorRow = document.createElement("div"); colorRow.className = "icono-color"; colorRow.style.display = "none";
     const colorLbl = document.createElement("span"); colorLbl.textContent = "Color:"; colorRow.appendChild(colorLbl);
     const colorInp = document.createElement("input"); colorInp.type = "color"; colorInp.value = "#3182ce";
-    colorInp.oninput = () => { const sel = grid.querySelector("button.sel"); if (sel) { const svg = sel.querySelector("svg"); if (svg) { svg.querySelectorAll("path,circle,rect").forEach(el => el.setAttribute("fill", colorInp.value)); } } };
+    colorInp.oninput = () => { const sel = grid.querySelector("button.sel"); if (!sel) return; const idx = [...grid.children].indexOf(sel); const lg = PRESET_LOGOS[idx]; if (!lg) return; const newUrl = lg.svg.replace(/fill="(%23|#)[0-9a-fA-F]{6}"/g, 'fill="%23' + colorInp.value.substring(1) + '"' ); setAvatar(nombre, newUrl); setPrev(newUrl); };
     colorRow.appendChild(colorInp);
     for (const lg of PRESET_LOGOS) {
       const b = document.createElement("button"); b.type = "button"; b.title = lg.id; b.innerHTML = lg.svg;
