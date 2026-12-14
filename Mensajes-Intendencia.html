@@ -2268,7 +2268,8 @@ function editarPerfil(nombre) {
     const colorRow = document.createElement("div"); colorRow.className = "icono-color"; colorRow.style.display = "none";
     const colorLbl = document.createElement("span"); colorLbl.textContent = "Color:"; colorRow.appendChild(colorLbl);
     const colorInp = document.createElement("input"); colorInp.type = "color"; colorInp.value = "#3182ce";
-    colorInp.oninput = () => { const cur = avatarDe(nombre); if (!cur) return; const newUrl = cur.replace(/fill="(%23|#)[0-9a-fA-F]{3,6}"/g, 'fill="%23' + colorInp.value.substring(1) + '"' ); setAvatar(nombre, newUrl); setPrev(newUrl); };
+    const _applyColor = () => { const cur = avatarDe(nombre); if (!cur) return; const newUrl = cur.replace(/fill="(%23|#)[0-9a-fA-F]{3,6}"/g, 'fill="%23' + colorInp.value.substring(1) + '"' ); setAvatar(nombre, newUrl); setPrev(newUrl); };
+    colorInp.oninput = _applyColor; colorInp.onchange = _applyColor;
     colorRow.appendChild(colorInp);
     for (const lg of PRESET_LOGOS) {
       const b = document.createElement("button"); b.type = "button"; b.title = lg.id; b.innerHTML = lg.svg;
