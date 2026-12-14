@@ -1645,6 +1645,10 @@ section[id] { scroll-margin-top: calc(var(--topbar-h) + 12px); }
 <style>
 .toast-cambio{position:fixed;right:18px;bottom:18px;background:var(--surface);border:1px solid var(--border);color:var(--text);padding:10px 14px;border-radius:10px;font-size:.85rem;box-shadow:0 6px 20px rgba(0,0,0,.25);opacity:0;transform:translateY(8px);transition:.25s;z-index:1200;pointer-events:none;max-width:320px}
 .toast-cambio.visible{opacity:1;transform:translateY(0)}
+.video-modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;z-index:1300;padding:16px}
+.video-modal[hidden]{display:none}
+.video-modal-card{background:var(--bg);border:1px solid var(--border);border-radius:14px;padding:18px;max-width:760px;width:100%;box-shadow:0 16px 50px rgba(0,0,0,.4)}
+.video-modal-card video{width:100%;border-radius:10px;margin:10px 0;background:#000}
 .btn-guia{position:fixed;left:18px;bottom:64px;z-index:1150;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:9px 15px;font-weight:600;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.2)}
 .btn-cambios{position:fixed;left:18px;bottom:18px;z-index:1150;background:var(--accent);color:#fff;border:none;border-radius:999px;padding:10px 16px;font-weight:600;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.3)}
 .panel-cambios{position:fixed;left:18px;bottom:64px;z-index:1150;width:320px;max-height:60vh;overflow:auto;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
@@ -1911,9 +1915,10 @@ function importarPerfil(inp) {
 }
 // ---- Panel de cambios (abajo a la izquierda) ----
 function wireGuia() {
-  const abrirGuia = () => { const o = document.getElementById("perfil-overlay"); if (o) o.hidden = true; const g = document.getElementById("preguntas"); if (g) g.scrollIntoView({ behavior: "smooth", block: "start" }); };
+  const abrirGuia = () => { const o = document.getElementById("perfil-overlay"); if (o) o.hidden = true; const m = document.getElementById("video-modal"); if (m) { m.hidden = false; const v = document.getElementById("guia-video"); if (v) { v.currentTime = 0; v.play().catch(()=>{}); } } };
   const b = document.getElementById("btn-guia"); if (b) b.addEventListener("click", abrirGuia);
   const bg = document.getElementById("perfil-guia"); if (bg) bg.addEventListener("click", abrirGuia);
+  const vc = document.getElementById("video-cerrar"); if (vc) vc.addEventListener("click", () => { const m = document.getElementById("video-modal"); if (m) m.hidden = true; const v = document.getElementById("guia-video"); if (v) v.pause(); });
 }
 function wireCambios() {
   const btn = document.getElementById("btn-cambios");
@@ -4640,5 +4645,12 @@ function fbReportarError(tipo, tramite, desc) {
   })();
 })();
 </script>
+<div id="video-modal" class="video-modal" hidden>
+  <div class="video-modal-card">
+    <h3>Guía rápida</h3>
+    <video id="guia-video" src="guia-rapida.mp4" controls preload="metadata"></video>
+    <div class="row" style="justify-content:flex-end"><button id="video-cerrar" class="btn-sec" type="button">Cerrar</button></div>
+  </div>
+</div>
 </body>
 </html>
