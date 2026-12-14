@@ -8,6 +8,15 @@ Fecha de registro: 2026-12-10 (America/Montevideo)
 ==================================================================
 ==================================================================
 ==================================================================
+==================================================================
+REGISTRO v4.0.0 (14/12/2026) — catálogo definitivo v8 adoptado
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1461464 bytes
+SHA-256: e43ba64dcb42a933ebc49070c7ebca408de24cc02a18ca9eb986712b53add361
+
+115 mensajes definitivos, verificados limpios. Versión de producción.
+
 REGISTRO v3.9.0 (14/12/2026) — reparación final según guía de errores residuales v6
 ==================================================================
 Mensajes-Intendencia.html / index.html

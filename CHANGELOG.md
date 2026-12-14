@@ -7,6 +7,16 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.0.0 — 14/12/2026
+
+**Catálogo definitivo v8 adoptado como versión de producción**
+
+Se adopta `cat_logo_definitivo_de_115_mensajes_v8` como versión final: 115 mensajes (104 numerados + 11 transversales T1–T11), verificados sin duplicados, sin etiquetas internas, sin contenido después de `Más información:`, sin corchetes huérfanos ni URLs partidos.
+
+### Archivos
+- `Mensajes-Intendencia.html` / `index.html`: 1461464 B, SHA-256 `e43ba64dcb42a933ebc49070c7ebca408de24cc02a18ca9eb986712b53add361`.
+- `mensajes-completos.md` y `mensajes-para-reescribir.md` actualizados al catálogo definitivo.
+
 ## v3.9.0 — 14/12/2026
 
 **Reparación final según guía de errores residuales v6**
