@@ -7,6 +7,25 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.1.0 — 14/12/2026
+
+**Correcciones v9: restauración de trámites 82–104 y enlaces T4/T5**
+
+- Mensajes 1–81 intactos.
+- 82 (G3): eliminado teórico y acompañante; examen médico IM + práctico.
+- 83 (profesionales): edades/antigüedades reales por categoría + Certificado de Antecedentes Judiciales (DNPC); costos $2.627/$3.032 + $760.
+- 84: restaurado Permiso Internacional de Conducir (ACU).
+- 85: eliminada tarifa inexistente $456.
+- 86: eliminada mención a Italia (solo España); costos $2.393/$2.627.
+- 87: URL oficial de reválida del interior.
+- 88: ITV obligatoria ≥5 años; costo $1.779,52.
+- 89–104: restaurada secuencia original (sucesión, desafectación SDI, STM común/jubilado/extravío/estudiante/mayor 70/pase libre, liberación guinche, habilitación escolar/taxímetro, transferencia permiso, cartón discapacidad, estacionamiento tarifado, patente, multas).
+- T4/T5: enlaces oficiales (sin URLs inventadas).
+
+### Archivos
+- `Mensajes-Intendencia.html` / `index.html`: 1456369 B, SHA-256 `c3917c4bf2b06d2dab064ee3c6c2ffcae5d90d1fed420c14fa7c2b673dbe9b22`.
+- `mensajes-completos.md` y `mensajes-para-reescribir.md` actualizados.
+
 ## v4.0.0 — 14/12/2026
 
 **Catálogo definitivo v8 adoptado como versión de producción**
