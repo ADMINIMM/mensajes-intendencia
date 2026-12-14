@@ -6,6 +6,16 @@ Fecha de registro: 2026-12-10 (America/Montevideo)
 ==================================================================
 ==================================================================
 ==================================================================
+==================================================================
+REGISTRO v3.8.0 (14/12/2026) — reparación final según guía de errores residuales v5
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1452605 bytes
+SHA-256: ed5896d80d4d26bef2243ae0e1b6824c4c42f472022c2d324489ad9fcbee80fe
+
+11 mensajes reescritos limpios, saltos unidos, 104 intactos.
+Catálogo final: 115 mensajes listos para producción.
+
 REGISTRO v3.7.0 (14/12/2026) — reparación final según guía de errores residuales v4
 ==================================================================
 Mensajes-Intendencia.html / index.html

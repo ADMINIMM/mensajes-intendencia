@@ -7,6 +7,18 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v3.8.0 — 14/12/2026
+
+**Reparación final según guía de errores residuales v5**
+
+- 11 mensajes reescritos limpios (5, 41, 62, 82, 83, 85, 86, 87, 88, 91, 93, 94): sin contradicciones ni párrafos repetidos al pie.
+- Saltos de línea partidos unidos en 19 mensajes; salto faltante agregado en el mensaje 81.
+- Los otros 104 mensajes quedan intactos.
+
+### Archivos
+- `Mensajes-Intendencia.html` / `index.html`: 1452605 B, SHA-256 `ed5896d80d4d26bef2243ae0e1b6824c4c42f472022c2d324489ad9fcbee80fe`.
+- `mensajes-completos.md` y `mensajes-para-reescribir.md` regenerados.
+
 ## v3.7.0 — 14/12/2026
 
 **Reparación final según guía de errores residuales v4**
