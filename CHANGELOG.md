@@ -7,6 +7,22 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v3.6.0 — 14/12/2026
+
+**Reparación final según guía de errores residuales**
+
+### Cambio
+
+- Bloque A: fusionadas 14 notas del pie dentro del cuerpo (mensajes 2, 3, 5, 18, 37, 61, 62, 82, 83, 85, 88, 91, 93, 94).
+- Bloque B: reparadas 12 URLs rotas o duplicadas (mensajes 63, 64, 67, 70, 71, 79, 88, 89, 90, 101, 102, T1).
+- Bloque C: incorporados 5 ajustes normativos pendientes (mensajes 41, 79, 80, 86, 87).
+- Eliminadas todas las etiquetas internas (**Corrección:**, **Tenga en cuenta:**, etc.).
+
+### Archivos
+
+- `Mensajes-Intendencia.html` / `index.html`: 1468674 B, SHA-256 `776fb6ae640a70de51fd6a7bf680812f24fdb463cf2bd4b0263be2b5d8351e1d`.
+- `mensajes-completos.md` y `mensajes-para-reescribir.md` regenerados.
+
 ## v3.5.0 — 14/12/2026
 
 **Aplicación de la Súper Guía de Corrección y Validación (115 trámites)**
