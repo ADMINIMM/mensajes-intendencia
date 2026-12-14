@@ -22,7 +22,7 @@ Costos:
 Cómo se hace:
 Se realiza con agenda previa en la Unidad Administración de Transporte (Juan Campisteguy 2872 esquina Pedernal). Por consultas puede escribir a administracion.transporte@imm.gub.uy.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/habilitacion/ambulancias
 
@@ -31,7 +31,7 @@ Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/habili
 ## 2 — Adjudicación de matrículas  [Vehículos]
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/adjudicacion-de-matriculas
 
-Referente a su consulta, le comunico cómo obtener matrículas nuevas por reposición (en casos de hurto, extravío, deterioro o clonación) o por cambio a formato MERCOSUR.
+Referente a su consulta, le comunico cómo obtener matrículas nuevas por reposición (en casos de hurto, extravío, deterioro o clonación) o por cambio a formato MERCOSUR (este cambio de formato no aplica a motos ni similares).
 
 Para llevarlo a cabo necesita:
 - Formulario completo, firmado por la o las personas titulares.
@@ -92,7 +92,9 @@ Costos:
 Dónde:
 Es presencial, con agenda previa, en la Unidad Administración de Transporte (Juan Campisteguy 2872 entre Pedernal y Lafinur), con atención de lunes a viernes de 9:15 a 14:45 h.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
+
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/desafectacion-de-ambulancia
 
@@ -107,7 +109,7 @@ Cómo funciona:
 La Intendencia aplica la exoneración de forma automática a los vehículos 100% eléctricos, por lo que no requiere trámite ni tiene costo.
 
 Tenga en cuenta:
-Desde el ejercicio 2020 los vehículos eléctricos tributan patente al 2,25% del valor promedio de mercado; los taxis eléctricos exoneran el 100% y las motos eléctricas exoneran por 4 años desde su empadronamiento. Las tasas vigentes para vehículos 0 km deben consultarse en tramites.montevideo.gub.uy.
+El TOS SUCIVE 2027 distingue vehículos eléctricos 0 km y usados, con alícuotas diferentes según el año y el valor del vehículo; no existe una tasa única del 2,25% para todos los eléctricos. Los taxis eléctricos exoneran el 100% y las motos eléctricas exoneran por 4 años desde su empadronamiento. Las tasas vigentes deben consultarse en el TOS SUCIVE 2027 y en tramites.montevideo.gub.uy.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-vehiculos-electricos
 
@@ -124,7 +126,7 @@ Qué necesita:
 - Certificado notarial o poder de la empresa, con vigencia menor a un año (empresas unipersonales: copia de tarjeta de RUT versión 6351 o Certificado Único de DGI).
 
 Costos:
-- $3.304,82 por chapa y $41.826 de patente anual.
+- $3.304,82 por chapa y $41.826 de patente anual (referencia 09/2026; corresponde al contexto de la matrícula de prueba, no es una referencia general de patente; confirme los importes del ejercicio 2027).
 
 Dónde:
 Se tramita con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
@@ -132,7 +134,7 @@ Se tramita con agenda previa en el Servicio de Contralor y Registro Vehicular (P
 Tenga en cuenta:
 Cada concesionaria tiene una sola matrícula de prueba, el mismo vehículo no puede portarla más de 72 horas seguidas y su uso indebido se sanciona con una multa de diez veces su costo. Además, no habilita el tránsito habitual en rutas nacionales ni departamentales.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=TRAMITESWEB&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=TRAMITESWEB&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/registro/matricula-de-prueba
 
@@ -146,9 +148,10 @@ Referente a su consulta, le comunico cómo solicitar el permiso o la regularizac
 Qué necesita:
 - Formulario de solicitud completo.
 - Recibo de contribución inmobiliaria con la cuota al día, o la resolución de exoneración que corresponda.
+- En propiedad horizontal, aporte el acta notarial o la autorización de los copropietarios que corresponda.
 
 Costos:
-- Sellado: $329.
+- Sellado: $329 (los costos, sellado y UR, son reajustables; confirme la vigencia).
 - Ejecución: 2 UR (Unidades Reajustables).
 - Regularización: 7 UR (compuestas por 2 UR de autorización y 5 UR de multa).
 - Nivelación: solo se abona el sellado.
@@ -183,6 +186,8 @@ Costos:
 Cómo se presenta:
 Toda la documentación se envía en formato digital (PDF o JPG) al correo solicitud.nuevasacademias@imm.gub.uy.
 
+Tenga en cuenta: Confirme el estado de suspensión temporal del registro con la resolución que lo respalda antes de publicarlo.
+
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/registro/academias-de-conducir
 
 ---
@@ -196,10 +201,10 @@ Cómo se hace:
 Basta con llamar al 1950 4000 (opción 1), de lunes a domingo de 7:00 a 20:00 h; el servicio no tiene costo.
 
 Qué le pedirán:
-Le pedirán su nombre, su documento de identidad y la dirección exacta de la entrada obstaculizada (calle, esquinas y número de puerta). Esos datos son confidenciales y se solicitan para prevenir denuncias falsas.
+Le pedirán su nombre, su documento de identidad y la dirección exacta de la entrada obstaculizada (calle, esquinas y número de puerta). 
 
 Tenga en cuenta:
-Se priorizan las denuncias de entradas obstruidas; las llamadas del centro de atención se graban y la flota de guinches se monitorea por GPS para enviar la unidad más próxima.
+Se priorizan las denuncias de entradas obstruidas. La ficha del trámite no respalda expresamente la confidencialidad de los datos, la grabación de llamadas ni el monitoreo GPS; no los dé por ciertos.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/denuncia/servicio-de-guinche
 
@@ -213,11 +218,6 @@ Referente a su consulta, le comunico cómo obtener el abono residente para estac
 - Patente al día.
 - Certificado notarial de residencia dentro del perímetro tarifado que acredite no poseer garaje propio o arrendado en horario diurno (validez de un año).
 
-Qué necesita:
-- Libreta de propiedad de un vehículo empadronado en Montevideo a nombre de quien solicita.
-- Patente al día.
-- Certificado notarial de residencia dentro del perímetro tarifado que acredite no poseer garaje propio o arrendado en horario diurno (validez de un año).
-
 Costos:
 - 0,15 UR por mes más timbre profesional; se abona hasta el día 10 de cada mes por red de cobranzas o débito bancario.
 
@@ -225,9 +225,9 @@ Cómo se hace:
 Puede gestionarlo en línea (con domicilio electrónico constituido) o de forma presencial con agenda previa en Atención Presencial (Av. 18 de Julio 1360, primer subsuelo, sector Santiago de Chile).
 
 Tenga en cuenta:
-Se otorga un solo permiso por residencia y por persona; aguarde la confirmación por correo antes de usar el beneficio.
+Se otorga un solo permiso por residencia y por persona; aguarde la confirmación por correo antes de usar el beneficio. Presente las fotocopias según lo indique la ficha; la lista de requisitos puede no ser exhaustiva según el caso.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=VUNICA&recurso=RESERVAPREVIA&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=VUNICA&recurso=RESERVAPREVIA&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/abono-residente-estacionamiento-tarifado
 
@@ -245,6 +245,7 @@ Qué necesita:
 - Entregar las matrículas; si hubo hurto o extravío, denuncia policial con cantidad, serie y número. Si se perdió solo una matrícula, presente la restante.
 - Siniestro: denuncia policial o parte de la aseguradora; restos: nota de la aseguradora; hurto del vehículo: denuncia policial.
 - Taxi, remise, escolar o ambulancia: gestionar previamente el cambio de afectación y solicitar la constancia de habilitación en la Unidad Administración de Transporte.
+- Reexportación o devolución: aporte la documentación específica de cada caso según la ficha (no es lo mismo que la baja por desuso o restos).
 
 Costos:
 - La baja en sí no tiene costo.
@@ -256,7 +257,7 @@ El trámite se realiza con agenda previa en el Servicio de Contralor y Registro 
 Tenga en cuenta:
 Por hurto o restos dispone de 90 días desde la denuncia para tramitarla (art. 20, Decreto 31.688).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/baja-total-del-vehiculo
 
@@ -273,6 +274,7 @@ Qué necesita:
 - Libreta de circulación o denuncia policial con padrón o matrícula.
 - Entregar las matrículas del vehículo.
 - Si se afecta a un servicio de interés público: resolución de la Unidad Administración de Transporte.
+- La persona beneficiaria de la afectación especial debe ser titular municipal.
 
 Costos:
 - $5.084,34 por 2 chapas y libreta (autos, camionetas, camiones, remolques y similares).
@@ -282,7 +284,7 @@ Los valores se ajustan en enero de cada año.
 Dónde:
 El trámite se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-afectacion-matriculas
 
@@ -323,7 +325,9 @@ Costos:
 Dónde:
 El trámite se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
+
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-importados
 
@@ -349,7 +353,7 @@ Costos:
 Dónde:
 Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-nacionales
 
@@ -364,6 +368,7 @@ Qué necesita:
 - Patente al día (incluido el bimestre en curso) y sin deudas.
 - Libreta de circulación o denuncia policial (original y fotocopia) con padrón o matrícula.
 - Entregar las matrículas; si hubo hurto o extravío, denuncia policial con cantidad, serie y número.
+- Siniestro o restos: documentación específica según el caso; si el titular falleció y la matrícula es SDI, gestione la desafectación.
 
 Cómo se hace:
 El trámite no tiene costo y se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
@@ -371,7 +376,7 @@ El trámite no tiene costo y se realiza con agenda previa en el Servicio de Cont
 Tenga en cuenta:
 Si posteriormente retira las matrículas y solicita chapas nuevas, se generarán los cargos correspondientes a chapas y libreta.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/entrega-transitoria-de-matriculas
 
@@ -393,9 +398,9 @@ Qué necesita:
 - Licencia y carné de salud vigentes de los choferes, y cédula y carné de salud del acompañante (categorías A y B).
 - Certificado común de BPS vigente y sin deuda pendiente.
 
-Cómo se hace: la inspección técnica del vehículo se realiza según cronograma, y la documental requiere turno en la agenda electrónica IASP - Ambulancias (hay un cupo por matrícula y no se atiende sin agenda). Por consultas puede escribir a administracion.transporte@imm.gub.uy.
+Cómo se hace: la inspección técnica del vehículo se realiza según cronograma, y la documental requiere turno en la agenda electrónica IASP - Ambulancias (hay un cupo por matrícula y no se atiende sin agenda). Por consultas puede escribir a administracion.transporte@imm.gub.uy. Los cupos y el calendario se verifican por año; confirme el vigente.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=AMBULANCIAS&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=AMBULANCIAS&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/inspeccion/inspeccion-anual-de-ambulancias
 
@@ -418,7 +423,7 @@ Qué necesita:
 Costos:
 - $1.675 (IVA incluido).
 
-Plazos: en 2026 la etapa documental comienza el 13 de abril. La instancia documental se gestiona mediante formulario web (ingresando como Ciudadano en la fecha asignada según matrícula: STX 0001–1254 del 13/04 al 15/05; 1255–2394 del 19/05 al 20/06; y 2395 en adelante del 22/06 al 24/07), mientras que la inspección técnica se realiza en Pedernal 2219. Si la ITV está vencida, concurra a Auto OK, Autodiagnóstico o Autotest según matrícula.
+Plazos: el cronograma 2026 (etapa documental desde el 13 de abril, con tramos por matrícula) ya venció; consulte el del ejercicio vigente en la ficha oficial. La instancia documental se gestiona mediante formulario web y la inspección técnica se realiza en Pedernal 2219. Si la ITV está vencida, la planta a la que debe concurrir depende de la matrícula y del llamado anual.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/inspeccion/inspeccion-anual-de-taximetros
 
@@ -439,9 +444,9 @@ Qué necesita:
 Costos:
 - La inspección técnica vehicular cuesta $1.675 (IVA incluido).
 
-Cómo se hace: en 2026 se realiza en dos etapas: la inspección vehicular en el Servicio de Contralor y Registro Vehicular (Pedernal 2219), del 13 al 30 de octubre según cronograma, y la documental al día siguiente en la Unidad Administración de Transporte (Juan Campisteguy 2872 esquina Pedernal), con agenda previa. Si la ITV está vencida, concurra a Auto OK, Autodiagnóstico o Autotest según matrícula.
+Cómo se hace: se realiza en dos etapas — la inspección vehicular en el Servicio de Contralor y Registro Vehicular (Pedernal 2219) según cronograma, y la documental en la Unidad Administración de Transporte (Juan Campisteguy 2872 esquina Pedernal), con agenda previa. El cronograma de octubre de 2026 ya venció; consulte el del ejercicio vigente en la ficha oficial. Si la ITV está vencida, la planta depende de la matrícula y del llamado anual.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/inspeccion/inspeccion-anual-de-remises
 
@@ -460,6 +465,8 @@ Qué necesita:
 
 Cómo se hace: el trámite no tiene costo. Puede realizarlo en persona en el Servicio de Contralor y Registro Vehicular (Pedernal 2219, sector Informes), sin agenda previa, o en línea mediante el formulario web si cuenta con domicilio electrónico constituido (e-Notificaciones). Las fotocopias deben presentarse en blanco y negro, tamaño A4. Por consultas: vehiculos@imm.gub.uy.
 
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
+
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/modificacion-domicilio-constituido-sucive
 
 ---
@@ -474,6 +481,8 @@ Qué necesita:
 - Patente al día, sin deudas.
 - Libreta de circulación o denuncia policial con padrón o matrícula.
 - Presentar el vehículo a inspección con el motor limpio.
+- Vehículo recuperado de hurto: recibo policial original de la entrega que acredite la liberación por mandato judicial (Resolución 4332/16).
+- Reparación de chasis: documentación que acredite la reparación (carta del tallerista certificada por escribano o boleta).
 
 Costos:
 - $5.084,34 por 2 chapas y libreta (auto, camioneta, camión, remolque y similares).
@@ -484,7 +493,7 @@ Cómo se hace: se realiza con agenda previa en Pedernal 2219 (particulares: agen
 
 Tenga en cuenta: los vehículos de remate dados de baja se atienden sin agenda, de lunes a viernes de 9:15 a 15:00 h.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/re-alta-del-vehiculo
 
@@ -497,9 +506,9 @@ Referente a su consulta, le comunico cómo denunciar un vehículo abandonado en 
 
 Cómo se hace: complete el formulario de denuncia indicando la dirección exacta (calle, esquinas y número de puerta), la descripción del vehículo (marca, modelo, color y matrícula si la tiene) y sus datos de contacto.
 
-Tenga en cuenta: la denuncia es confidencial y se deriva al sector inspectivo; si se comprueba el abandono, el vehículo se retira y traslada a un depósito de la Intendencia. Si necesita ayuda para gestionarlo, puede pedir asistencia en Atención Presencial con agenda previa (lunes a viernes de 10:00 a 18:00 h), disponible también en todos los municipios y CCZ.
+Tenga en cuenta: la ficha respalda las 48 horas y la gratuidad, y que si se comprueba el abandono el vehículo se retira y traslada a un depósito de la Intendencia. No quedó respaldada en la ficha la confidencialidad de la denuncia ni un horario específico de asistencia presencial; confirme esos datos con el canal oficial.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=VUNICA&recurso=RESERVAPREVIA&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=VUNICA&recurso=RESERVAPREVIA&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/denuncia/reclamo-de-vehiculo-abandonado
 
@@ -514,7 +523,7 @@ Qué necesita:
 - Cédula de identidad o pasaporte uruguayo vigente y en buen estado.
 
 Costos:
-- $362.
+- $362 (importe que puede ajustarse; confirme la vigencia en la ficha oficial).
 
 Cómo se hace: abone en Tesorería de la Intendencia y concurra al Servicio de Contralor de Conductores, sector Despacho (ingreso por Av. 18 de Julio, primer subsuelo, de lunes a viernes de 8:15 a 14:00 h).
 
@@ -545,6 +554,8 @@ Cómo se hace: puede presentarlo de forma presencial en el Servicio de Ingenier�
 
 Cuándo se exige: el estudio se exige en locales industriales de 3.000 a 6.000 m², comercios de abastecimiento de más de 1.500 m², supermercados de 900 a 3.000 m², establecimientos vehiculares de más de 50 sitios, locales administrativos de más de 1.500 m², centros de educación y cultura de más de 900 m² en zonas residenciales, y centros de salud de 1.500 a 3.000 m².
 
+Tenga en cuenta: Los criterios de exigencia y el costo tienen fecha de vigencia; confirme la vigente antes de publicar.
+
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/analisis-de-impacto-de-transito
 
 ---
@@ -569,7 +580,7 @@ Cómo se consulta y se abona: la contravención se consulta en tramites.montevid
 
 Tenga en cuenta: esta contravención no accede a descuentos ni bonificaciones. Para gestionar trámites de licencia no pueden existir multas impagas ni convenios atrasados; si se suscribe un convenio, debe abonarse junto con la primera cuota por adelantado. Según los Decretos 303/023 y 18/026, los convenios bajo este código ya no bloquean los trámites de licencia de conducir.
 
-Cambio de artículo: si quien conducía contaba con libreta vigente al momento de la infracción, el código 3.1.1 (15 UR) se modifica a 4.1.1 (2 UR). Para ello necesita cédula o pasaporte uruguayo vigente, Permiso Único Nacional de Conducir vigente y que en la boleta esté identificada la persona que conducía. Se gestiona sin costo en el Servicio de Inspección de Tránsito (San José 1390), de lunes a viernes de 10:15 a 15:45 h.
+Cambio de artículo: si quien conducía contaba con libreta vigente al momento de la infracción, el código 3.1.1 (15 UR) se modifica a 4.1.1 (2 UR). Para ello necesita cédula o pasaporte uruguayo vigente, Permiso Único Nacional de Conducir vigente y que en la boleta esté identificada la persona que conducía. Se gestiona sin costo en el Servicio de Inspección de Tránsito (San José 1390), con atención sin agenda previa.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/contravencion-por-circular-sin-libreta
 
@@ -590,7 +601,7 @@ Cómo se hace: puede gestionarlo en línea (mediante el formulario web de descar
 
 Tenga en cuenta: si el descargo resulta favorable y la multa ya estaba abonada, se reintegra el importe a través de redes de cobranza; si aún no se había pagado, la infracción se da de baja.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=VUNICA&recurso=RESERVAPREVIA&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=VUNICA&recurso=RESERVAPREVIA&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/descargo-de-contravenciones-de-transito
 
@@ -615,7 +626,7 @@ Qué necesita:
 
 Cómo se hace: el trámite se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-de-remate
 
@@ -642,7 +653,7 @@ Al finalizar: le entregan una fotocopia de la libreta de propiedad y una tarjeta
 
 Cómo se hace: el trámite se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-afectacion-turismo
 
@@ -662,10 +673,11 @@ Qué necesita:
 - SOA vigente con los datos del vehículo (art. 27, Ley 18.412).
 - Presentar el vehículo el día del trámite.
 - Si no concurre el titular: fotocopia de su carné diplomático vigente.
+- La lista puede no ser exhaustiva; revise la documentación adicional de representación que corresponda.
 
 Cómo se hace: se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-afectacion-diplomatico
 
@@ -681,13 +693,16 @@ Qué necesita:
 - Constancia de la Junta Departamental que acredite el cargo.
 - Documentación del vehículo y seguro obligatorio (SOA) vigente.
 - Presentar el vehículo el día del trámite.
+- Si corresponde, el permiso gratuito de circulación se solicita en SUCIVE.
 
 Costos:
 - El costo de 2 chapas y libreta de circulación es de $5.084,34 (los valores se ajustan en enero de cada año).
 
 Cómo se hace: se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
+
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-afectacion-edil
 
@@ -708,10 +723,13 @@ Qué necesita:
 - SOA vigente, conforme al art. 27 de la Ley 18.412.
 - Si el vendedor es persona particular: fotocopia de su cédula y de la boleta, factura o e-ticket a su nombre. Si es leasing: fotocopia del contrato.
 - Presentar el vehículo el día del trámite.
+- Si corresponde, el permiso gratuito de circulación se solicita en SUCIVE.
 
 Cómo se hace: se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
+
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-afectacion-medico
 
@@ -732,6 +750,8 @@ Cómo se hace: complete el formulario web de exoneración. Si cumple los requisi
 
 Por consultas: ingresos.vehiculares@imm.gub.uy o 1950 (internos 9534 / 9538).
 
+Tenga en cuenta: La ficha fue actualizada el 28/10/2025; reconfirme sanción y plazo si cambia el texto.
+
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-de-rodados-por-hurto
 
 ---
@@ -739,7 +759,7 @@ Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoner
 ## 34 — Inspección anual de vehículos escolares  [Vehículos]
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/inspeccion/inspeccion-anual-de-vehiculos-escolares
 
-Referente a su consulta, le comunico cómo habilitar su vehículo para el transporte de escolares; la inspección 2026 comienza el lunes 2 de febrero y tiene un costo de $1.675 (IVA incluido).
+Referente a su consulta, le comunico cómo habilitar su vehículo para el transporte de escolares; el costo es de $1.675 (IVA incluido); el cronograma 2026 ya venció, consulte el del ejercicio vigente en la ficha oficial.
 
 Cómo se realiza: se realiza en dos etapas: primero la inspección técnica en el Servicio de Contralor y Registro Vehicular (Pedernal 2219), según cronograma por matrícula; luego la inspección documental en la Unidad Administración de Transporte (Juan Campisteguy 2872), con agenda previa (no se atiende sin agenda).
 
@@ -752,11 +772,11 @@ Qué necesita:
 - Acompañantes menores: cédula, carné de salud adolescente y carné laboral (INAU).
 - Certificado Común BPS vigente y planilla BPS actualizada.
 
-Si la ITV está vencida, a partir del 20/01/2026 y según matrícula corresponde concurrir a: SES 0007–0250 Autotest (La Paz 1970); SES 0252–0468 Autodiagnóstico (San Martín 3140); SES 0469 en adelante Aut/OK (Dámaso A. Larrañaga 3347). Los vehículos 0 km con menos de un año de empadronados al 20/01/2025 realizan únicamente la inspección documental.
+Si la ITV está vencida, la planta a la que debe concurrir depende de la matrícula y del llamado anual; los rangos pueden variar cada año, confirme en la ficha oficial. La ficha conserva una fecha de referencia del 20/01/2025 para vehículos 0 km aunque el procedimiento es de 2026; ese dato debe confirmarse con la IM antes de reutilizarse.
 
 Tenga en cuenta: se controla la deuda en Sucive; circular sin inspección aprobada conlleva sanciones (Decreto 37328).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/inspeccion/inspeccion-anual-de-vehiculos-escolares
 
@@ -775,6 +795,8 @@ Qué debe incluir la solicitud: en el formulario debe indicar días, horario y m
 
 Cómo se hace: complete y envíe el formulario web. Una vez aprobada la solicitud, confirme la tarifa escribiendo a ingenieria.transito@imm.gub.uy.
 
+Tenga en cuenta: La tarifa mensual puede cambiar (ficha de 05/12/2025); confirme el importe vigente.
+
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/modificacion-de-espacio-para-estacionamiento
 
 ---
@@ -786,7 +808,7 @@ Referente a su consulta, le comunico cómo reservar un espacio para estacionamie
 
 Quiénes pueden solicitarlo: organismos públicos, institutos de enseñanza, representaciones diplomáticas (a través del Ministerio de Relaciones Exteriores), personas con discapacidad y particulares para carga y descarga.
 
-Costos: el costo depende de la calidad del titular. Por ejemplo, los comercios para carga y descarga abonan un mínimo de 11,20 UR mensuales (por 7 metros y 40 horas semanales), sin incluir señalización; los organismos públicos cuentan con tarifa diferencial.
+Costos: el costo depende de la calidad del titular. Por ejemplo, los comercios para carga y descarga abonan un mínimo de 11,20 UR mensuales (por 7 metros y 40 horas semanales), sin incluir señalización; los organismos públicos cuentan con tarifa diferencial. La señalización se cobra aparte, pero la ficha de reserva no publica ese importe; las 10 UR de la ficha de modificación de reserva no deben extrapolarse a una nueva reserva sin confirmación de Ingeniería de Tránsito. La ficha de reserva está fechada en enero de 2025.
 
 Qué debe incluir la solicitud: en el formulario debe indicar días, horarios y metraje requeridos, adjuntar la habilitación comercial (si corresponde), la conformidad del frentista (si corresponde) y, en propiedad horizontal, el acta notarial con autorización de los copropietarios.
 
@@ -813,10 +835,11 @@ Qué necesita:
 - Estar al día, sin deudas por trámites, multas de tránsito ni otros adeudos (como peajes, custodia o cuotas vencidas de convenios).
 - Libreta de circulación o denuncia policial con padrón o matrícula.
 - Las matrículas anteriores, cuando corresponda.
+- Casos especiales que requieren documentación propia: siniestro o restos, vehículo adquirido en remate, números de motor o chasis no cargados, reparaciones, compras a aseguradoras, BSE u OSE, titulares no municipales, titulares menores y fallecimiento del titular. Confirme los papeles de cada caso en la ficha oficial.
 
 Dónde: el trámite se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/retiro-y-adjudicacion-de-matriculas
 
@@ -833,6 +856,8 @@ Tenga en cuenta:
 - Solo se dan de baja abonos activos.
 - El trámite no anula facturas impagas.
 - Si ya se generó la factura del mes siguiente, la baja se hará efectiva al finalizar ese mes (si no utilizará el estacionamiento tarifado el mes próximo, no abone esa factura).
+
+Tenga en cuenta: Pendiente de confirmación directa con la ficha antes de publicar.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cese-de-abono-de-estacionamiento-tarifado
 
@@ -854,7 +879,7 @@ Dónde: el trámite se realiza con agenda previa en el Despacho de Conductores (
 
 Tenga en cuenta: para gestionar trámites de licencia, no puede tener multas impagas ni convenios atrasados; si posee licencia de otra categoría, preséntela.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=CONDUPLI&recurso=DUPLICADO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=CONDUPLI&recurso=DUPLICADO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/duplicado-de-la-licencia-de-conducir
 
@@ -874,11 +899,13 @@ Qué necesita:
 - Si el vendedor es persona particular: fotocopia de su cédula y boleta, factura o e-ticket a su nombre; en leasing, fotocopia del contrato.
 - Presentar el vehículo.
 
-Tenga en cuenta: al finalizar le entregan fotocopia de la libreta de propiedad y una tarjeta provisoria válida por 90 días (STP) para que pueda presentar el Permiso Nacional de Circulación (PNC) del MTOP.
+Tenga en cuenta: al finalizar le entregan fotocopia de la libreta de propiedad y una tarjeta provisoria válida por 90 días (STP) para que pueda presentar el Permiso Nacional de Circulación (PNC) del MTOP. El permiso provisorio gratuito de circulación se solicita en SUCIVE.
 
 Dónde: el trámite se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
+
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-importados-afectacion-transporte
 
@@ -895,12 +922,13 @@ Qué necesita:
 - Si se ampara en la Ley 13.102: certificado con dictamen del tribunal y autorización del Ministerio de Salud Pública.
 - Si la persona beneficiaria es menor de edad o no conduce, no realiza la evaluación médica en la Intendencia (el trámite se hace por VUCE).
 - Para agendar la evaluación práctica de manejo: libreta de propiedad, SOA vigente e ITV (si el vehículo tiene más de 5 años de empadronado). El acompañante debe llevar cédula y licencia vigente con un mínimo de 2 años de antigüedad en la categoría o superior.
+- Si la persona no tiene licencia o la tiene vencida por más de dos años, además de la prueba práctica debe rendir examen teórico.
 
 Costos: el examen médico cuesta $760 y se abona en la Intendencia luego de la evaluación.
 
 Dónde y cuándo: se agenda en el edificio sede (Av. 18 de Julio 1360), de 8:30 a 10:00 h, y no se pueden tener multas impagas ni convenios atrasados. Con dictamen favorable, continúa el empadronamiento con la exoneración correspondiente.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=ASPIRANT&recurso=SDI&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=ASPIRANT&recurso=SDI&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/evaluacion-medica-para-personas-con-discapacidad
 
@@ -924,7 +952,7 @@ Tenga en cuenta: solicitar la exoneración no exime del pago; mantenga la patent
 
 Dónde: el trámite se realiza con agenda previa en el Servicio de Ingresos Comerciales y Vehiculares (Av. 18 de Julio 1360, piso 1 y 1/2, puerta 1508), de lunes a viernes de 10:15 a 15:45 h. Por consultas puede escribir a ingresos.vehiculares@imm.gub.uy o llamar al 1950 (interno 9536).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=INGCOVE&recurso=PATENTE&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=INGCOVE&recurso=PATENTE&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-de-rodados-de-institucion-social
 
@@ -935,13 +963,13 @@ Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente
 
 Referente a su consulta, le comunico cómo se aplica la exoneración de patente para vehículos con matrícula SDI.
 
-Cómo funciona: la exoneración (Decreto 22.515, Ley 13.102, art. 20 del TOS 2024) aplica únicamente a la persona con discapacidad y no tiene costo. No requiere realizar trámite: el Servicio de Ingresos Comerciales y Vehiculares solicita el listado de vehículos con matrícula SDI y exonera por vía interna.
+Cómo funciona: la exoneración (Decreto 22.515, Ley 13.102; la referencia al TOS 2024 debe actualizarse al TOS vigente) aplica únicamente a la persona con discapacidad y no tiene costo. No requiere realizar trámite: el Servicio de Ingresos Comerciales y Vehiculares solicita el listado de vehículos con matrícula SDI y exonera por vía interna.
 - Se exonera un vehículo por persona (si posee más de uno, debe elegir cuál).
 - Si en el núcleo familiar hay dos personas con discapacidad, el tope puede ampliarse presentando una declaración jurada con firmas certificadas notarialmente y las constancias médicas de la discapacidad y su grado; una vez evaluada, se envía a Sucive y recibirá una notificación.
 
 Tenga en cuenta:
 - Verifique la deuda en Sucive (consulta de patente y de deuda); aun con exoneración total puede figurar saldo, por lo que conviene pedir el recibo en cero en Abitab o RedPagos.
-- Si el titular fallece o vende el vehículo, comuníquelo de inmediato a ingresos.vehiculares@imm.gub.uy para gestionar la desafectación.
+- Si el titular fallece o vende el vehículo, comuníquelo a ingresos.vehiculares@imm.gub.uy para gestionar la desafectación; verifique esta obligación en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-de-rodados-por-afectacion-discapacitado
 
@@ -961,7 +989,7 @@ Cómo se hace: con agenda previa, concurra al Servicio de Ingresos Comerciales y
 
 Tenga en cuenta: la exoneración cubre únicamente el período del secuestro.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=INGCOVE&recurso=PATENTE&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=INGCOVE&recurso=PATENTE&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patente-de-rodados-por-secuestro-judicial
 
@@ -970,7 +998,7 @@ Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoner
 ## 45 — Liberación de vehículos guinchados (excepto estacionamiento)  [Multas]
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/liberacion-vehiculos-guinchados-excepto-por-estacionamiento
 
-Referente a su consulta, le comunico cómo recuperar un vehículo retirado por el cuerpo inspectivo y llevado a depósito municipal (esto no aplica a los vehículos guinchados por infracción de estacionamiento). El trámite no tiene costo.
+Referente a su consulta, le comunico cómo recuperar un vehículo retirado por el cuerpo inspectivo y llevado a depósito municipal (esto no aplica a los vehículos guinchados por infracción de estacionamiento). El trámite, según la ficha, no tiene costo; confirme el dato.
 
 Qué necesita:
 - Cédula de identidad o pasaporte uruguayo vigente.
@@ -983,7 +1011,7 @@ Cómo se hace: reserve día y hora en la agenda web y preséntese en el Servicio
 
 Tenga en cuenta: si el retiro se debió a condiciones antirreglamentarias de chasis o motor, previamente debe realizar la inspección en el Servicio de Contralor y Registro Vehicular; si fue por matrículas ilegibles o faltantes, gestione primero un nuevo juego de matrículas.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=ITRANSIT&recurso=TPLIBERACION&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=ITRANSIT&recurso=TPLIBERACION&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/liberacion-vehiculos-guinchados-excepto-por-estacionamiento
 
@@ -1004,7 +1032,9 @@ Costos: $1.779,52 por la libreta de circulación y $1.271,09 por el certificado 
 
 Dónde: se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
+
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-baja-de-motor
 
@@ -1027,7 +1057,9 @@ Qué necesita:
 
 Dónde: el trámite se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
+
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-cambio-de-carroceria
 
@@ -1050,7 +1082,9 @@ Qué necesita:
 
 Dónde: el trámite se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
+
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-cambio-de-combustible
 
@@ -1074,7 +1108,9 @@ Costos:
 
 Dónde: Servicio de Contralor y Registro Vehicular (Pedernal 2219), con agenda previa.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
+
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-cambio-de-ejes
 
@@ -1103,7 +1139,9 @@ Costos:
 
 Dónde: Servicio de Contralor y Registro Vehicular (Pedernal 2219), con agenda previa.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
+
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-supletorio-de-chasis
 
@@ -1131,7 +1169,9 @@ Costos:
 
 Dónde: Servicio de Contralor y Registro Vehicular (Pedernal 2219), con agenda previa.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
+
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-supletorio-de-motor
 
@@ -1154,9 +1194,9 @@ Cómo se gestiona:
 - Presencial: si el titular no figura o es empresa, en el Servicio de Ingresos Comerciales y Vehiculares (Av. 18 de Julio 1360, piso 1 y 1/2, puerta 1508), con agenda previa.
 - Solo aplica para padrones de Montevideo.
 
-Tenga en cuenta: con pago por adelantado, la devolución se solicita al finalizar el período pago, y en la baja por entrega de chapas se abonan el bimestre del depósito y el de retiro. Confirme los descuentos por pago adelantado (20% en enero o 10% en 6 cuotas) en sucive.gub.uy.
+Tenga en cuenta: con pago por adelantado, la devolución se solicita al finalizar el período pago, y en la baja por entrega de chapas se abonan el bimestre del depósito y el de retiro. Los descuentos del 20% (pago en enero) y 10% (6 cuotas) son por pago adelantado de patente y no deben confundirse con descuentos de multas; el trámite web tiene limitaciones (solo persona física que figura en la libreta). Confirme en sucive.gub.uy.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=INGCOVE&recurso=PATENTE&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=INGCOVE&recurso=PATENTE&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/devolucion-de-importe-de-patente-de-rodados
 
@@ -1179,6 +1219,8 @@ Costos:
 
 Dónde: Servicio de Contralor y Registro Vehicular (Pedernal 2219), de lunes a viernes de 8:15 a 15:00 h, por orden de llegada.
 
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
+
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/duplicado-de-libreta-de-propiedad-del-vehiculo
 
 ---
@@ -1195,9 +1237,9 @@ Qué necesita:
 - Presentar el vehículo el día del trámite; si solicitó el permiso de circulación Sucive (gratuito), adjuntar una copia.
 - Si se asignan conductores: deben figurar en la resolución del MEF y en el certificado de importación; adjuntar fotocopia de sus cédulas y licencias vigentes. Si es leasing, fotocopia del contrato.
 
-Cómo se hace: el trámite no tiene costo (exonerado según art. D.587.2 del Digesto Departamental). Se realiza de forma presencial en el Servicio de Contralor y Registro Vehicular (Pedernal 2219), sin agenda previa; los vehículos nuevos importados también pueden iniciarse en línea por Sucive o VUCE (consultas: empadronamientos@imm.gub.uy).
+Cómo se hace: el trámite no tiene costo (exonerado según art. D.587.2 del Digesto Departamental). Se realiza de forma presencial en el Servicio de Contralor y Registro Vehicular (Pedernal 2219), sin agenda previa; los vehículos nuevos importados pueden iniciarse en línea por Sucive o VUCE (consultas: empadronamientos@imm.gub.uy); confirme la vía en la ficha oficial.
 
-Tenga en cuenta: la exoneración de patente aplica únicamente a la persona con discapacidad; en caso de fallecimiento o venta del vehículo, debe informarse en el Servicio para evitar que se genere deuda de patente.
+Tenga en cuenta: la exoneración de patente aplica únicamente a la persona con discapacidad; en caso de fallecimiento o venta del vehículo, conviene informarse en el Servicio para evitar que se genere deuda de patente.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-importados-afectacion-discapacitado-por
 
@@ -1214,6 +1256,8 @@ Qué necesita:
 Cómo se hace: el trámite no tiene costo y se realiza en la Unidad de Cuidadores de Vehículos (San José 1399 esquina Santiago de Chile), donde la atención presencial es de 11:00 a 17:00 h; concurra el día de la cita con la documentación.
 
 Para reservar día y hora: llame al 1950, internos 9541 o 9560.
+
+Tenga en cuenta: Verifique que teléfonos y horarios sigan vigentes.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/denuncia/extravio-del-carne-de-cuidadores-de-vehiculos
 
@@ -1244,9 +1288,9 @@ Costos:
 - Renovación por 2 años con diabetes: $593.
 - El pago se realiza en Tesorería (1er piso), tótems de débito, RedPagos, Abitab o medios electrónicos.
 
-Dónde: Despacho de Conductores (Av. 18 de Julio, primer subsuelo), con agenda previa; atención de 8:30 a 10:00 h para este trámite. El día de la cita le asignan el teórico y el práctico. A partir de los 75 años la prueba práctica es obligatoria.
+Dónde: la primera instancia es la evaluación médica en el Contralor de Conductores; el día de la cita le asignan el teórico y el práctico. Separe la vía con academia de la vía particular (con academia, el práctico se coordina con ella; con vehículo particular, se exige libreta, SOA y acompañante). A partir de los 75 años la prueba práctica es obligatoria. Horario y agenda, confirme en la ficha oficial.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=ASPIRANT&recurso=SDI&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=ASPIRANT&recurso=SDI&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-para-personas-con-discapacidad
 
@@ -1272,7 +1316,9 @@ Costos:
 
 Cómo se hace: el trámite se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219); las matrículas se retiran una vez aprobada la inspección.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
+
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/reempadronamiento-de-vehiculos-provenientes-de-otras-intendencias
 
@@ -1291,7 +1337,7 @@ Qué necesita:
 - Constancia del SOA vigente.
 - Ser titular o poseedor (de lo contrario, presentar documentación que lo acredite).
 
-Tenga en cuenta: el trámite no tiene costo si se comprueba el defecto de fábrica; en caso contrario, se abona el trámite que corresponda.
+Tenga en cuenta: el reemplazo sin costo depende de confirmar el defecto de fábrica y de presentar las dos chapas Mercosur originales; en caso contrario, se abona el trámite que corresponda.
 
 Cómo se hace: para mantener el mismo número, envíe la documentación a matriculas.vehiculos@imm.gub.uy y, cuando las chapas estén prontas (demora aproximadamente 10 días), concurra una única vez a Pedernal 2219 entregando las deterioradas. Para solicitar un número nuevo, preséntese directamente en Pedernal 2219 sin agenda previa con toda la documentación; el Servicio verificará el defecto.
 
@@ -1302,7 +1348,7 @@ Más información: https://tramites.montevideo.gub.uy/tramite/sustitucion-de-mat
 ## 59 — Transferencia por subasta pública  [Vehículos]
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/transferencia-de-vehiculos-adquiridos-por-subasta-publica
 
-Referente a su consulta, le comunico cómo realizar la transferencia a su nombre de un vehículo adquirido en subasta pública. El trámite no tiene costo.
+Referente a su consulta, le comunico cómo realizar la transferencia a su nombre de un vehículo adquirido en subasta pública. El vehículo debe empadronarse primero y luego tramitarse la transferencia por subasta. El trámite no tiene costo.
 
 Qué necesita:
 - Fotocopia de la cédula de identidad del comprador.
@@ -1324,15 +1370,16 @@ Qué necesita:
 - Patente al día, sin deudas pendientes.
 - Libreta de circulación o denuncia policial (original y fotocopia) con padrón o matrícula.
 - Las matrículas originales deterioradas.
+- Si el titular no es municipal o actúa un tercero, acredite la titularidad o la representación según la ficha.
 
 Costos:
 - 2 chapas grandes: $3.304,82.
 - 1 chapa grande (auto, camioneta, camión, remolque): $1.652,41.
-- 1 chapa chica (moto, triciclo, cuatriciclo): $1.525,300.
+- 1 chapa chica (moto, triciclo, cuatriciclo): $1.525,30 (formato monetario correcto; confirme el valor en la ficha vigente).
 
 Cómo se hace: se realiza en el Servicio de Contralor y Registro Vehicular (Pedernal 2219) con agenda previa, o en línea enviando la documentación a matriculas.vehiculos@imm.gub.uy. Las chapas no se entregan en el momento: se solicitan a fábrica y se entrega un permiso provisorio de circulación. Si hubo hurto o extravío, o si las chapas no son Mercosur, corresponde el trámite de adjudicación de matrículas.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramite/duplicado-de-matriculas-mercosur-u-oficiales-por-deterioro
 
@@ -1347,6 +1394,7 @@ Qué necesita:
 - Formulario completo y firmado por el tramitante y el titular o titulares, con cédula, pasaporte o carné diplomático vigente.
 - Una de estas opciones con datos del comprador (nombre, CI o RUT) y del vehículo (marca, modelo, chasis, motor): factura, boleta o e-ticket de compra; formulario de empadronamiento firmado y sellado por vendedor o importador; o carta de empadronamiento membretada y firmada por el vendedor.
 - Para alquilar a turistas: constancia de garantía vigente del Ministerio de Turismo. Para no turistas: acreditar la actividad de arrendamiento (constancia de DGI o BPS, certificado notarial o declaración jurada anual del MTUR, Decreto 44/023).
+- Empresas que inician la actividad de alquiler sin chofer: se exige una flota mínima de cinco vehículos.
 - SOA vigente con los datos del vehículo (art. 27, Ley 18.412).
 - Si vende una persona particular: fotocopia de su cédula y de la boleta, factura o e-ticket a su nombre.
 - Presentar el vehículo el día del trámite; si pidió permiso Sucive (gratuito), adjunte copia.
@@ -1357,7 +1405,7 @@ Costos:
 
 Cómo se hace: el trámite se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-importados-afectacion-coche-de-alquiler
 
@@ -1380,9 +1428,9 @@ Costos:
 - 1 chapa y libreta (motos, triciclos y cuatriciclos): $3.304,82.
 - Los valores son ajustables en enero.
 
-Cómo se hace: el trámite se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219). El permiso rige por el plazo de la admisión y no habilita la transferencia del vehículo.
+Cómo se hace: el trámite se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219). El permiso rige por el plazo de la admisión; que no habilita la transferencia del vehículo requiere una fuente específica adicional, confirme.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-en-regimen-de-admision-temporaria
 
@@ -1404,7 +1452,7 @@ Qué necesita:
 
 Cómo se hace: el trámite no tiene costo (exonerado para una unidad, art. D.587.2 del Digesto Departamental). Se realiza de forma presencial en el Servicio de Contralor y Registro Vehicular (Pedernal 2219), sin agenda previa.
 
-Tenga en cuenta: al fallecer el titular, los herederos deben gestionar la desafectación con certificado notarial.
+Tenga en cuenta: la ficha no respalda directamente la obligación de notificar a herederos o familia por fallecimiento; cite una fuente específica o consulte antes de afirmarlo.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-importados-afectacion-discapacitado-por-0
 
@@ -1423,11 +1471,11 @@ Qué necesita:
 - Presentar los vehículos a inspección.
 
 Costos:
-- Supletorio: $3.463 (vigente enero-abril 2026; se ajusta cuatrimestralmente por IPC).
+- Supletorio: importe sujeto a ajuste cuatrimestral por IPC; el valor de 2026 no es vigente para publicarse sin actualizar, confirme la cifra en la ficha oficial.
 
 Cómo se hace: se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219). El Servicio emite la factura, que se abona en Abitab o RedPagos, y luego se presentan los comprobantes. Los números se graban en coordinación con el área técnica y se entrega un informe técnico para Aduanas.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/numeros-supletorios-de-motor-yo-chasis-por-empresas
 
@@ -1438,7 +1486,7 @@ Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/pago-de
 
 Referente a su consulta, le comunico cómo solicitar la exoneración del pago de la licencia de conducir amateur categoría A.
 
-Quién puede gestionarla: personas cuya identidad de género sea mujer, mujer trans o no binaria, con ingresos del hogar inferiores a 7,5 BPC, o beneficiarias de programas de inclusión social de la Intendencia, con domicilio en Montevideo (aplica tanto para primera licencia como para renovación).
+Quién puede gestionarla: personas cuya identidad de género sea mujer, mujer trans o no binaria, con ingresos del hogar que no superen 7,5 BPC, o beneficiarias de programas de inclusión social de la Intendencia, con domicilio en Montevideo (aplica tanto para primera licencia como para renovación).
 
 Qué necesita:
 - Declaración jurada con timbre profesional detallando los ingresos del hogar.
@@ -1453,11 +1501,11 @@ Costos:
 
 Cómo se hace:
 - Se realiza con agenda previa en el Servicio de Atención a la Ciudadanía (edificio sede, entrada por Soriano, primer subsuelo; lunes a viernes de 8:00 a 19:00 h y sábados de 9:00 a 13:00 h).
-- Complete el formulario web con la documentación, reserve día y hora y concurra con los papeles impresos.
+- Complete el formulario web con la documentación; la agenda presencial se reserva por separado (no es el formulario web). Concurra con los papeles impresos.
 
 Tenga en cuenta: si no cumple los requisitos para obtener la libreta, esta puede denegarse aunque se apruebe la exoneración.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=VUNICA&recurso=ADMUSUARIOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=VUNICA&recurso=ADMUSUARIOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/pago-de-licencia-de-conducir-amateur-categoria-a
 
@@ -1480,7 +1528,7 @@ Costos:
 
 Dónde: Servicio de Contralor y Registro Vehicular (Pedernal 2219), con agenda previa.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-titularidad-de-vehiculos-no-registrables-moto-triciclo
 
@@ -1501,6 +1549,8 @@ Tenga en cuenta:
 - Aplica únicamente para movimientos puntuales de baja periodicidad; no habilita la operativa habitual de un emprendimiento (la cual requiere autorización de implantación).
 - No se autorizan contenedores de 20 pies en tractor con semirremolque en Zona A o Subzona de Exclusión Céntrica, camiones de gran porte subutilizados, ni camiones internacionales con múltiples paradas.
 - Ante errores del sistema, envíe una captura de pantalla a logistica.movilidad@imm.gub.uy.
+
+Tenga en cuenta: La fuente es de 2025; compruebe cambios posteriores.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/circulacion-de-vehiculos-de-carga-en-caracter-de-tolerancia
 
@@ -1526,7 +1576,7 @@ Cómo se hace:
 - Posteriormente se continúa el trámite en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
 - Por consultas: administracion.transporte@imm.gub.uy.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/duplicado-de-matriculas-de-taxis-remises-escolares-y-ambulancias
 
@@ -1535,7 +1585,7 @@ Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solici
 ## 69 — Empadronamiento Ley 18.250  [Vehículos]
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-amparados-en-la-ley-no-18250
 
-Referente a su consulta, le comunico cómo realizar el empadronamiento de vehículos amparados en la Ley 18.250.
+Referente a su consulta, le comunico cómo realizar el empadronamiento de vehículos amparados en la Ley 18.250. El régimen del art. 76 literal C aplica a determinadas personas uruguayas matriculadas en el exterior (precise el supuesto en la ficha); los particulares deben reservar hora.
 
 Qué necesita:
 - Formulario completo y firmado por el tramitante y el titular o titulares, con cédula, pasaporte o carné diplomático vigente.
@@ -1548,7 +1598,7 @@ Costos:
 
 Dónde: Servicio de Contralor y Registro Vehicular (Pedernal 2219), con agenda previa.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-amparados-en-la-ley-no-18250
 
@@ -1572,7 +1622,7 @@ Cómo se hace:
 - Luego retire el vehículo en la playa de la Cooperativa 31 de Enero (Cuareim 2314), de lunes a viernes de 7:00 a 21:00 h y sábados de 9:00 a 17:00 h (tel. 2929 1133).
 - Si el vehículo tiene deudas, presente constancia de reconocimiento de adeudos del Servicio de Gestión de Contribuyentes (edificio sede, piso 1 y medio, lunes a viernes de 10:15 a 15:45 h; tel. 1950 4000 opción 1), donde también puede convenir la deuda con agenda previa.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=ITRANSIT&recurso=TPLIBERACION&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=ITRANSIT&recurso=TPLIBERACION&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/pago/tramite-para-liberar-vehiculo-guinchado-por-infraccion-de-estacionamiento
 
@@ -1600,7 +1650,9 @@ Dónde: Unidad Administración de Transporte (Juan Campisteguy 2872 esq. Pederna
 
 Tenga en cuenta: en caso de transferencia directa, aguarde la resolución antes de comprar o ceder. Por consultas: administracion.transporte@imm.gub.uy.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
+
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/autorizacion/transferencia-de-taxis-remises-transportes-de-escolares-y-ambulancias
 
@@ -1650,7 +1702,9 @@ Costos:
 
 Dónde: Servicio de Contralor y Registro Vehicular (Pedernal 2219), con agenda previa.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
+
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-datos-tecnicos-cambio-de-motor-o-de-block
 
@@ -1666,7 +1720,7 @@ Qué necesita:
 - Constancia de adecuación registral.
 - Cédula de identidad con el nombre actualizado.
 
-Dónde: Servicio de Atención a la Ciudadanía, edificio sede (1er subsuelo, sector Soriano), de lunes a viernes de 8:00 a 19:00 h y sábados de 9:00 a 13:00 h.
+Dónde: la gestión corresponde al Servicio de Contralor de Conductores (no a Atención a la Ciudadanía por Soriano); lugar y horario exactos, confirme en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-nombre-en-licencia-de-conducir-de-persona-trans
 
@@ -1690,7 +1744,7 @@ Costos:
 
 Dónde: UAT (Juan Campisteguy 2872 entre Pedernal y Lafinur), con agenda previa, de lunes a viernes de 9:15 a 14:45 h. Por consultas: administracion.transporte@imm.gub.uy.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/sustitucion-de-taxis-remises-escolares-y-ambulancias-por-0-km
 
@@ -1734,7 +1788,7 @@ Cómo se hace:
 - Reserve turno en la agenda electrónica y preséntese con toda la documentación en el Despacho de Conductores (edificio sede, Av. 18 de Julio 1360, primer subsuelo).
 - Si tiene dudas sobre los antecedentes, puede escribir a conductores@imm.gub.uy.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=HOEXAM&recurso=HOEXAM&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=HOEXAM&recurso=HOEXAM&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/homologacion-de-licencia-de-conducir-categorias-a-g1-y-g2
 
@@ -1756,6 +1810,8 @@ Cómo se hace:
 - Al iniciar la gestión recibirá un correo con el enlace para abonar el timbre de la declaración jurada dentro de las 24 horas (de lo contrario la solicitud no quedará efectiva).
 - Aguarde la confirmación por correo electrónico, que le indicará a partir de qué mes rige el cambio.
 
+Tenga en cuenta: Confirme la fecha en que rige el cambio y el plazo de pago.
+
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/modificacion-de-abono-de-estacionamiento-tarifado-por-cambio-de-domicilio
 
 ---
@@ -1775,10 +1831,12 @@ Cómo se hace:
 - Se realiza de forma presencial en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
 - Particulares: reserve turno por el 1950 4000 (opción 2) o WhatsApp 099 019 500; gestorías y automotoras: agenda exclusiva para gestorías.
 - Concurra el día y hora asignados con toda la documentación (fotocopias en blanco y negro, legibles, tamaño A4).
-- Si faltan datos en el sistema (chasis, motor, etc.), deberá presentar el vehículo a inspección.
+- Si faltan datos en el sistema (chasis, motor, etc.), deberá presentar el vehículo a inspección. Aunque la modificación no se relacione con falta de datos de chasis o motor, la IM puede solicitar inspección técnica.
 - Por consultas: vehiculos@imm.gub.uy.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
+
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/modificacion-de-datos-del-div-libreta-de-propiedad-del-vehiculo
 
@@ -1826,7 +1884,9 @@ Costos:
 
 Dónde: Servicio de Contralor y Registro Vehicular (Pedernal 2219), con agenda previa.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
+
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-titularidad-de-vehiculos-registrables-automovil-camioneta-camion-omnibus-etc
 
@@ -1847,7 +1907,7 @@ Para la prueba práctica:
 - Acompañante mayor de 21 años, con cédula y licencia vigentes con al menos 2 años de antigüedad.
 - Si rinde la prueba en vehículo automático, la licencia habilitará únicamente vehículos automáticos.
 
-Tenga en cuenta: si ya posee licencia vigente (G1, G2 o H), preséntela para exonerar el examen teórico.
+Tenga en cuenta: descargue la aplicación SUCIVE antes de concurrir. Si ya posee licencia vigente (G1, G2 o H), preséntela para exonerar el examen teórico.
 
 Dónde y cómo se coordina: el trámite se realiza con agenda previa en el Despacho de Conductores de la Intendencia de Montevideo (ingreso por Av. 18 de Julio, primer subsuelo); ese día le asignan fecha para el teórico. El examen práctico se coordina con la academia o le indican fecha al aprobar el teórico.
 
@@ -1855,7 +1915,7 @@ Costos:
 - Aspirante: $2.393 (RedPagos o Abitab).
 - Ausente: $696 (RedPagos o Abitab).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=ASPIRANT&recurso=INITRAMA&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite, que se habilita todos los días a las 8:00 h: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=ASPIRANT&recurso=INITRAMA&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false. La disponibilidad y los canales exactos están en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-por-primera-vez-hasta-79-anos-categoria-a
 
@@ -1874,7 +1934,7 @@ Costos:
 - Multa del procedimiento y tributos adeudados, si los hubiera.
 - Custodia en depósito: gratuita los primeros 20 días desde el retiro; a partir del día 21 se cobra custodia diaria de 1 UR (motos) o 2 UR (autos).
 
-Dónde y cómo se hace: preséntese en el Servicio de Inspección de Tránsito (San José 1390), de lunes a viernes de 10:15 a 15:45 h, sin agenda previa. Allí le informarán las deudas (patente, infracciones, documentos, matrículas), que podrán abonarse o convenirse mediante reconocimiento de adeudos en el Servicio de Gestión de Contribuyentes (edificio sede, piso 1 y ½, lunes a viernes de 10:15 a 15:45 h). Si faltan chapas y el vehículo está empadronado en Montevideo, solicítelas en el Servicio de Contralor y Registro Vehicular (Pedernal 2219); si es de otro departamento, en esa Intendencia. Una vez regularizado, Inspección de Tránsito expide la constancia para el retiro.
+Dónde y cómo se hace: preséntese en el Servicio de Inspección de Tránsito (San José 1390), sin agenda previa. La ficha presenta una contradicción entre 15:30 y 15:45 como hora de cierre; no fixe esa hora sin confirmación del Servicio. Allí le informarán las deudas (patente, infracciones, documentos, matrículas), que podrán abonarse o convenirse mediante reconocimiento de adeudos en el Servicio de Gestión de Contribuyentes (edificio sede, piso 1 y ½, lunes a viernes de 10:15 a 15:45 h). Si faltan chapas y el vehículo está empadronado en Montevideo, solicítelas en el Servicio de Contralor y Registro Vehicular (Pedernal 2219); si es de otro departamento, en esa Intendencia. Una vez regularizado, Inspección de Tránsito expide la constancia para el retiro.
 
 Tenga en cuenta: el depósito está ubicado en General Flores 3828 bis (lunes a viernes de 8:00 a 15:00 h). Si el vehículo no puede circular, concurra con guinche o móvil adecuado.
 
@@ -1892,7 +1952,7 @@ Qué necesita:
 - Cédula de los permisarios.
 - Póliza vigente del vehículo (SOA y responsabilidad civil de pasajeros).
 - Documento de Identificación del Vehículo (DIV).
-- Si actúa un apoderado: fotocopia autenticada del poder o carta poder y su cédula.
+- Si actúa un apoderado: fotocopia autenticada del poder o carta poder y su cédula. Si las firmas no se realizan ante funcionario, la ficha exige certificación notarial de firmas.
 
 Costos:
 - Sellado de petición (código 395), un sellado por valor de 7 UR (Unidades Reajustables) y un sellado código 559; se adquieren en Tesorería de la Intendencia (primer piso) o se gestiona el recibo en línea.
@@ -1903,7 +1963,7 @@ Cómo se hace:
 - Con la previa otorgada, la transferencia se presenta en la misma Unidad.
 - Si hay más de un permisario, deben comparecer todos (dejando constancia de quién transfiere y quién otorga solo conformidad).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/autorizacion/generica-para-transferencia-de-taxis-remises-transporte-de-escolares-y-ambulancias
 
@@ -1937,7 +1997,7 @@ Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoner
 ## 86 — Empadronamiento de interés público (taxi, remise, ambulancia, escolar)  [Vehículos]
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-destinados-a-actividad-privada-de-interes-publico-taxi-remise
 
-Referente a su consulta, le comunico cómo empadronar un vehículo destinado a actividad privada de interés público (taxi, remise, ambulancia o escolar). Previamente se requiere la resolución de habilitación de la Unidad Administración de Transporte (UAT).
+Referente a su consulta, le comunico cómo empadronar un vehículo destinado a actividad privada de interés público (taxi, remise, ambulancia o escolar). Previamente se requiere la resolución de habilitación de la Unidad Administración de Transporte (UAT) para permisos nuevos; para sustituciones corresponde la constancia de habilitación. Complete además los requisitos de ambulancias, escolares, vendedor particular y leasing según la ficha.
 
 Qué necesita:
 - Formulario completo y firmado, con cédula, pasaporte o carné diplomático vigente.
@@ -1951,7 +2011,7 @@ Costos:
 
 Dónde: se gestiona primero en la UAT (Juan Campisteguy 2872, con agenda previa) y luego en el Servicio de Contralor y Registro Vehicular (Pedernal 2219).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/empadronamiento-de-vehiculos-destinados-a-actividad-privada-de-interes-publico-taxi-remise
 
@@ -1971,7 +2031,9 @@ Cómo se hace: presente el formulario con agenda previa en el Servicio de Ingres
 
 Por consultas: puede escribir a ingresos.vehiculares@imm.gub.uy o llamar al 1950 (internos 9534 y 9538).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=INGCOVE&recurso=PATENTE&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=INGCOVE&recurso=PATENTE&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
+
+Tenga en cuenta: la ficha fue actualizada el 05/08/2025; reconfirme agenda y contactos antes de publicar.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/exoneracion/patentes-a-particulares-por-no-retirar-chapas-ano-1983-1992-y-2002
 
@@ -1987,7 +2049,7 @@ Qué necesita:
 
 Tenga en cuenta: la boleta de contravención debe identificar correctamente a quien conducía; si no se presentó ningún documento al momento de la infracción, no es posible realizar el traspaso.
 
-Dónde y cómo se hace: preséntese en el Servicio de Inspección de Tránsito (San José 1390), de lunes a viernes de 10:15 a 15:45 h, sin agenda previa y por orden de llegada, para solicitar que las multas se asocien únicamente a su cédula. Allí mismo le informarán si corresponde algún descuento.
+Dónde y cómo se hace: la ficha combina atención sin agenda con una opción de reserva; explique ambas vías. Preséntese en el Servicio de Inspección de Tránsito (San José 1390) para solicitar que las multas se asocien únicamente a su cédula; confirme el horario y la modalidad de agenda en la ficha oficial. Allí mismo le informarán si corresponde algún descuento.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/multas-asociadas-al-conductor-por-vehiculos-que-no-son-de-su-propiedad
 
@@ -2008,7 +2070,9 @@ Costos:
 
 Dónde y cómo se hace: se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219), y aplica solo para afectación Particular, Transporte Profesional de Carga y Turismo. También puede gestionarse en línea escribiendo a transferencias.vehiculos@imm.gub.uy (si el vehículo figura sin titular asignado, consulte previamente a vehiculos@imm.gub.uy).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
+
+Casos especiales: si actúa un representante, apoderado o un tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas cuando no se firma ante funcionario); en empresas, además la personería y quién firma. Si el titular no es municipal, acredite la titularidad o posesión (título inscripto, compraventa con firmas certificadas o certificado notarial de posesión); si es menor, actúa su representante legal; si falleció, los herederos.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de-titular-en-libreta-de-circulacion-por-parte-del-vendedor-vehiculos-con-afectacion
 
@@ -2032,7 +2096,7 @@ Costos:
 
 Dónde: la constancia se tramita en la UAT (Juan Campisteguy 2872 entre Pedernal y Lafinur), con agenda previa, de lunes a viernes de 9:15 a 14:45 h; sin esa autorización no se puede presentar el trámite en el Servicio de Contralor y Registro Vehicular (Pedernal 2219). Por consultas: administracion.transporte@imm.gub.uy.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/duplicado-de-documento-de-identificacion-del-vehiculo-div-de-taxis-remises-escolares-y-ambulancias
 
@@ -2047,6 +2111,7 @@ Qué necesita:
 - Formulario firmado por los presuntos herederos (con certificación notarial de firmas si no se firma frente al funcionario).
 - Certificado notarial que indique quiénes son los herederos presuntos, el Juzgado, la ficha y la fecha de presentación de la sucesión; además debe detallar la incidencia de los ingresos mensuales líquidos del permiso en el grupo familiar y designar al responsable del servicio.
 - Cédula de los herederos, póliza vigente (SOA y pasajeros), DIV del vehículo y sellado de petición.
+- Si actúa un apoderado, aporte el poder; y si no todos los herederos continúan como titulares, gestione la cesión que corresponda.
 
 Costos:
 - Sellado de petición código 395 y, si correspondiera, tasas de transferencia de los permisos.
@@ -2055,7 +2120,7 @@ Plazos y dónde: el trámite debe presentarse dentro de los 60 días posteriores
 
 Tenga en cuenta: una vez autorizada la continuidad, los herederos tienen un año para regularizar la titularidad presentando: certificado de resultancias inscripto, certificado policial de buena conducta, póliza vigente, última inspección anual aprobada y domicilio electrónico. En taxis no pueden ser titulares más de tres personas (art. D.805); si hay más herederos, se requiere cesión de derechos con firmas certificadas.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=IASP&recurso=UAT&pagina_retorno=http://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/continuidad-de-uso-de-transporte-privado-de-interes-publico-luego-de-fallecido-el-titular
 
@@ -2075,9 +2140,9 @@ Qué necesita:
 
 Cómo se hace: el trámite se realiza con agenda previa en el Despacho de Conductores (edificio sede, Av. 18 de Julio, primer subsuelo); puede consultar al 1950 de lunes a viernes de 8:15 a 15:00 h. El día de la cita realiza el examen médico y luego abona en Contralor de Conductores, Tesorería o por medios electrónicos.
 
-Tenga en cuenta: los convenios por multas 3.1.1 ya no bloquean los trámites de licencias, pero los de espirometría (4.2.1) deben cancelarse totalmente.
+Tenga en cuenta: amplíe las excepciones por patologías y la documentación extranjera cuando corresponda (traducción pública, apostilla). Los convenios por multas 3.1.1 ya no bloquean los trámites de licencias, pero los de espirometría (4.2.1) deben cancelarse totalmente.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=RENLICPR&recurso=ASPPROF-MEDINT&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=RENLICPR&recurso=ASPPROF-MEDINT&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/homologacion-de-licencia-de-conducir-categorias-b-c-d-e-f-h-yo-g3
 
@@ -2093,7 +2158,7 @@ Qué necesita:
 - Digitalización de la cédula vigente (frente y dorso).
 - Digitalización del certificado médico (frente y dorso), con vigencia de 30 días corridos desde su emisión.
 - Digitalización del comprobante de pago; si se abonó en red de cobranza, debe verse la intervención del cajero (incluso al dorso).
-- Todos los documentos deben estar legibles y el aspirante no puede tener multas de tránsito ni convenios impagos.
+- Todos los documentos deben estar legibles y el aspirante no puede tener multas de tránsito ni convenios impagos (existen excepciones específicas por código de infracción; no presente la regla como absoluta).
 
 Cómo se hace: la academia registra los datos y certificados de los aspirantes, completa el formulario y adjunta los archivos; al finalizar, el sistema asigna un número de trámite para su seguimiento. El trámite no tiene costo.
 
@@ -2117,7 +2182,7 @@ Qué necesita:
 Para la prueba práctica:
 - Libreta de propiedad y SOA vigentes; para categoría A, ITV vigente si tiene más de 5 años de empadronado.
 - El acompañante debe ser mayor de 21 años, con cédula y licencia vigentes y 2 años de antigüedad.
-- Son obligatorias 15 horas de clase. No se puede rendir con vehículos STX, STU o SES, ni con deudas de patente, multas impagas o convenios atrasados.
+- Son obligatorias 15 horas de clase. La prueba de la categoría G2 se realiza con moto de cambios. No se puede rendir con vehículos STX, STU o SES, ni con deudas de patente, multas impagas o convenios atrasados.
 
 Costos:
 - Examen médico: $760.
@@ -2126,7 +2191,7 @@ Costos:
 
 Cómo se hace: reserve turno por el 1950 4000 (opción 2), WhatsApp 099 019 500 o agenda electrónica (habilita todos los días a las 8:00 h). Concurra al Despacho de Conductores (Av. 18 de Julio 1360, primer subsuelo) con la documentación. Tras el examen médico se abona con el tique en Tesorería, tótems con débito, RedPagos, Abitab o medios electrónicos. Con academia continúa el trámite; por particular, agende el práctico con el comprobante.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=RENLICPR&recurso=ASPPROF-MEDINT&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite, que se habilita todos los días a las 8:00 h: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=RENLICPR&recurso=ASPPROF-MEDINT&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false. La disponibilidad y los canales exactos están en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-por-primera-vez-para-categoria-a-a-partir-de-80-anos
 
@@ -2152,7 +2217,7 @@ Para tomar clases y rendir el examen práctico:
 - El acompañante o instructor debe ser mayor de 21 años, con cédula y licencia de conducir vigente, con 2 años mínimos de antigüedad en la categoría o en una superior.
 - No se puede rendir con una moto que tenga deudas de patente, ni con acompañante o solicitante con multas de tránsito impagas o convenios atrasados.
 
-Tenga en cuenta: si ya tiene otra licencia vigente, preséntela y queda exonerado del examen teórico. Si no se presenta a alguna de las pruebas, debe abonar la multa por el concepto ausente.
+Tenga en cuenta: descargue la aplicación SUCIVE antes de concurrir. Si ya tiene otra licencia vigente, preséntela y queda exonerado del examen teórico. Si rinde con moto automática, la licencia habilitará solo automáticos (posible restricción). Si no se presenta a alguna de las pruebas, debe abonar la multa por el concepto ausente.
 
 Dónde: Despacho de Conductores, Intendencia de Montevideo, ingreso por Av. 18 de Julio, primer subsuelo.
 
@@ -2162,7 +2227,7 @@ Costos:
 - Aspirante: $ 2.393 pesos uruguayos.
 - Ausente: $ 696 pesos uruguayos (RedPagos o Abitab).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00; puede llamar al 1950 4000 opción 2 o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=ASPIRANT&recurso=INITRAMA&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false.
+Reserve día y hora en la agenda de este trámite, que se habilita todos los días a las 8:00 h: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=ASPIRANT&recurso=INITRAMA&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false. La disponibilidad y los canales exactos están en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-por-primera-vez-categoria-g1-y-g2-motos-hasta-79-anos-inclusive
 
@@ -2186,9 +2251,9 @@ Costos:
 
 Dónde: se realiza con agenda previa en el Despacho de Conductores (edificio sede, ingreso por Av. 18 de Julio, primer subsuelo).
 
-Tenga en cuenta: si presenta patologías 4, 24, 31 o 37, corresponde el trámite de renovación hasta 79 años con códigos. Si la licencia venció hace más de 2 años, deberá rendir examen teórico y práctico.
+Tenga en cuenta: descargue la aplicación SUCIVE antes de concurrir y presente las licencias vigentes de todas las categorías. Si presenta patologías 4, 24, 31 o 37, corresponde el trámite de renovación hasta 79 años con códigos. Si la licencia venció hace más de 2 años, deberá rendir examen teórico y práctico. Los convenios por multas tienen excepciones por código; confirme.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=RENOVCON&recurso=RENCOMUN&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite, que se habilita todos los días a las 8:00 h: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=RENOVCON&recurso=RENCOMUN&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false. La disponibilidad y los canales exactos están en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/renovacion/licencia-de-conducir-categorias-a-g1-y-g2-hasta-74-anos-inclusive-sin-patologias-restrictivas
 
@@ -2207,9 +2272,9 @@ Qué necesita:
 
 Cómo se hace: el trámite se realiza con agenda previa en el Despacho de Conductores (edificio sede, ingreso por Av. 18 de Julio, primer subsuelo). Tras la consulta, el médico le entregará un tique para abonar en Tesorería (primer piso), tótems con débito, RedPagos, Abitab o medios electrónicos.
 
-Tenga en cuenta: si la licencia venció hace más de 2 años, deberá rendir examen teórico y práctico. A partir de los 56 años se modifican los plazos de vigencia, y la prueba práctica aplica únicamente a mayores de 75 años.
+Tenga en cuenta: si la licencia venció hace más de 2 años, deberá rendir examen teórico y práctico. A partir de los 56 años se modifican los plazos de vigencia, y la prueba práctica aplica únicamente a mayores de 75 años. Cuando corresponda prueba práctica obligatoria por códigos restrictivos, detalle los documentos del vehículo (libreta, SOA y ITV si tiene más de 5 años) y del acompañante (cédula y licencia con 2 años de antigüedad).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=RENOVCON&recurso=RENPATRES-MEDINT&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=RENOVCON&recurso=RENPATRES-MEDINT&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/renovacion/licencia-de-conducir-categorias-a-g1-y-g2-hasta-79-anos-inclusive-con-patologias-restrictivas
 
@@ -2227,6 +2292,8 @@ Qué necesita:
 
 Tenga en cuenta: el trámite no tiene costo; el señalamiento necesario y los gastos operativos asociados corren por cuenta de quien solicita la autorización. Se gestiona a través del formulario web, tras lo cual debe aguardarse la confirmación de aprobación.
 
+Tenga en cuenta: Fuente de diciembre de 2025; confirme canales y condiciones vigentes.
+
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/autorizacion/para-circulacion-en-zonas-de-exclusion-de-vehiculos-de-mediano-y-gran-porte-cargas-especiales-y
 
 ---
@@ -2242,7 +2309,7 @@ Qué necesita:
 - Formulario completo y firmado, con cédula, pasaporte o carné diplomático vigente.
 - Patente al día, sin deudas.
 - Libreta de circulación o denuncia policial (original y fotocopia) con padrón o matrícula.
-- Hurto o extravío: denuncia policial con serie, número y cantidad (si la matrícula ya es formato Mercosur, no es necesario presentar la chapa restante). No aplica a escolar (SES), remise (SRE), taxi (STX) ni ambulancia (SAM), casos en los que corresponde adjudicación de matrículas.
+- Hurto o extravío: denuncia policial con serie, número y cantidad (si la matrícula ya es formato Mercosur, no es necesario presentar la chapa restante). Para escolar (SES), remise (SRE), taxi (STX) y ambulancia (SAM), la exclusión por duplicado aplica a los casos de hurto o extravío (en esos casos corresponde adjudicación de matrículas); el deterioro de una chapa Mercosur puede tener un tratamiento distinto, confirme con el Servicio.
 - Deterioro: indicar si ya posee matrículas Mercosur y cuántas chapas están deterioradas.
 - Constancia de habilitación de la UAT.
 
@@ -2252,7 +2319,7 @@ Costos:
 
 Tenga en cuenta: las chapas no se entregan en el momento (se solicitan a fábrica), pero se otorga un permiso provisorio para circular hasta que estén prontas. También puede gestionarse en línea enviando la documentación a matriculas.vehiculos@imm.gub.uy.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=1-TRAMITE-ADMINISTRATIVO&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/duplicado-de-matriculas-de-servicio-privado-de-interes-publico-stu-stp-stc-sti-ses-sre-sam-stx
 
@@ -2274,9 +2341,9 @@ Costos:
 - Renovación: $1.082.
 - Con diabetes, hasta 2 años de vigencia: $593.
 
-Dónde: se renueva en el Despacho de Conductores (edificio sede, ingreso por Av. 18 de Julio, primer subsuelo), con agenda previa.
+Dónde: se renueva en el Despacho de Conductores (edificio sede, ingreso por Av. 18 de Julio, primer subsuelo), con agenda previa. Descargue la aplicación SUCIVE antes de concurrir; la vigencia máxima de la licencia depende de la edad.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=RENOVCON&recurso=RENMAYOR-MEDEXT&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite, que se habilita todos los días a las 8:00 h: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=RENOVCON&recurso=RENMAYOR-MEDEXT&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false. La disponibilidad y los canales exactos están en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/renovacion/licencia-de-conducir-categorias-a-g1-y-g2-entre-75-y-79-anos-inclusive-con-patologias-restrictivas-y
 
@@ -2285,7 +2352,7 @@ Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/renova
 ## 101 — Renovación de licencia profesional  [Licencias]
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/renovacion/licencia-de-conducir-categorias-profesionales-b-c-d-e-f-h-g3-con-examen-medico-en-la-intendencia
 
-Referente a su consulta, le comunico cómo renovar las licencias profesionales (categorías B, C, D, E, F, H y G3) con examen médico en la Intendencia.
+Referente a su consulta, le comunico cómo renovar las licencias profesionales (categorías B, C, D, E, F, H y G3) con examen médico en la Intendencia. Confirme la inclusión de la categoría H (la ficha PDF revisada no la enumera, aunque el enlace del trámite sí la incluye) y revise la pauta de agenda.
 
 Plazos: puede iniciarse hasta 30 días antes del vencimiento. Si venció hace menos de 2 años, se renueva sin exámenes; si venció hace más de 2 años, requiere examen teórico y práctico. Si posee categorías B, C, D, E, F o H junto con motos (G1, G2 o G3), presente ambas. A partir de los 56 años cambian los plazos de vigencia, y desde los 75 años se suma prueba práctica obligatoria.
 
@@ -2304,7 +2371,7 @@ Dónde y cómo se paga: se realiza en el Despacho de Conductores (edificio sede,
 
 Tenga en cuenta: no debe tener multas impagas ni convenios atrasados; las deudas en Sucive pueden convenirse (abonando convenio y primera cuota por adelantado). Según los Decretos 303/023 y 18/026, los convenios 4.2.1 deben cancelarse totalmente y los 3.1.1 ya no bloquean licencias.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=RENLICPR&recurso=RENPROF-MEDINT&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=RENLICPR&recurso=RENPROF-MEDINT&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/renovacion/licencia-de-conducir-categorias-profesionales-b-c-d-e-f-h-g3-con-examen-medico-en-la-intendencia
 
@@ -2328,7 +2395,7 @@ Qué necesita:
 
 Cómo se hace: el trámite se realiza con agenda previa en el Despacho de Conductores (edificio sede, Av. 18 de Julio, primer subsuelo). Como la agenda tiene alta demanda, comuníquese de 8:15 a 9:00 h al 1950 4000 (opción 2). Tras el examen médico se abona con el tique en Tesorería, tótems con débito, RedPagos, Abitab o medios electrónicos.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=RENOVCON&recurso=RENMAYOR-MEDINT&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite, que se habilita todos los días a las 8:00 h: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=RENOVCON&recurso=RENMAYOR-MEDINT&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La disponibilidad y los canales exactos están en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/renovacion/licencia-de-conducir-categorias-a-g1-y-g2-a-partir-de-80-anos-con-examen-medico-en-la-intendencia
 
@@ -2357,7 +2424,7 @@ Costos:
 
 Cómo se hace: el trámite se realiza con agenda previa en el Despacho de Conductores (edificio sede, Av. 18 de Julio, primer subsuelo); ese día le asignan el teórico. El práctico se rinde con academia (tras aprobar el teórico) o con vehículo particular (libreta y SOA vigentes, ITV si tiene más de 5 años, sin deudas, acompañante mayor de 21 años con licencia de más de 2 años; no se admiten STX, STU o SES). Tras el examen médico se abona con el tique en Tesorería, tótems, RedPagos, Abitab o medios electrónicos.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=RENLICPR&recurso=ASPPROF-MEDINT&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite, que se habilita todos los días a las 8:00 h: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=RENLICPR&recurso=ASPPROF-MEDINT&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false. La disponibilidad y los canales exactos están en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-profesional-por-primera-vez-categoria-b-c-d-e-f-y-h-g3-con-examen-medico-en-la
 
@@ -2381,9 +2448,9 @@ Link: https://www.sucive.gub.uy
 
 Referente a su consulta, le comunico cómo abonar las multas de tránsito con la bonificación del 50% correspondiente a 2026.
 
-Cómo funciona: la bonificación es del 50% sobre el valor de las multas de tránsito del Decreto 303/023 por infracciones aplicadas durante 2026, siempre que se abonen al contado antes del primer vencimiento de Sucive de enero de 2027 (vencido ese plazo, la multa retorna a su valor original). Esta rebaja unificada fue aprobada por el Congreso de Intendentes el 17/03/2026 y reglamentada por el Poder Ejecutivo en noviembre de 2026. Si abonó multas de 2026 antes del 14/08/2026 sin bonificación, Sucive las regularizará de oficio imputando el saldo a su favor.
+Cómo funciona: la bonificación es del 50% sobre el valor de las multas de tránsito del Decreto 303/023 por infracciones aplicadas durante 2026, siempre que se abonen al contado antes del primer vencimiento de Sucive de enero de 2027 (vencido ese plazo, la multa retorna a su valor original). Esta rebaja unificada fue aprobada por el Congreso de Intendentes el 17/03/2026 y reglamentada por el Poder Ejecutivo en noviembre de 2026. No se encontró respaldo oficial para una regularización automática de multas pagadas antes del 14/08/2026; no la dé por cierta y consulte Sucive.
 
-Tenga en cuenta: confirme la lista de exclusiones (alcoholemia 4.2.1/4.2.2, picadas 2.6, exceso al doble 13.3D, sin licencia 3.1.1, cinturón 4.8, menores 4.9.1/4.9.2) y su aplicación vigente en sucive.gub.uy.
+Tenga en cuenta: la norma del 25/11/2026 excluye el código 3.1.2 (no el 3.1.1), incorpora el 21.3.1 cuando el exceso se constata con equipos electrónicos con respaldo fotográfico, y las infracciones derivadas de siniestros con personas lesionadas o fallecidas; junto con alcoholemia (4.2.1/4.2.2), picadas (2.6), exceso al doble (13.3.D), sin licencia (3.1.1), cinturón (4.8) y menores (4.9.1/4.9.2). Confirme la lista y su aplicación vigente en sucive.gub.uy.
 
 Más información: https://www.sucive.gub.uy
 
@@ -2399,11 +2466,11 @@ Qué necesita:
 - Libreta de propiedad (si la deuda corresponde a vehículos).
 - Constancia de domicilio y fotocopias de toda la documentación.
 
-Tenga en cuenta: la deuda debe estar cargada en Sucive para poder convenirse (procesamiento en 72 horas, firma en Soriano y registro en Sucive). Tanto la entrega inicial como el valor de las cuotas dependen del monto adeudado y del plazo elegido, e incluyen recargo; el máximo es de 36 cuotas (12 para multas del MTOP). El importe exacto y el costo del trámite se determinan e informan al momento de suscribir el convenio.
+Tenga en cuenta: la deuda debe estar cargada en Sucive para poder convenirse (procesamiento en 72 horas, firma en Soriano y registro en Sucive). Tanto la entrega inicial como el valor de las cuotas dependen del monto adeudado y del plazo elegido, e incluyen recargo; el máximo es de 36 cuotas; la información pública del MTOP para los convenios de la Dirección Nacional de Transporte establece hasta 36 cuotas en UR o 60 en UI (no hay una regla general de 12 cuotas para multas del MTOP). El importe exacto y el costo del trámite se determinan e informan al momento de suscribir el convenio.
 
-Cómo se gestiona: reserve día y hora en la agenda electrónica (los cupos se liberan diariamente y también se asignan en el mostrador de Soriano 1363, Gestión Fiscal, de 10:10 a 15:30 h; la atención para convenios comienza a las 10:00 h).
+Cómo se gestiona: reserve día y hora en la agenda electrónica (los cupos se liberan diariamente; la Gestión de Contribuyentes de la IM se ubica en Av. 18 de Julio 1360, piso 1½ (no en Soriano 1363). Confirme horario y canal en la ficha oficial).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=GCATPUB&recurso=TRAMITESVARIOSWEB&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=GCATPUB&recurso=TRAMITESVARIOSWEB&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=GCATPUB&recurso=TRAMITESVARIOSWEB&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
 
@@ -2412,7 +2479,7 @@ Más información: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?
 ## T3 — Prescripción de multas  [Multas]
 Link: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=VUNICA&recurso=RESERVAPREVIA&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
 
-Referente a su consulta, le comunico cómo solicitar que se declare prescrita una multa de tránsito. La acción prescribe a los 5 años desde la infracción (art. 33, Ley 19.824), siempre que nunca se haya suscrito un convenio por ella. El trámite no tiene costo.
+Referente a su consulta, le comunico cómo solicitar que se declare prescrita una multa de tránsito. La acción prescribe a los 5 años desde la infracción (art. 32, Ley 19.824), siempre que nunca se haya suscrito un convenio por ella. La prescripción no es automática: requiere acto administrativo y pueden existir interrupciones o suspensiones. El trámite no tiene costo.
 
 Qué necesita:
 - Nota fundada con su nombre completo, documento de identidad, domicilio en Montevideo, datos de la multa (día, hora, lugar y motivo) y aclaración sobre si existen convenios por esa infracción.
@@ -2421,7 +2488,7 @@ Qué necesita:
 
 Tenga en cuenta: en Montevideo se tramitan únicamente multas departamentales, y no corresponde prescripción si existe un convenio vigente o si la infracción pertenece a otro departamento. Se gestiona con agenda previa a través de Ventanilla Única.
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=VUNICA&recurso=RESERVAPREVIA&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=VUNICA&recurso=RESERVAPREVIA&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=VUNICA&recurso=RESERVAPREVIA&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
 
@@ -2432,7 +2499,7 @@ Link: https://www.sucive.gub.uy
 
 Referente a su consulta, le comunico cómo verificar el costo y los vencimientos de la patente de rodados de su vehículo.
 
-Cómo se hace: ingrese a Sucive (Sistema Único de Cobros de Ingresos Vehiculares) con la matrícula y el padrón para consultar el importe actual y el vencimiento de cada cuota (el calendario 2026 con las cuotas de enero a noviembre está publicado en el sitio). La consulta es gratuita y el valor depende de cada vehículo (como referencia de la vigencia 09/2026, la patente anual equivale a $41.826; verifique el monto exacto en Sucive). Puede consultar la reglamentación sobre el valor de patente en https://tramites.montevideo.gub.uy/tramites-y-tributos/reclamo/sobre-valor-de-patente-de-rodados-0 y verificar los descuentos por pago adelantado en el portal de Sucive.
+Cómo se hace: ingrese a Sucive (Sistema Único de Cobros de Ingresos Vehiculares) con la matrícula y el padrón para consultar el importe actual y el vencimiento de cada cuota (el calendario 2026 con las cuotas de enero a noviembre está publicado en el sitio). La consulta es gratuita y el valor depende de la categoría y del valor del vehículo (no hay un monto único general; verifique el importe exacto en Sucive). Para 2027, el TOS publica seis cuotas en meses impares, un 10% de descuento por pago en fecha y otro 10% por pago anual anticipado. Puede consultar la reglamentación sobre el valor de patente en https://tramites.montevideo.gub.uy/tramites-y-tributos/reclamo/sobre-valor-de-patente-de-rodados-0 y verificar los descuentos por pago adelantado en el portal de Sucive.
 
 Más información: https://www.sucive.gub.uy
 
@@ -2441,9 +2508,9 @@ Más información: https://www.sucive.gub.uy
 ## T8 — Certificado Único Departamental (CUD)  [Discapacidad]
 Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/certificado-unico-departamental-cud
 
-Referente a su consulta, le comunico cómo obtener el Certificado Único Departamental (CUD), que acredita la situación fiscal departamental de la persona para realizar trámites.
+Referente a su consulta, le comunico cómo obtener el Certificado Único Departamental (CUD), que acredita la situación fiscal departamental de determinados contribuyentes de IRAE y/o IMEBA que también son sujetos pasivos de contribución inmobiliaria o de patente, respecto de bienes comprendidos en actos que requieren control departamental.
 
-Cómo se hace: puede solicitarlo en línea con Usuario gub.uy (se crea en montevideo.gub.uy/como-crear-un-usuario-gubuy) completando el formulario para recibir un enlace de pago por correo, o de forma presencial con agenda previa. El certificado se envía por correo electrónico una vez verificados el pago de la tasa y el timbre.
+Cómo se hace: puede solicitarlo en línea con Usuario gub.uy (se crea en montevideo.gub.uy/como-crear-un-usuario-gubuy) completando el formulario para recibir un enlace de pago por correo, o de forma presencial con agenda previa. El certificado se envía por correo electrónico una vez verificados el pago de la tasa y el timbre. Requisitos documentales: para vehículos declarados, el SOA; y para personas jurídicas, la documentación de representación que corresponda.
 
 Costos:
 - Tasa de expedición: 0,10 Unidades Reajustables (UR).
@@ -2451,7 +2518,7 @@ Costos:
 
 Tenga en cuenta: tiene vigencia de 1 año desde su expedición (la constancia negativa vence a los 6 meses).
 
-Para reservar día y hora: los turnos se liberan de lunes a viernes a partir de las 8:00. Puede llamar al 1950 4000 (opción 2) o agendar en https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=GCATPUB&recurso=TRAMITESVARIOSWEB&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false
+Reserve día y hora en la agenda de este trámite: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=GCATPUB&recurso=TRAMITESVARIOSWEB&pagina_retorno=https%3A//www.montevideo.gub.uy&solo_cuerpo=false. La modalidad de agenda (electrónica, telefónica o sin agenda) y los canales de atención exactos están detallados en la ficha oficial.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/certificado-unico-departamental-cud
 
@@ -2462,10 +2529,7 @@ Link: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/cambio-de
 
 Referente a su consulta, le comunico cuáles son las plantas de Inspección Técnica Vehicular (ITV) habilitadas por la Intendencia de Montevideo.
 
-Plantas y teléfonos:
-- Autotest: 2401 6143
-- Autok: 2481 9312
-- Autodiagnóstico: 2203 8364
+Las plantas ITV y su asignación por rangos de matrícula dependen del tipo de vehículo y del llamado anual; no deben publicarse teléfonos como asignación universal. Confirme cada planta con su dirección, rango y categoría en el canal oficial de ITV (el enlace de este mensaje remite a cambio de titularidad, no a un listado general de plantas).
 
 Cuándo se exige la ITV: en cambios de titularidad si el vehículo tiene 5 años o más desde su primer empadronamiento (art. D.581); en autos de academias de conducir sin importar su antigüedad; en camiones (a través de SUCTA); y en cambios de datos técnicos, presentando el vehículo con el motor limpio.
 
@@ -2495,7 +2559,7 @@ Link: https://tramites.montevideo.gub.uy/consultainfracciones
 
 Referente a su consulta, le comunico cómo funcionan la tolerancia y las multas por exceso de velocidad en Montevideo.
 
-Tolerancia: en los controles de velocidad se aplica una tolerancia de 10 km/h sobre el límite permitido, contemplando márgenes de error de velocímetros y equipos de medición (esto no habilita a superar la velocidad máxima establecida).
+Tolerancia: en los controles de velocidad se aplica un umbral de fiscalización electrónica de 10 km/h sobre el límite permitido, contemplando márgenes de error de velocímetros y equipos de medición; no es un permiso para circular por encima del límite, y debe respetarse siempre la velocidad máxima señalizada.
 
 Sanciones por exceso de velocidad (art. 13.3, Cuadro 1, Resolución 68/2022):
 - 13.3.A (exceso hasta 20 km/h): 5 UR.

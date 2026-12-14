@@ -2,6 +2,19 @@ REGISTRO DE INTEGRIDAD — VERSIÓN ESTABLE v2.0.0 (rediseño completo)
 Fecha de registro: 2026-12-10 (America/Montevideo)
 
 ==================================================================
+==================================================================
+REGISTRO v3.2.0 (14/12/2026) — reescritura de los 112 mensajes según auditoría
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1490419 bytes
+SHA-256: a8338c739fbbba2abcfb05efb388335fb8fee2f7b217988cb7f2a90f61e5bbc1
+
+Cambios: reescritos 104 numerados + 8 transversales con las correcciones de la
+auditoría dic-2026; agenda genérica neutralizada; licencias «todos los días
+8:00»; completadas representación/titularidad; suavizadas afirmaciones no
+respaldadas. Backup: backup/…-pre-rewrit-2026-12-14.
+
+==================================================================
 REGISTRO v3.1.3 (13/12/2026) — iconos, video, contraseña, sesión, eliminación + limpieza Firestore
 ==================================================================
 Mensajes-Intendencia.html / index.html

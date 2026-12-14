@@ -7,6 +7,32 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v3.2.0 — 14/12/2026
+
+**Reescritura de los 112 mensajes según la auditoría de diciembre de 2026**
+
+### Cambio
+
+- Se reescribieron los **104 mensajes numerados y los 8 transversales** aplicando las correcciones y recomendaciones de la auditoría (`auditoria_112_mensajes_dic2026.md`).
+
+### Correcciones prioritarias
+
+- **T1:** código excluido 3.1.2 (no 3.1.1); se agregan 21.3.1 (equipos electrónicos con respaldo fotográfico) y siniestros con lesionados/fallecidos; se retiró la regularización automática no confirmada.
+- **#5:** TOS SUCIVE 2027 distingue 0 km y usados; no hay tasa única del 2,25%.
+- **#21:** casos de hurto (Rec. 4332/16) y reparación de chasis. **#26:** atención sin agenda; cambio de artículo solo con licencia vigente. **#34:** cronograma 2026 vencido. **#36:** señalización aparte (importe no publicado). **#37:** casos especiales (remate, aseguradoras/BSE/OSE, no municipal, menores, fallecido). **#60:** formato $1.525,30. **#64:** ajuste cuatrimestral. **#74:** Contralor de Conductores. **#99:** hurto/extravío vs deterioro Mercosur.
+- **T2:** hasta 36 cuotas en UR o 60 en UI (DNT); Av. 18 de Julio 1360, piso 1½. **T3:** art. 32 Ley 19.824; no automática. **T5:** sin monto único; TOS 2027 (6 cuotas impares, 10%+10%). **T8:** IRAE/IMEBA + inmobiliaria/patente; SOA y representación. **T9:** plantas no universales. **T11:** umbral de fiscalización electrónica.
+
+### Transversal
+
+- Se neutralizó el bloque de agenda genérico copiado (67 mensajes + T2/T3/T8) y las agendas de licencias pasan a «todos los días 8:00» (#82, #94, #95, #96, #100, #102, #103).
+- Se completaron representación/terceros, titulares no municipales, menores, fallecidos y vendedor particular/leasing; se suavizaron afirmaciones no respaldadas por la ficha (confidencialidad, GPS, gratuidad, horarios).
+
+### Verificado
+
+- node --check en los 5 scripts; navegador carga la página (126 tarjetas); DATOS coincide con los rewrites; backup en `backup/…-pre-rewrit-2026-12-14`.
+
+---
+
 ## v3.1.3 — 13/12/2026
 
 **Perfiles: iconos, video, contraseña, sesión, eliminación + limpieza de Firestore**
