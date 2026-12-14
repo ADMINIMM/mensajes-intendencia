@@ -7,6 +7,18 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v3.9.0 — 14/12/2026
+
+**Reparación final según guía de errores residuales v6**
+
+- 6 correcciones de contenido (41, 82, 83, 86, 88, 93): duplicados eliminados, requisitos de edad/antigüedad G3 y profesional corregidos, regla de países sin convenio completada, requisitos de transferencia reincorporados, texto repetido de STM eliminado.
+- Aperturas estándar homogeneizadas en 10 mensajes (5, 62, 82, 83, 85, 86, 87, 88, 91, 94).
+- Los demás 105 mensajes quedan intactos.
+
+### Archivos
+- `Mensajes-Intendencia.html` / `index.html`: 1454487 B, SHA-256 `228fd48905a972a4c4c84fea7a83b50ecc8e6fde4cd0dd10f7fb9a48c09528d8`.
+- `mensajes-completos.md` y `mensajes-para-reescribir.md` regenerados.
+
 ## v3.8.0 — 14/12/2026
 
 **Reparación final según guía de errores residuales v5**
