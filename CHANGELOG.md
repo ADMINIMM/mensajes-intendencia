@@ -7,6 +7,19 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.5.0 — 14/12/2026
+
+**Reestructuración call-center + verificación de fuentes oficiales**
+
+- Versión breve ("Respuesta breve") agregada a los 115 mensajes para respuesta rápida del operador.
+- G1 (msg 80): autorización de menores de 18 precisada según normativa 65170 (patria potestad/tutoría, libreta de matrimonio, partida o tutela).
+- Msg 104: agregado régimen extraordinario 2026 de Sucive (bonificación de multas hasta 50%/30%).
+- Verificación contra fuentes oficiales (IM, Sucive, normativa vigente).
+
+### Archivos
+- `Mensajes-Intendencia.html` / `index.html`: 1487559 B, SHA-256 `fd9eddfde0227c273b18519e95c2791d2d37f3d3bcc8068e3d3e19fbe4a81431`.
+- `mensajes-completos.md` y `mensajes-para-reescribir.md` actualizados.
+
 ## v4.4.1 — 14/12/2026
 
 **Corrección de escape de `$`**
