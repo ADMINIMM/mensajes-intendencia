@@ -7,6 +7,19 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.2.0 — 14/12/2026
+
+**Archivo Reparador Maestro v9→v10**
+
+- Parte 1: 18 (plazo 24h láminas), 45 (eliminada viñeta deuda), 70 (constancia domicilio + 3 días hábiles).
+- Parte 2: 82–96 reconstruidos (G3prof enlace, profesional $2.393, ACU 1 foto, renovación 56/75/80, embajada/consulado, homologación 1 año, título inscripto, STM común/jubilado/estudiante/mayor 70/pase libre); 102 con vías oficiales + Día del Centro.
+- 97–101, 103, 104 intactos.
+- Parte 3: T10 con constancia domicilio + 3 días hábiles.
+
+### Archivos
+- `Mensajes-Intendencia.html` / `index.html`: 1459496 B, SHA-256 `088e3fe2ec7facb2e067e76fbc448d5ee98038689d41e4465ca71f841cd74a01`.
+- `mensajes-completos.md` y `mensajes-para-reescribir.md` actualizados.
+
 ## v4.1.0 — 14/12/2026
 
 **Correcciones v9: restauración de trámites 82–104 y enlaces T4/T5**
