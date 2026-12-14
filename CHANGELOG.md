@@ -7,6 +7,19 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.6.0 — 14/12/2026
+
+**Consolidación sin Respuesta breve + viñetas "-" + precio verificado**
+
+- Se adopta la consolidación de 115 mensajes SIN bloques "Respuesta breve" (según indicación).
+- Viñetas cambiadas de "*" a "-" en la página web (639 viñetas).
+- Precio verificado en la web oficial: Aspirante $2.393, Ausente $696, Examen médico $760 (fichas IM actualizadas 21/10/2026 y 25/09/2026). El $2.360/$686 del PDF viejo estaba desactualizado.
+- Enlaces: 116 URLs únicas verificadas, todas resuelven (200/301/302).
+
+### Archivos
+- `Mensajes-Intendencia.html` / `index.html`: 1467261 B, SHA-256 `d927fe402847c3e4e6de31dbb78699f8648dc77d6072c3c58891805b42f4e74b`.
+- `mensajes-completos.md` y `mensajes-para-reescribir.md` actualizados.
+
 ## v4.5.1 — 14/12/2026
 
 **Segunda auditoría: corrección de enlaces 404**

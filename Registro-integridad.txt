@@ -16,6 +16,15 @@ Fecha de registro: 2026-12-10 (America/Montevideo)
 ==================================================================
 ==================================================================
 ==================================================================
+==================================================================
+REGISTRO v4.6.0 (14/12/2026) — consolidación sin Respuesta breve
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1467261 bytes
+SHA-256: d927fe402847c3e4e6de31dbb78699f8648dc77d6072c3c58891805b42f4e74b
+
+115 mensajes sin Respuesta breve; viñetas '-'; precio verificado.
+
 REGISTRO v4.5.1 (14/12/2026) — auditoría enlaces
 ==================================================================
 Mensajes-Intendencia.html / index.html
