@@ -1338,7 +1338,7 @@ section[id] { scroll-margin-top: calc(var(--topbar-h) + 12px); }
 .icono-grid button svg{width:100%;height:100%}
 .btn-archivo{background:linear-gradient(135deg,var(--accent),color-mix(in srgb,var(--accent) 70%,#000));color:#fff;border:none;border-radius:10px;padding:.6rem 1rem;font-weight:600;cursor:pointer}
 .icono-color{display:flex;align-items:center;gap:8px;margin-top:10px}
-.icono-color input[type="color"]{width:52px;height:34px;padding:2px;border:1px solid var(--border);border-radius:8px;cursor:pointer;background:var(--surface)}
+.icono-color input[type="color"]{width:52px;height:34px;padding:0;border:1px solid var(--border);border-radius:8px;cursor:pointer}
 
 </style><body id="top">
 
@@ -2220,6 +2220,14 @@ function setAvatar(nombre, dataURL) { try { localStorage.setItem("p:" + nombre +
 function avatarDe(nombre) { try { return localStorage.getItem("p:" + nombre + ":im-avatar"); } catch { return null; } }
 function setAvatarBg(nombre, color) { try { localStorage.setItem("p:" + nombre + ":im-avatar-bg", color); } catch {} }
 function avatarBgDe(nombre) { try { return localStorage.getItem("p:" + nombre + ":im-avatar-bg"); } catch { return null; } }
+function makeColorSwatch(value, onchange) {
+  const wrap = document.createElement("span"); wrap.style.cssText = "position:relative;display:inline-block;width:52px;height:34px";
+  const sw = document.createElement("span"); sw.style.cssText = "position:absolute;inset:0;border-radius:8px;border:1px solid var(--border);background:" + value;
+  const inp = document.createElement("input"); inp.type = "color"; inp.value = value; inp.style.cssText = "position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer";
+  inp.addEventListener("input", () => { sw.style.background = inp.value; onchange(inp.value); });
+  inp.addEventListener("change", () => { sw.style.background = inp.value; onchange(inp.value); });
+  wrap.appendChild(sw); wrap.appendChild(inp); return { wrap, inp, sw };
+}
 
 function editarPerfil(nombre) {
   abrirPerfilModal("Editar " + nombre, [
@@ -2273,13 +2281,14 @@ function editarPerfil(nombre) {
     const grid = document.createElement("div"); grid.className = "icono-grid"; grid.style.display = "none";
     const colorRow = document.createElement("div"); colorRow.className = "icono-color"; colorRow.style.display = "none";
     const colorLbl = document.createElement("span"); colorLbl.textContent = "Color:"; colorRow.appendChild(colorLbl);
-    const colorInp = document.createElement("input"); colorInp.type = "color"; colorInp.value = "#3182ce";
+    const _cs = makeColorSwatch("#3182ce", (v) => { const cur = avatarDe(nombre); if (!cur) return; setAvatar(nombre, cur.replace(/fill="(%23|#)[0-9a-fA-F]{3,6}"/g, 'fill="%23' + v.substring(1) + '"')); setPrev(avatarDe(nombre)); });
+    const colorInp = _cs.inp;
     const bgLbl = document.createElement("span"); bgLbl.textContent = "Fondo:"; bgLbl.style.marginLeft = "10px";
-    const bgInp = document.createElement("input"); bgInp.type = "color"; bgInp.value = avatarBgDe(nombre) || "#2d3748";
-    bgInp.oninput = () => { setAvatarBg(nombre, bgInp.value); buildPerfilUI(); if (typeof prev !== "undefined" && prev) prev.style.background = bgInp.value; };
+    const _bs = makeColorSwatch(avatarBgDe(nombre) || "#2d3748", (v) => { setAvatarBg(nombre, v); buildPerfilUI(); if (typeof prev !== "undefined" && prev) prev.style.background = v; });
+    const bgInp = _bs.inp;
     const _applyColor = () => { const cur = avatarDe(nombre); if (!cur) return; const newUrl = cur.replace(/fill="(%23|#)[0-9a-fA-F]{3,6}"/g, 'fill="%23' + colorInp.value.substring(1) + '"' ); setAvatar(nombre, newUrl); setPrev(newUrl); };
     colorInp.oninput = _applyColor; colorInp.onchange = _applyColor;
-    colorRow.appendChild(colorInp); colorRow.appendChild(bgLbl); colorRow.appendChild(bgInp);
+    colorRow.appendChild(_cs.wrap); colorRow.appendChild(bgLbl); colorRow.appendChild(_bs.wrap);
     for (const lg of PRESET_LOGOS) {
       const b = document.createElement("button"); b.type = "button"; b.title = lg.id; b.innerHTML = lg.svg;
       if (cur === logoDataURL(lg.svg)) b.classList.add("sel");
