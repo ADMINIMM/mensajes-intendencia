@@ -3,6 +3,17 @@ Fecha de registro: 2026-12-10 (America/Montevideo)
 
 ==================================================================
 ==================================================================
+REGISTRO v3.4.0 (14/12/2026) — reemplazo del catálogo 60–104 + transversales por la Parte 2
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1462803 bytes
+SHA-256: 914e3f4c71753475014fb9b8617821247dcf9ebc3dfacacd71df38011796303b
+
+Cambios: trámites 60–104 y transversales reemplazados por los de la auditoría
+Parte 2 (PDF); catálogo final = 104 numerados + 11 transversales (T1–T11) =
+115 mensajes. Trámites 1–59 se mantienen. Backup: backup/…-pre-p2-2026-12-14.
+
+==================================================================
 REGISTRO v3.3.0 (14/12/2026) — reescritura final según auditoría Parte 1 + Parte 2 y 6 criterios
 ==================================================================
 Mensajes-Intendencia.html / index.html

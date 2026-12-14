@@ -7,6 +7,22 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v3.4.0 — 14/12/2026
+
+**Reemplazo del catálogo 60–104 y transversales por la Parte 2**
+
+### Cambio
+
+- Se reemplazaron los trámites **60–104** y los **transversales** por los de la auditoría Parte 2 (PDF): el catálogo ahora tiene **104 numerados + 11 transversales (T1–T11) = 115 mensajes**.
+- Los trámites **1–59** se mantienen (coinciden con la Parte 1 y quedan con sus textos «final aprobado»).
+
+### Archivos
+
+- `Mensajes-Intendencia.html` / `index.html`: 1.462.803 B, SHA-256 `914e3f4c71753475014fb9b8617821247dcf9ebc3dfacacd71df38011796303b`.
+- `mensajes-completos.md` y `mensajes-para-reescribir.md` regenerados (115 mensajes).
+
+---
+
 ## v3.3.0 — 14/12/2026
 
 **Reescritura final según la auditoría Parte 1 + Parte 2 y los 6 criterios de calidad**
