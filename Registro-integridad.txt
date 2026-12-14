@@ -3,6 +3,17 @@ Fecha de registro: 2026-12-10 (America/Montevideo)
 
 ==================================================================
 ==================================================================
+==================================================================
+REGISTRO v3.5.0 (14/12/2026) — aplicación de la Súper Guía de Corrección y Validación
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1463737 bytes
+SHA-256: 4a990ad10100320fb023f9355b967f9d62a9457bcb4339fae978244bfa48c27d
+
+Cambios: aplicadas las 7 reglas de calidad, correcciones normativas en 18 mensajes,
+reemplazo de todos los enlaces rotos usando la Tabla Maestra. Catálogo final: 115
+mensajes (104 numerados + 11 transversales T1–T11). Backup: backup/…-pre-super-guia.
+
 REGISTRO v3.4.0 (14/12/2026) — reemplazo del catálogo 60–104 + transversales por la Parte 2
 ==================================================================
 Mensajes-Intendencia.html / index.html

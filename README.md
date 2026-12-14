@@ -5,8 +5,8 @@ Página única autocontenida (`Mensajes-Intendencia.html`), funciona offline en 
 
 - **Repo:** `ADMINIMM/mensajes-intendencia` (público).
 - **Pages:** `https://adminimm.github.io/mensajes-intendencia/` (publica `index.html`).
-- **Estado:** v3.4.0 — `Mensajes-Intendencia.html` 1.462.803 B. SHA-256 `914e3f4c71753475014fb9b8617821247dcf9ebc3dfacacd71df38011796303b`.
-- **Contenido:** 115 mensajes (104 numerados + 11 transversales T1–T11) según la auditoría Parte 1 + Parte 2 y los 6 criterios de calidad.
+- **Estado:** v3.5.0 — `Mensajes-Intendencia.html` 1.463.737 B. SHA-256 `4a990ad10100320fb023f9355b967f9d62a9457bcb4339fae978244bfa48c27d`.
+- **Contenido:** 115 mensajes (104 numerados + 11 transversales T1–T11) según la Súper Guía de Corrección y Validación: 7 reglas de calidad, correcciones normativas, enlaces reparados.
 - **Perfiles:** todos borrados (13/12/2026) — la página arranca de cero (sin perfiles).
 
 ## Qué tiene (v3.1.3)

@@ -7,6 +7,28 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v3.5.0 — 14/12/2026
+
+**Aplicación de la Súper Guía de Corrección y Validación (115 trámites)**
+
+### Cambio
+
+- Se aplicaron las 7 reglas de calidad de la Súper Guía:
+  1. Reparación total de enlaces (todos en una sola línea continua).
+  2. Cero notas internas o metadatos.
+  3. Omnicanalidad en trámites con agenda IM (WhatsApp 099 019 500, 1950 4000 opción 2, agenda web).
+  4. Regla de multas y convenios en licencias (3.1.1 no bloquea, 4.2.1 se abona al 100%).
+  5. Distinción exacta del examen médico (clínica privada vs IM $760).
+  6. Requisitos previos (app Sucive, lentes de armazón).
+  7. Lenguaje claro con siglas explicadas.
+- Se aplicaron las correcciones normativas de la Sección 2 a los mensajes 2, 3, 5, 18, 37, 41, 61, 62, 79, 80, 82, 83, 85, 86, 88, 91, 93 y 94.
+- Se reemplazaron todos los enlaces rotos o partidos usando las URLs exactas de la Tabla Maestra (Sección 3) y los enlaces de agenda SAE limpios (Sección 4).
+
+### Archivos
+
+- `Mensajes-Intendencia.html` / `index.html`: 1.463.737 B, SHA-256 `4a990ad10100320fb023f9355b967f9d62a9457bcb4339fae978244bfa48c27d`.
+- `mensajes-completos.md` y `mensajes-para-reescribir.md` regenerados (115 mensajes, 181.557 B).
+
 ## v3.4.0 — 14/12/2026
 
 **Reemplazo del catálogo 60–104 y transversales por la Parte 2**
