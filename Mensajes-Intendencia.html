@@ -1331,7 +1331,7 @@ section[id] { scroll-margin-top: calc(var(--topbar-h) + 12px); }
 .icono-preview img{width:100%;height:100%;object-fit:cover}
 .icono-preview .glyph{color:#fff;font-size:1.6rem;font-weight:700}
 .icono-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin-top:10px;max-height:240px;overflow-y:auto}
-.icono-grid{grid-template-columns:repeat(16,1fr);gap:4px}
+.icono-grid{grid-template-columns:repeat(20,1fr);gap:3px;max-height:180px}
 .icono-grid button{width:100%;aspect-ratio:1;border-radius:50%;border:1px solid var(--border);background:var(--surface);cursor:pointer;padding:1px;display:flex;align-items:center;justify-content:center}
 .icono-grid button:hover{border-color:var(--accent)}
 .icono-grid button.sel{border:2px solid var(--accent);box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 40%,transparent)}
@@ -1879,8 +1879,11 @@ function buildPerfilUI() {
   if (!btn) return;
   const nombre = perfilActivo();
   const av = btn.querySelector(".pab-av");
-  av.style.background = avatarColor(nombre);
-  av.textContent = iniciales(nombre);
+  const _bg = avatarBgDe(nombre); av.style.background = _bg || avatarColor(nombre);
+  const _av = avatarDe(nombre);
+  av.innerHTML = "";
+  if (_av && _av.indexOf("data:") === 0) { const im = document.createElement("img"); im.src = _av; im.alt = nombre; im.style.width = "100%"; im.style.height = "100%"; im.style.objectFit = "cover"; im.style.borderRadius = "inherit"; av.appendChild(im); }
+  else av.textContent = iniciales(nombre);
   btn.querySelector(".pab-nom").textContent = nombre;
   if (btn.dataset.wired !== "1") {
     btn.dataset.wired = "1";
@@ -2214,6 +2217,8 @@ PRESET_LOGOS.push(...PRESET_LOGOS_EXTRA);
 function logoDataURL(svg) { return "data:image/svg+xml;utf8," + svg; }
 function setAvatar(nombre, dataURL) { try { localStorage.setItem("p:" + nombre + ":im-avatar", dataURL); } catch {} }
 function avatarDe(nombre) { try { return localStorage.getItem("p:" + nombre + ":im-avatar"); } catch { return null; } }
+function setAvatarBg(nombre, color) { try { localStorage.setItem("p:" + nombre + ":im-avatar-bg", color); } catch {} }
+function avatarBgDe(nombre) { try { return localStorage.getItem("p:" + nombre + ":im-avatar-bg"); } catch { return null; } }
 
 function editarPerfil(nombre) {
   abrirPerfilModal("Editar " + nombre, [
@@ -2268,9 +2273,12 @@ function editarPerfil(nombre) {
     const colorRow = document.createElement("div"); colorRow.className = "icono-color"; colorRow.style.display = "none";
     const colorLbl = document.createElement("span"); colorLbl.textContent = "Color:"; colorRow.appendChild(colorLbl);
     const colorInp = document.createElement("input"); colorInp.type = "color"; colorInp.value = "#3182ce";
+    const bgLbl = document.createElement("span"); bgLbl.textContent = "Fondo:"; bgLbl.style.marginLeft = "10px";
+    const bgInp = document.createElement("input"); bgInp.type = "color"; bgInp.value = avatarBgDe(nombre) || "#2d3748";
+    bgInp.oninput = () => { setAvatarBg(nombre, bgInp.value); buildPerfilUI(); };
     const _applyColor = () => { const cur = avatarDe(nombre); if (!cur) return; const newUrl = cur.replace(/fill="(%23|#)[0-9a-fA-F]{3,6}"/g, 'fill="%23' + colorInp.value.substring(1) + '"' ); setAvatar(nombre, newUrl); setPrev(newUrl); };
     colorInp.oninput = _applyColor; colorInp.onchange = _applyColor;
-    colorRow.appendChild(colorInp);
+    colorRow.appendChild(colorInp); colorRow.appendChild(bgLbl); colorRow.appendChild(bgInp);
     for (const lg of PRESET_LOGOS) {
       const b = document.createElement("button"); b.type = "button"; b.title = lg.id; b.innerHTML = lg.svg;
       if (cur === logoDataURL(lg.svg)) b.classList.add("sel");
@@ -2295,6 +2303,7 @@ function mostrarSelectorPerfiles() {
     const item = document.createElement("div");
     item.className = "perfil-item"; item.setAttribute("role", "option");
     const av = document.createElement("div"); av.className = "perfil-avatar"; av.style.background = avatarColor(nombre);
+    const _bg = avatarBgDe(nombre); if (_bg) av.style.background = _bg;
     const _av = avatarDe(nombre);
     if (_av && typeof _av === "string" && _av.indexOf("data:") === 0) { const im = document.createElement("img"); im.src = _av; im.alt = nombre; im.style.width = "100%"; im.style.height = "100%"; im.style.objectFit = "cover"; im.style.borderRadius = "inherit"; av.appendChild(im); }
     else av.textContent = iniciales(nombre);
