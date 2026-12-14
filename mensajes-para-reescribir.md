@@ -3008,7 +3008,7 @@ Más información: https://www.sucive.gub.uy
 
 ## T1 — Horarios y canales de atención de Movilidad (IM) [Información General]
 
-Link: https://montevideo.gub.uy/areas-tematicas/movilidad
+Link: https://montevideo.gub.uy/area-tematica/movilidad
 
 Referente a su consulta, le comunico los principales horarios y canales de atención de las oficinas de Movilidad de la Intendencia de Montevideo.
 
@@ -3034,7 +3034,7 @@ Canales de contacto y agenda:
 
 * **Agenda web SAE:** https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml
 
-Más información: https://montevideo.gub.uy/areas-tematicas/movilidad
+Más información: https://montevideo.gub.uy/area-tematica/movilidad
 
 ## T2 — Cómo agendar, consultar o cancelar turno en SAE [Información General]
 
@@ -3108,11 +3108,11 @@ Listado completo de clínicas habilitadas (con direcciones y teléfonos): https:
 
 ## T5 — Academias de conducir habilitadas en Montevideo [Licencias]
 
-Link: https://montevideo.gub.uy/areas-tematicas/movilidad/transito
+Link: https://tramites.montevideo.gub.uy/sites/tramites.montevideo.gub.uy/files/tramites/documentos/academiasdeconducirhabilitadas_4.pdf
 
 Referente a su consulta, le comunico cómo verificar el listado oficial de academias de conducir habilitadas por la Intendencia de Montevideo.
 
-**Respuesta breve:** Verifique el listado oficial de academias habilitadas en montevideo.gub.uy/areas-tematicas/movilidad/transito; solo las habilitadas emiten el certificado de clases y agendan el examen práctico.
+**Respuesta breve:** Verifique el listado oficial de academias habilitadas en tramites.montevideo.gub.uy (listado oficial de academias habilitadas); solo las habilitadas emiten el certificado de clases y agendan el examen práctico.
 
 Por qué es importante verificar la habilitación:
 
@@ -3120,7 +3120,7 @@ Por qué es importante verificar la habilitación:
 
 * Solo las academias habilitadas tienen acceso al sistema oficial para emitir el certificado electrónico de clases y agendar el examen práctico de sus alumnos.
 
-Consulte el listado actualizado de academias habilitadas (con dirección, teléfono y estado vigente) en: https://montevideo.gub.uy/areas-tematicas/movilidad/transito
+Consulte el listado actualizado de academias habilitadas (con dirección, teléfono y estado vigente) en: https://tramites.montevideo.gub.uy/sites/tramites.montevideo.gub.uy/files/tramites/documentos/academiasdeconducirhabilitadas_4.pdf
 
 ## T6 — Requisitos generales para trámites vehiculares por apoderado o empresa [Vehículos]
 
@@ -3237,7 +3237,7 @@ Más información: https://tramites.montevideo.gub.uy/tramite/convenios-de-paten
 
 ## T11 — Contacto y derivación de consultas específicas [Información General]
 
-Link: https://montevideo.gub.uy/areas-tematicas/movilidad
+Link: https://montevideo.gub.uy/area-tematica/movilidad
 
 Referente a su consulta, le comunico los correos electrónicos y teléfonos directos de cada área técnica de Movilidad de la Intendencia de Montevideo para consultas puntuales o seguimiento de expedientes.
 
@@ -3261,4 +3261,4 @@ Atención telefónica y WhatsApp general:
 
 * **Teléfono central:** 1950 4000 (opción 1: guinche / emergencias de tránsito; opción 2: agenda de trámites) o 1950 + interno correspondiente.
 
-Más información: https://montevideo.gub.uy/areas-tematicas/movilidad
+Más información: https://montevideo.gub.uy/area-tematica/movilidad

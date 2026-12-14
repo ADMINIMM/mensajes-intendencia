@@ -7,6 +7,18 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.5.1 — 14/12/2026
+
+**Segunda auditoría: corrección de enlaces 404**
+
+- T1/T11: `areas-tematicas/movilidad` → `area-tematica/movilidad` (resuelve 200).
+- T5: enlace de tránsito inexistente → listado oficial de academias habilitadas (PDF 08/2025).
+- Verificación de enlaces: muestra representativa resuelve 200; precios consistentes.
+
+### Archivos
+- `Mensajes-Intendencia.html` / `index.html`: 1487712 B, SHA-256 `4899055fff79af1dbdb54ebd7883d0736f58ad1604aa83caaa956202d64cf95b`.
+- `AUDITORIA.md` generado con hallazgos y pendientes.
+
 ## v4.5.0 — 14/12/2026
 
 **Reestructuración call-center + verificación de fuentes oficiales**
