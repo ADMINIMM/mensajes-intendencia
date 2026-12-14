@@ -7,6 +7,20 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.4.0 — 14/12/2026
+
+**5 correcciones puntuales sobre v11**
+
+1. Etiquetas de categoría: `$$` → `[Categoría]` en los 115 mensajes.
+2. Escape de `$` en mensajes 6, 46, 56, 62, 82, 83, 85, 91, 92, T7.
+3. Msg 85: URLs oficiales 75–79 años (dos enlaces, no uno truncado).
+4. Msg 23: "hiles" → "hábiles".
+5. Msg 89: precisión firma CRA vs certificado presuntos herederos.
+
+### Archivos
+- `Mensajes-Intendencia.html` / `index.html`: 1461799 B, SHA-256 `dc0ffd61b8985ea9883b67c2252f5e94f434f8fb4d777e78ce5383a99c51b9ef`.
+- `mensajes-completos.md` y `mensajes-para-reescribir.md` actualizados.
+
 ## v4.3.0 — 14/12/2026
 
 **Catálogo completo v11 adoptado**
