@@ -3,6 +3,20 @@ Fecha de registro: 2026-12-10 (America/Montevideo)
 
 ==================================================================
 ==================================================================
+REGISTRO v3.3.0 (14/12/2026) — reescritura final según auditoría Parte 1 + Parte 2 y 6 criterios
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1475559 bytes
+SHA-256: d8c8f770198fd2af5233d2ed1a58370054b85d795d5d02bf400520e5bf1eeb9f
+
+Cambios: aplicados los 6 criterios de calidad (cero notas internas, omnicanalidad
+WhatsApp 099 019 500 / 1950 4000 opt.2 / agenda web con cupos diarios 8:00, regla
+de convenios 3.1.1 no bloquea / 4.2.1 pago total, siglas explicadas, app Sucive y
+edad mínima en licencias). Trámites 1–59 adoptan los textos «final aprobado» de la
+Parte 1; 60–104 y transversales limpiados con los mismos criterios. Backup:
+backup/…-pre-v330-2026-12-14.
+
+==================================================================
 REGISTRO v3.2.0 (14/12/2026) — reescritura de los 112 mensajes según auditoría
 ==================================================================
 Mensajes-Intendencia.html / index.html

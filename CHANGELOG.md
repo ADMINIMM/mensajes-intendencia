@@ -7,6 +7,28 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v3.3.0 — 14/12/2026
+
+**Reescritura final según la auditoría Parte 1 + Parte 2 y los 6 criterios de calidad**
+
+### Cambio
+
+- Se aplicaron los **6 criterios de calidad** de la nueva auditoría (Base de Conocimiento — Parte 1, y Auditoría — Parte 2):
+  1. **Cero notas internas** o metadatos de auditoría en los mensajes al ciudadano.
+  2. **Omnicanalidad** explícita (WhatsApp 099 019 500, teléfono 1950 4000 opción 2 y agenda web) en los trámites con agenda del Registro Vehicular y de Conductores, aclarando que los cupos se habilitan diariamente a las 8:00 h.
+  3. **Regla de convenios actualizada** (Decretos 303/023 y 18/026): los convenios por circular sin libreta (3.1.1) no bloquean licencias; la alcoholemia/drogas (4.2.1) se abona en su totalidad.
+  4. **Siglas explicadas** en su primera mención (DIV, SOA, UAT, e-Notificaciones, VUCE, STU/STP, etc.).
+  5. **App Sucive y edad mínima** recordadas en los trámites de licencias.
+  6. **Coherencia** de categoría, enlace de agenda y enlace de información.
+- Los trámites **1–59** adoptan los textos «final aprobado» de la Parte 1; los **60–104 y los transversales** se limpiaron con los mismos criterios manteniendo el catálogo vigente.
+
+### Archivos
+
+- `Mensajes-Intendencia.html` / `index.html`: 1.475.559 B, SHA-256 `d8c8f770198fd2af5233d2ed1a58370054b85d795d5d02bf400520e5bf1eeb9f`.
+- `mensajes-completos.md` y `mensajes-para-reescribir.md` regenerados.
+
+---
+
 ## v3.2.0 — 14/12/2026
 
 **Reescritura de los 112 mensajes según la auditoría de diciembre de 2026**
