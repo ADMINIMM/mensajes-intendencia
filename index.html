@@ -2220,6 +2220,11 @@ function setAvatar(nombre, dataURL) { try { localStorage.setItem("p:" + nombre +
 function avatarDe(nombre) { try { return localStorage.getItem("p:" + nombre + ":im-avatar"); } catch { return null; } }
 function setAvatarBg(nombre, color) { try { localStorage.setItem("p:" + nombre + ":im-avatar-bg", color); } catch {} }
 function avatarBgDe(nombre) { try { return localStorage.getItem("p:" + nombre + ":im-avatar-bg"); } catch { return null; } }
+function colorDeAvatar(dataURL) {
+  if (!dataURL) return null;
+  const m = dataURL.match(/fill="%23([0-9a-fA-F]{6})"/) || dataURL.match(/fill="#([0-9a-fA-F]{6})"/);
+  return m ? "#" + m[1] : null;
+}
 function makeColorSwatch(value, onchange) {
   const wrap = document.createElement("span"); wrap.style.cssText = "position:relative;display:inline-block;width:52px;height:34px";
   const sw = document.createElement("span"); sw.style.cssText = "position:absolute;inset:0;border-radius:8px;border:1px solid var(--border);background:" + value;
@@ -2229,6 +2234,16 @@ function makeColorSwatch(value, onchange) {
   wrap.appendChild(sw); wrap.appendChild(inp); return { wrap, inp, sw };
 }
 
+function eliminarPerfil(nombre) {
+  if (!confirm("¿Eliminar el perfil \"" + nombre + "\"?\nSe borran sus datos, contraseña y avatar. Esta acción NO se puede deshacer.")) return;
+  let lista = listaPerfiles().filter(n => n !== nombre); guardarListaPerfiles(lista);
+  const pines = pinesGet(); delete pines[nombre]; pinesSetAll(pines);
+  const pref = "p:" + nombre + ":";
+  for (let i = localStorage.length - 1; i >= 0; i--) { const k = localStorage.key(i); if (k && k.indexOf(pref) === 0) { try { localStorage.removeItem(k); } catch {} } }
+  if (perfilActivo() === nombre) { try { localStorage.removeItem("perfil-activo"); } catch {} location.reload(); }
+  else { buildPerfilUI(); mostrarSelectorPerfiles(); }
+  toast("Perfil eliminado");
+}
 function editarPerfil(nombre) {
   abrirPerfilModal("Editar " + nombre, [
     { name: "actual", label: "Contraseña actual (para confirmar el cambio)", type: "password", placeholder: "contraseña del perfil" },
@@ -2292,7 +2307,7 @@ function editarPerfil(nombre) {
     const grid = document.createElement("div"); grid.className = "icono-grid"; grid.style.display = "none";
     const colorRow = document.createElement("div"); colorRow.className = "icono-color"; colorRow.style.display = "none";
     const colorLbl = document.createElement("span"); colorLbl.textContent = "Color:"; colorRow.appendChild(colorLbl);
-    const _cs = makeColorSwatch("#3182ce", (v) => { const cur = avatarDe(nombre); if (!cur) return; setAvatar(nombre, cur.replace(/fill="(%23|#)[0-9a-fA-F]{3,6}"/g, 'fill="%23' + v.substring(1) + '"')); setPrev(avatarDe(nombre)); });
+    const _cs = makeColorSwatch(colorDeAvatar(avatarDe(nombre)) || "#3182ce", (v) => { const cur = avatarDe(nombre); if (!cur) return; setAvatar(nombre, cur.replace(/fill="(%23|#)[0-9a-fA-F]{3,6}"/g, 'fill="%23' + v.substring(1) + '"')); setPrev(avatarDe(nombre)); });
     const colorInp = _cs.inp;
     const bgLbl = document.createElement("span"); bgLbl.textContent = "Fondo:"; bgLbl.style.marginLeft = "10px";
     const _bs = makeColorSwatch(avatarBgDe(nombre) || "#2d3748", (v) => { setAvatarBg(nombre, v); buildPerfilUI(); if (typeof prev !== "undefined" && prev) prev.style.background = v; });
@@ -2303,7 +2318,7 @@ function editarPerfil(nombre) {
     for (const lg of PRESET_LOGOS) {
       const b = document.createElement("button"); b.type = "button"; b.title = lg.id; b.innerHTML = lg.svg;
       if (cur === logoDataURL(lg.svg)) b.classList.add("sel");
-      b.onclick = () => { setAvatar(nombre, logoDataURL(lg.svg)); setPrev(logoDataURL(lg.svg)); grid.querySelectorAll("button").forEach(x => x.classList.remove("sel")); b.classList.add("sel"); };
+      b.onclick = () => { setAvatar(nombre, logoDataURL(lg.svg)); setPrev(logoDataURL(lg.svg)); if (_cs && _cs.sw) _cs.sw.style.background = colorDeAvatar(logoDataURL(lg.svg)) || _cs.sw.style.background; grid.querySelectorAll("button").forEach(x => x.classList.remove("sel")); b.classList.add("sel"); };
       grid.appendChild(b);
     }
     abrir.onclick = () => { const on = grid.style.display !== "none"; grid.style.display = on ? "none" : "grid"; colorRow.style.display = on ? "none" : "flex"; };
@@ -2312,6 +2327,11 @@ function editarPerfil(nombre) {
     const fileInp = _body.querySelector('input[type="file"]');
     if (fileInp) { const lbl = document.createElement("label"); lbl.className = "btn-archivo"; lbl.textContent = "Subir imagen"; lbl.style.marginTop = "8px"; lbl.style.display = "inline-block"; fileInp.style.display = "none"; fileInp.parentNode.insertBefore(lbl, fileInp); lbl.appendChild(fileInp); }
     _body.appendChild(sec);
+    // botón Eliminar perfil (con advertencia)
+    const delBtn = document.createElement("button"); delBtn.type = "button"; delBtn.textContent = "Eliminar perfil";
+    delBtn.style.cssText = "margin-top:12px;background:#e53e3e;color:#fff;border:none;border-radius:8px;padding:8px 14px;font-weight:600;cursor:pointer";
+    delBtn.onclick = () => { const m = document.getElementById("perfil-modal"); if (m) m.hidden = true; eliminarPerfil(nombre); };
+    _body.appendChild(delBtn);
   }
 }
 function mostrarSelectorPerfiles() {
