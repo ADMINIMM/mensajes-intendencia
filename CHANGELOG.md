@@ -7,6 +7,21 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v3.7.0 — 14/12/2026
+
+**Reparación final según guía de errores residuales v4**
+
+### Cambio
+
+- Bloque A: eliminados bloques duplicados al pie en 14 mensajes (2, 3, 5, 18, 37, 61, 62, 82, 83, 85, 88, 91, 93, 94).
+- Bloque B: removidos corchetes huérfanos en 10 URLs SAE (63, 64, 67, 70, 71, 88, 89, 90, 101, 102).
+- Bloque C: corregidos errores tipográficos y URLs desactualizadas en 41, 70, 71, 86, 87, T1.
+
+### Archivos
+
+- `Mensajes-Intendencia.html` / `index.html`: 1463690 B, SHA-256 `c2cd291b59995d7a...`.
+- `mensajes-completos.md` y `mensajes-para-reescribir.md` regenerados.
+
 ## v3.6.0 — 14/12/2026
 
 **Reparación final según guía de errores residuales**
