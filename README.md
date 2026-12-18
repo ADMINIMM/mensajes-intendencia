@@ -1,17 +1,17 @@
 # Mensajes de trámites · Intendencia de Montevideo
 
-Catálogo de **112 trámites** con mensajes listos para enviar (copiar y pegar como respuesta al vecino).
+Catálogo de **116 trámites** con mensajes listos para enviar (copiar y pegar como respuesta al vecino).
 Página única autocontenida (`Mensajes-Intendencia.html`), funciona offline en el navegador.
 
 - **Repo:** `ADMINIMM/mensajes-intendencia` (público).
 - **Pages:** `https://adminimm.github.io/mensajes-intendencia/` (publica `index.html`).
-- **Estado:** v3.6.0 — `Mensajes-Intendencia.html` 1467261 B. SHA-256 `d927fe402847c3e4e6de31dbb78699f8648dc77d6072c3c58891805b42f4e74b`.
-- **Contenido:** 115 mensajes limpios: bloques duplicados eliminados, corchetes huérfanos removidos, errores tipográficos y URLs corregidos.
+- **Estado:** v4.7.0 — `Mensajes-Intendencia.html` 1466929 B. SHA-256 `fc474ed3a64b07d6bd27e47c34317ed06842906db4af78f04e08e820e0edcef1`.
+- **Contenido:** 116 mensajes (104 numerados + T1–T12) con correcciones verificadas contra fichas oficiales (17/12/2026) y títulos realineados.
 - **Perfiles:** todos borrados (13/12/2026) — la página arranca de cero (sin perfiles).
 
-## Qué tiene (v3.1.3)
+## Qué tiene (v4.7.0)
 
-- **112 mensajes** estructurados, copiar/pegar como respuesta. #95 = «mensaje 1» aprobado.
+- **116 mensajes** estructurados (104 numerados + T1–T12), copiar/pegar como respuesta.
 - **Sync online (Firestore)** en tiempo real (onSnapshot) + lista de perfiles compartida (LWW REPLACE). Offline: localStorage.
 - **Cifrado AES-GCM** por perfil (clave = contraseña, PBKDF2); sync cifrada.
 - **Contraseña libre** (cualquier longitud/caracteres, sin mínimo) reemplaza al PIN numérico.

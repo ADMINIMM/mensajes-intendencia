@@ -7,6 +7,41 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.7.0 — 17/12/2026
+
+**Correcciones de contenido (REVISION 14/12) + realineación de 23 títulos + nuevo T12**
+
+### Contenido (verificado contra fichas oficiales el 17/12/2026)
+
+- 🔴 Msg 79 (licencia A): «15 horas de clase, de forma particular o por academia», válidas desde la fecha de la solicitud (las clases tomadas antes no se computan) + exoneración del teórico con licencia vigente (G1, G2 o H). Fuente: ficha oficial cat. A (act. 21/10/2026).
+- 🔴 Msg 81 (G2): no se exige academia (particular o academia); acompañante mayor de 21 con licencia de igual o superior categoría y 2 años de antigüedad; exoneración del teórico con licencia vigente. Fuente: ficha G1/G2 (act. 21/10/2026).
+- Msg 8: suspensión vigente = Resolución 4377/26 (reemplaza a 2069/24); alcanza solo a academias nuevas. Fuente: ficha academias (act. 17/12/2026).
+- Msg 5: tope USD 100.000 para la exoneración total 2018–2019 (Acta 48/2018 SUCIVE).
+- Msg 4: costos de chapas particulares ($5.084,34 / $3.304,82).
+- Msg 85: la vigencia la determina el examen médico (no a voluntad) + entregar todas las licencias al renovar. Fuente: ficha renovación (act. 16/12/2026).
+- Msg 60: unificado «180 días corridos desde el inicio del trámite» (coherente con 61 y 79).
+- Msg 2: «Los importes se ajustan en enero de cada año».
+- Msg 3: eliminado párrafo duplicado de la agenda telefónica.
+- STM (tarifas oficiales, ajuste 05/01/2026, página act. 31/08/2026): msgs 91/92/94 agregan valores de viaje (1 hora $52, 2 horas $78, metropolitano $80; efectivo $64/$97; jubilado A $14 / B $23; estudiante A $28,50 / B $39,90; devolución $2 por boleto a frecuentes). Msg 94: becas 100% (menores de 18 1.er ciclo / menores de 20 2.º ciclo) + escolares gratis lun–sáb 6–19 con uniforme. Msg 93: recuperación de saldo pasadas 72 h de la denuncia (FAQ oficial). Msg 95 reescrito: no existe tarjeta STM exclusiva para mayores de 70 (requisitos de jubilado 55/60 + topes $24.024/$37.752). Msg 102: $52 la hora + recordatorio 5 min antes + compra hasta 5 días antes + AncaPuntos SMS 6006. Msg 97: guía al buscador de multas para el monto.
+
+### Integridad de datos (bug encontrado en esta pasada)
+
+- 23 tarjetas (91–104 y T1–T10) tenían el campo `tramite`/`titulo` desalineado respecto de su texto/link (títulos de otros trámites) → realineados con los temas correctos (coinciden con texto+link+REVISION) y `fuente` alineada con `link` (el pie de tarjeta enlaza `fuente`).
+- Nuevo **T12 «Trámites para personas de 16 y 17 años»** (armado solo con datos ya verificados del catálogo: G1 desde 16 con autorización parental, STM Estudiante, escolares gratis, representación legal de menores).
+- Contadores estáticos 112 → 116 (hero + píldora).
+
+### Verificación
+
+- `node --check` en los 5 scripts (ambos archivos).
+- Navegador (http://localhost:8791): 116 tarjetas de catálogo (+4 paneles UI con clase .card), títulos y textos de 79/81/8/95/102/T12 correctos, hero «116 trámites», fuente del 91 = tarjeta-comun. Sin errores de consola (solo 404 de favicon y del JSON opcional de ediciones, comportamiento previo).
+
+### Archivos
+
+- `Mensajes-Intendencia.html` / `index.html`: 1466929 B, SHA-256 `fc474ed3a64b07d6bd27e47c34317ed06842906db4af78f04e08e820e0edcef1`.
+- Backup previo: `backup/Mensajes-Intendencia-pre-revision-2026-12-17.html` (v4.6.0, SHA `d927fe40…`).
+
+---
+
 ## Infra — 17/12/2026
 
 **Reglas de Firestore simplificadas y desplegadas**

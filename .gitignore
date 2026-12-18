@@ -1,3 +1,9 @@
 backup/
 Mensajes-Intendencia-original.html
 *.log
+# artefactos de herramientas (linkcheck, títulos, hashes, revisión)
+_linkcheck.json
+_titles.json
+hdr11.json
+v400.json
+nul

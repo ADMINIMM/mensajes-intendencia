@@ -17,6 +17,21 @@ Fecha de registro: 2026-12-10 (America/Montevideo)
 ==================================================================
 ==================================================================
 ==================================================================
+REGISTRO v4.7.0 (17/12/2026) — correcciones REVISION + realineación de títulos + T12
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1466929 bytes
+SHA-256: fc474ed3a64b07d6bd27e47c34317ed06842906db4af78f04e08e820e0edcef1
+
+116 mensajes (104 + T1–T12). Correcciones verificadas contra fichas oficiales
+(79/81 horas-academia, 8 Res. 4377/26, 5 tope USD, 4 chapas, 85 vigencia,
+60 unificado, STM tarifas/becas/72h/95 reescrito, 102 $52-h). 23 títulos
+realineados (91–104, T1–T10) + fuente=link. Backup: backup/…-pre-revision-2026-12-17.
+
+Pruebas: node --check 5 scripts; navegador 116 tarjetas de catálogo, títulos
+y textos OK, sin errores de consola.
+
+==================================================================
 REGISTRO v4.6.0 (14/12/2026) — consolidación sin Respuesta breve
 ==================================================================
 Mensajes-Intendencia.html / index.html
