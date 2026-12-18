@@ -1,29 +1,38 @@
 rules_version = '2';
 
+// Reglas Firestore — Mensajes de Intendencia (IM Movilidad)
+// Modelo: "opción B" aceptada — sin Firebase Auth; la protección real es la
+// contraseña de cada perfil (datos cifrados AES-GCM). La página es estática
+// (GitHub Pages) y necesita leer/escribir sus propios documentos.
+
 service cloud.firestore {
   match /databases/{database}/documents {
 
+    // Datos cifrados por perfil (id = hash nombre+PIN).
+    // La página hace get/set/onSnapshot SOLO de su documento (no lista la colección).
+    // delete se permite para mantenimiento/limpieza de docs de prueba.
     match /perfiles/{docId} {
+      allow get, create, update, delete: if true;
       allow list: if false;
-      allow get: if true;
-      allow create, update: if true;
-      allow delete: if true;
     }
 
+    // Reportes de errores: la página solo escribe (id único por reporte).
+    // La revisión se hace desde la consola de Firebase.
     match /errores/{docId} {
-      allow create: if true;
-      allow read, update, delete: if false;
+      allow create, update: if true;
+      allow read, delete: if false;
     }
 
-
+    // Lista compartida de nombres de perfiles (LWW, un solo doc "global").
     match /lista/{docId} {
-      allow read, create, update: if true;
-      allow delete: if true;
+      allow get, create, update: if true;
+      allow list, delete: if false;
     }
 
+    // Log global de cambios: la página solo agrega (append-only).
+    // get/list abiertos para que el asistente revise el historial sin PIN.
     match /global_log/{docId} {
-      allow read: if true;
-      allow create: if true;
+      allow get, list, create: if true;
       allow update, delete: if false;
     }
   }

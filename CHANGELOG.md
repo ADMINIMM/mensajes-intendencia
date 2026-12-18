@@ -7,6 +7,23 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## Infra — 17/12/2026
+
+**Reglas de Firestore simplificadas y desplegadas**
+
+- `firestore.rules` reescrito con comentarios: permissions mínimas por colección
+  (`perfiles`: get/create/update/delete, sin list · `errores`: solo escritura ·
+  `lista`: get/create/update del doc único, sin list/delete · `global_log`: append +
+  lectura para revisión, sin update/delete).
+- Desplegadas con Firebase CLI (`firebase deploy --only firestore:rules --project
+  mensajes-intendencia`) y verificadas por REST con la API key web: create/get/delete
+  de `perfiles` → 200; `list` de `perfiles` y lectura de `errores` → 403 (bloqueado
+  como está diseñado); `list` de `global_log` y get de `lista/global` → 200.
+- *Por qué:* reglas coherentes con lo que la página realmente usa (sync.js: getDoc/
+  setDoc/onSnapshot de un solo doc, addDoc a global_log), sin permisos de más.
+
+---
+
 ## v4.6.0 — 14/12/2026
 
 **Consolidación sin Respuesta breve + viñetas "-" + precio verificado**
