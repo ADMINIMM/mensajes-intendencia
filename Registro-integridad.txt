@@ -17,6 +17,14 @@ Fecha de registro: 2026-12-10 (America/Montevideo)
 ==================================================================
 ==================================================================
 ==================================================================
+REGISTRO v4.7.3 (20/12/2026) — auditoría de contenido + md regenerado
+==================================================================
+index.html / Mensajes-Intendencia.html: sin cambios (SHA v4.7.2 c262064c…).
+mensajes-completos.md: regenerado desde la página — 116 mensajes (104+T12),
+textos exactos, auto-verificación 116/116. Links: 98 únicos → 95 HTTP 200,
+3 con error temporal del sitio confirmadas vigentes vía índice (ninguna muerta).
+
+==================================================================
 REGISTRO v4.7.2 (20/12/2026) — limpieza de código muerto + reglas endurecidas
 ==================================================================
 Mensajes-Intendencia.html / index.html

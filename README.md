@@ -48,6 +48,7 @@ Página única autocontenida (`Mensajes-Intendencia.html`), funciona offline en 
 - `Mensajes-Intendencia-original.html` — referencia v1 (formato `MESSAGES=[…]`).
 - `CHANGELOG.md` / `Registro-integridad.txt` — historia + tamaño/SHA (actualizar en cada cambio).
 - `mensajes-para-reescribir.md` — extracto de textos (entrada del usuario para reescribir).
+- `mensajes-completos.md` — documento maestro; **regenerado desde la página el 20/12/2026** (116 mensajes, textos exactos, links verificados). La página es la fuente única de verdad.
 - `backup/` — copias previas (`Mensajes-Intendencia-pre-edit-2026-12-12.html`, `…-pre-contenido-…`).
 - `scratch/` (perfil abyss): `datos.json`, `texts2.json`, `orig_texts.json`, `lote0..4.json`, `reescritos_lote0.json`, `mensajes_usuario.json`.
 

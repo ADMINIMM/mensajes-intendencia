@@ -7,6 +7,20 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.7.3 - 20/12/2026
+
+**Auditoría de contenido trámite por trámite + `mensajes-completos.md` regenerado**
+
+- Verificación de los 98 URLs únicas de los 116 mensajes: **95 respondieron HTTP 200**; las 3 restantes (`habilitacion/ambulancias`, `exoneracion/patente-vehiculos-electricos`, `solicitud/rebaje-de-cordon`) devolvieron la página de error temporal del sitio al fetch directo, pero están confirmadas como fichas oficiales vigentes vía índice de búsqueda. **Ninguna URL muerta.** Los links del md viejo ya coincidían 100% con la página.
+- `mensajes-completos.md` **regenerado desde los datos de la página** (fuente única de verdad): 116 mensajes (104 + T1–T12; el T12 faltaba en el md), textos exactos, títulos realineados a la v4.7.0 (23 títulos viejos corregidos), auto-verificación: re-parse 116/116 secciones coinciden con la página.
+- Contenido: nada cambiado en la página (su contenido ya venía verificado contra fichas oficiales el 17/12, v4.7.0). El TOS 2026 (PDF oficial) re-confirma las alícuotas de elétricos del msg 5 (3% 0 km / 2,25% usados al 31/12/2025).
+
+### Archivos
+
+- `mensajes-completos.md`: regenerado (v2). `index.html`/`Mensajes-Intendencia.html`: sin cambios (SHA v4.7.2 `c262064c.`).
+
+---
+
 ## v4.7.2 - 20/12/2026
 
 **Limpieza de código muerto + reglas endurecidas**
