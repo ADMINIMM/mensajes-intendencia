@@ -17,6 +17,21 @@ Fecha de registro: 2026-12-10 (America/Montevideo)
 ==================================================================
 ==================================================================
 ==================================================================
+REGISTRO v4.8.0 (20/12/2026) — edición editorial mayor + «Más información» en los 116
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1461309 bytes
+SHA-256: 9dd7271a5b7596c82853e24c1f4430df6832b2fe8f5de2a57af5ba451452a28a
+
+Solo globalThis.DATOS + VERSION "4.8.0" (sin estilos/lógica/interfaz).
+Reescrituras: msgs 5, 85, 92, 94, 104. ~40 correcciones puntuales
+(plazos de descargos, cronograma taxímetros, Soriano 1372, CGM 1950 8780,
+años de vigencia, siglas, «usted» en 79/81, STM, Decreto 295/026,
+T5/T7/T12). Los 116 mensajes terminan con «Más información: <URL oficial>».
+mensajes-completos.md regenerado desde DATOS: 116/116. node --check OK.
+Backup: backup/…-pre-v480-2026-12-20.
+
+==================================================================
 REGISTRO v4.7.3 (20/12/2026) — auditoría de contenido + md regenerado
 ==================================================================
 index.html / Mensajes-Intendencia.html: sin cambios (SHA v4.7.2 c262064c…).

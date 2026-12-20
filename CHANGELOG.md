@@ -7,6 +7,52 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.8.0 - 20/12/2026
+
+**Edición editorial mayor verificada en la web oficial + «Más información» en los 116 mensajes**
+
+Solo `globalThis.DATOS` y la versión (`VERSION: "4.8.0"`): sin cambios de estilos, lógica ni interfaz.
+
+### Reescrituras completas (5)
+
+- **Msg 5 (exoneración eléctricos):** TOS 2026/2027 — 0 km 3% (<USD 19.000) / 4% (19.001–25.000) / 5% (>25.000) desde enero 2027; empadronados 2026 mantienen 3% sobre valor 0 km sin IVA; hasta 2025, 2,25%.
+- **Msg 85 (renovación de licencia):** escala de vigencia por edad del art. D.554 completa (amateur y profesional, tope de los 75 años); convenios 3.1.1 no bloquean, 4.2.1 se abonan completos.
+- **Msg 92 (STM Jubilado):** pasividades BPS / Fuerzas Armadas / Policial, topes $24.024 / $37.752 (2026), escala oficial STM de emisión y reposición, tarifas $14 / $23 (ajuste del 05/01/2026).
+- **Msg 94 (STM Estudiante):** gratuidad solo en líneas urbanas, categorías A/B por edad y beca, cupos mensuales, escolares (túnica y moña públicas / uniforme + distintivo «escolar» privados), escala STM.
+- **Msg 104 (multas):** descargo 10 días desde la notificación (IM) / 10 corridos (MTOP); Decreto 295/026 (25/11/2026, modifica art. 7 del Decreto 303/023): 50% al contado antes de la 1.ª cuota de patente del año siguiente, excluidas faltas graves de seguridad vial; régimen extraordinario Sucive 2026 (50% / 30%, 5 cuotas bimestrales sin interés y sin entrega inicial).
+
+### Correcciones puntuales (~40 mensajes)
+
+- Plazos: descargos «10 días» sin «hábiles» (msgs 27, 72, 104); permiso SOA «5 días corridos» (msg 15).
+- Taxímetros (msg 18): cronograma 2026 cerrado el 24/07/2026; consultas a administracion.transporte@imm.gub.uy y 1950 internos 9280/9276/9272; LATU desarrollado.
+- Ingreso a Atención a la Ciudadanía: por Soriano 1372 (msgs 10, 38).
+- Guinche (msg 97): teléfono oficial del Centro de Gestión de Movilidad 1950 8780 (era 5100); consulta de multas en Sucive / consultainfracciones.
+- Año de vigencia en importes: $362, $336, $329, $1.271,09, $760, $270, $1.301, $2.393, $2.627, $3.032/$1.082/$593, $5.084,34, $3.304,82 + $41.826, $1.675 (msgs 1, 4, 6, 7, 11, 18, 19, 23, 24, 34, 39, 41, 42, 56, 57, 62, 66, 79–83, 86, 87, 90, T7).
+- Siglas desarrolladas: SUCTA, TOTID, DNIC, DNPC, VUCE, STX/STU/SES, DIV.
+- Trato «usted» en msgs 79 y 81 (quedaba voseo); requisitos del práctico con vehículo particular (msgs 79, 80: acompañante mayor de 21 años, licencia de igual o superior categoría con 2 años de antigüedad).
+- STM: msg 93 escala oficial de reposición; msg 95 «e ingresos por debajo de los topes» + fecha de tarifas; msg 102 fecha de tarifas.
+- Msg 8: el correo de registro de academias no está habilitado durante la suspensión (Res. 4377/26).
+- Encabezados «Importante» fuera (msgs 33, 71, T5).
+- Costos no publicados por la fuente oficial → «consultar con el área responsable» (msgs 68, 74, 78).
+- T5: la academia no es obligatoria en A (15 horas también particulares) ni en G1/G2; T12: refrendo G1 por patria potestad (padre y madre) o tutela (tutor), fuera línea de escolares y «Registro de Conductores».
+
+### «Más información» en los 116
+
+- Los 116 mensajes terminan ahora dentro de su texto con `Más información: <URL oficial>` (el enlace específico del trámite, campo `link`/`fuente` de DATOS).
+
+### Verificación
+
+- Edición por script con reemplazos exactos y assertion de conteo (falla si algún texto difiere del esperado); `node --check` en los 5 scripts inline; DATOS re-parseado como JSON válido.
+- `mensajes-completos.md` regenerado desde DATOS: 116/116 mensajes coinciden texto a texto con la página; `index.html` y `Mensajes-Intendencia.html` idénticos byte a byte (1461309 B).
+
+### Archivos
+
+- `index.html` / `Mensajes-Intendencia.html`: 1461309 B, SHA-256 `9dd7271a5b7596c82853e24c1f4430df6832b2fe8f5de2a57af5ba451452a28a`.
+- `mensajes-completos.md`: regenerado (versión 3 del documento).
+- Backup previo: `backup/…-pre-v480-2026-12-20.*` (index, Mensajes-Intendencia, md, AUDITORIA, CHANGELOG).
+
+---
+
 ## v4.7.3 - 20/12/2026
 
 **Auditoría de contenido trámite por trámite + `mensajes-completos.md` regenerado**
