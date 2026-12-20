@@ -17,6 +17,33 @@ Fecha de registro: 2026-12-10 (America/Montevideo)
 ==================================================================
 ==================================================================
 ==================================================================
+==================================================================
+==================================================================
+==================================================================
+REGISTRO v4.9.2 (20/12/2026) — cierre: micro-ajustes finales (60/63/71/73/89/T5) y paridad 116/116
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1466886 bytes
+SHA-256: 40be58ab7e28814eda9cd745f302c28bec1579b1bfc867e339a2b8e89f46c099
+mensajes-completos.md: regenerado desde DATOS (116/116 idénticos a la página)
+Detalle: AUDITORIA.md sección «Cierre v4.9.2» + CHANGELOG.md v4.9.2
+
+REGISTRO v4.9.1 (20/12/2026) — parche puntual: correcciones seguras y unificaciones verificadas
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1466855 bytes
+SHA-256: 89938c1ef08f3fc07c83776b73d7299b696ef7df31c65ba432312a5bbd30aa10
+mensajes-completos.md: regenerado desde DATOS (116/116 idénticos a la página)
+Detalle: AUDITORIA.md sección «Parche v4.9.1» + CHANGELOG.md v4.9.1
+
+REGISTRO v4.9.0 (20/12/2026) — capa de auditoría del Documento Maestro v6
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1465963 bytes
+SHA-256: 5fac773567d8bb00a6e651f20a157a2df7f2a41487b6a22987f9b1945af433d3
+mensajes-completos.md: regenerado desde DATOS (116/116 idénticos a la página)
+Detalle: AUDITORIA.md sección v4.9.0 + CHANGELOG.md v4.9.0
+
 REGISTRO v4.8.2 (20/12/2026) — cierre puntual: enlace 75-79 verificado, viaje comun STM, 80 o mas
 ==================================================================
 Mensajes-Intendencia.html / index.html

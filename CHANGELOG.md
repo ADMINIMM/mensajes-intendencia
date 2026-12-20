@@ -7,6 +7,87 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.9.2 - 20/12/2026
+
+**Cierre: micro-ajustes finales (msgs 60, 63, 71, 73, 89, T5) y paridad 116/116**
+
+Solo `globalThis.DATOS` y la versión (`VERSION: "4.9.2"`): sin cambios de UI ni del handler de copiado; los 17 mensajes `pendiente` quedan intactos.
+
+1. **Msg 73:** fuera la referencia interna «(mensaje 74)» → «corresponde tramitar el permiso de obra en la vía pública».
+2. **T5:** «los mensajes de examen práctico particular y de cada categoría» → «los requisitos del examen práctico particular y de la categoría correspondiente».
+3. **Msg 63:** «certificado de resultancia de autos (el formulario lo firma uno de los herederos…) o certificado notarial de presuntos herederos (el formulario lo firman todos)» — quienes firman es el formulario (criterio msg 89; fichas SCRV 03/11/2026).
+4. **Msg 71 unificado con msg 70:** la guía de convenios (08/10/2026) fija una regla única —«pagar la primera cuota dentro de los 3 días hábiles siguientes a la suscripción»— sin distinguir patente/multas → «Abonar la primera cuota dentro de los 3 días hábiles siguientes a la suscripción del convenio» (antes: «al momento de formalizar»).
+5. **Msgs 71/89:** línea en blanco entre bullets (espaciado uniforme).
+6. **Msg 60:** fuera «y descargar previamente la aplicación Sucive» del día del examen práctico — la ficha de categoría A (21/10/2026) ata la app al examen médico en clínica habilitada («Antes de ir a la clínica médica deberás descargar la app de Sucive»), etapa ya superada en el práctico; el alcance queda en T8.
+
+### Verificación
+
+- Script de edición con asserts de conteo (todos pasaron); validación: 116 mensajes, colas «Más información» 116/116, `$`→«2026», paréntesis balanceados, cero asteriscos, cero «Política Criminal», **0 referencias de operador** (`mensaje \d+` / `msg \d+` / `los mensajes de`), 17 `pendiente` intactos, espaciado 71/89 OK.
+- `mensajes-completos.md` regenerado (versión 8): **116/116** idénticos a la página; ambos HTML byte a byte idénticos.
+
+### Archivos
+
+- `index.html` / `Mensajes-Intendencia.html`: 1466886 B, SHA-256 `40be58ab7e28814eda9cd745f302c28bec1579b1bfc867e339a2b8e89f46c099`.
+- `mensajes-completos.md`: regenerado (versión 8).
+- `AUDITORIA.md`: sección «Cierre v4.9.2».
+- Backup previo: `backup/…-pre-v492-2026-12-20.*`.
+
+---
+
+## v4.9.1 - 20/12/2026
+
+**Parche puntual: correcciones seguras + unificaciones verificadas contra ficha/norma oficial (20/12/2026)**
+
+Solo `globalThis.DATOS` y la versión (`VERSION: "4.9.1"`): sin cambios de estilos, lógica ni interfaz.
+
+1. **Correcciones seguras:** msg 101 (MIDES = Ministerio de Desarrollo Social; «la tarjeta de descuentos»); msg 77 («estén vigentes» + título/apertura «tratamiento tributario»); msg 74 («Unidades Reajustables (UR)» / «TOTID»); msg 56 («acérquese» + 15 horas categoría A, particulares o por academia, desde la solicitud); msg 89 (CRA lo firma un heredero / presuntos herederos firman todos); msgs 27 y 71 (bloque «Tenga en cuenta» único); msg 73 (1950 3870 / ingenieria.transito@imm.gub.uy + puntero a obra del msg 74); msg 66 (excepción convenios 3.1.1); T3 (URL `tramites.montevideo.gub.uy/tramites-y-tributos`); portada del md (versión 7 / 4.9.1).
+2. **Verificado contra fuente oficial (sin adivinar):** escalas TGS vs STM son distintas por fuente (ficha TGS 21/10/2026: 1/2/4/6 vs tabla STM: 1/2/2/4/4/6) → msg 96 agrega «el importe del boleto común de referencia se confirma en el Centro STM»; acompañante «mayor de 21 años» confirmado solo en fichas A (21/10/2026) y discapacidad (18/09/2026) → msgs 41/83 (fichas sin ese requisito) sin cambio; SDI+fallecimiento → primero desafectación (MEF <5 años Ley 13.102 / certificado notarial Dec. 22.515) y luego entrega transitoria (ficha 03/11/2026) → msgs 16/90 alineados; TOS 2027: franjas 0 km «VM sin IVA», usados 2026 «valor 0km sin IVA», usados ≤2025 «valor de mercado» (art. 7, sin IVA) → msg 5 alineado + título «Régimen de patente»; Dec. 295/026 art. 23 confirma códigos **4.2.2** (no 4.2.1) → msg 104 correcto; fecha de cierre del régimen extraordinario 2026 **no publicada** (TOS 2027 y home SUCIVE, 20/12/2026) → msg 104 agrega «la vigencia se confirma en www.sucive.gub.uy»; slug 75–79 del msg 85 verificado abriéndolo (act. 05/10/2026, «instituciones habilitadas») → sin cambio; señalización 10 UR por única vez (ficha 05/12/2025) → msg 36 alineado con msg 35; 90 días msg 11 (Art. 20 Dec. 31.688) vs msg 33 (art. 411 TOTID, multa = un año de patente) conviven como trámites distintos → sin cambio; msg 27: el trámite «vuelve a estar disponible el 9 de enero de 2027» (ficha 16/12/2026) y el plazo IM es «10 días» sin calificación de hábiles; msg 70 primera cuota «dentro de los 3 días hábiles siguientes a la suscripción» (ficha convenios); msg 94 «constancia de domicilio expedida por su centro de estudio» correcto + «CAI» desarrollado; app Sucive = requisito solo para examen en clínica habilitada (f79/f85/f86) → fuera el paréntesis de msgs 56/61/82/83 (examen en IM, ficha sin mención); T12 + mención TGS.
+3. **Asteriscos markdown fuera:** la página renderiza verbatim y el botón «Copiar» copia sin transformar → los `**`/`*` (19 msgs: 11, 12, 21, 28, 37, 50, 51, 78, T1–T11) se eliminaron para que el copiado a WhatsApp quede limpio.
+
+### Verificación
+
+- Script de edición con asserts de conteo (todos pasaron); validación: 116 mensajes, colas «Más información» 116/116, `$`→«2026», paréntesis balanceados, cero asteriscos, cero «Política Criminal».
+- `mensajes-completos.md` regenerado: **116/116** idénticos a la página; ambos HTML byte a byte idénticos.
+
+### Archivos
+
+- `index.html` / `Mensajes-Intendencia.html`: 1466855 B, SHA-256 `89938c1ef08f3fc07c83776b73d7299b696ef7df31c65ba432312a5bbd30aa10`.
+- `mensajes-completos.md`: regenerado (versión 7).
+- `AUDITORIA.md`: sección «Parche v4.9.1» con URLs, fechas y citas literales.
+- Backup previo: `backup/…-pre-v491-2026-12-20.*`.
+
+---
+
+## v4.9.0 - 20/12/2026
+
+**Capa de auditoría del Documento Maestro v6: reescrituras y correcciones verificadas contra fuentes oficiales (20/12/2026)**
+
+Solo `globalThis.DATOS` y la versión (`VERSION: "4.9.0"`): sin cambios de estilos, lógica ni interfaz. El campo `estado` (ok/pendiente/bloqueado) es metadato: no se renderiza en la página.
+
+1. **Reescrituras contra ficha oficial verificada:** msg 5 (eléctricos, TOS 2027 literal; hueco U$S 19.000 → derivar), 63 (cambio de motor o de block, act. 03/11/2026), 66 (cambio de nombre persona trans, act. 08/10/2026), 74 (obra en la vía pública, act. 18/12/2026), 75 (guinche, act. 04/12/2025), 77 (taxímetro/remise sin exención 100%), 90 (desafectación SDI, act. 03/11/2026), 93 (STM sin bloqueo telefónico), 96 (Tarjeta de Gestión Social TGS, act. 21/10/2026), 101 (Credencial Verde, act. 01/06/2026).
+2. **Decreto 295/026 (msg 104):** exclusiones con códigos literales (2.6, 3.1.2, 4.3.1, 4.2.2, 4.8, 4.9.1, 4.9.2, 13.3D, 21.3.1) + exceso con respaldo fotográfico + siniestros con lesionados/fallecidos; fuera la afirmación de msg 26 de que 3.1.1 «no accede a descuentos».
+3. **Plazos no respaldados fuera:** «180 días corridos» (msgs 60, 61, 79, T4) y «5 días corridos» del permiso (msgs 15, 69 → 96 h, una sola vez, sin prórroga, TOS 2027 art. 41). Clases: «se aprueban a partir de la fecha de la solicitud del trámite; las tomadas antes no se validan».
+4. **SOA (msgs 88, 89, T9):** «con los datos del vehículo» (Art. 27 Ley 18.412); fuera «a nombre del nuevo titular/herederos». Msg 88: fuera «30 días» → «se confirma con el área responsable».
+5. **Licencias:** msg 83 antigüedades por tabla oficial node/97154 (C=1, D=3, E=2, F/G3=3 años; B/H sin) y antecedentes → confirmar; msg 56 teórico se agenda tras el pago con comprobante; msg 39 fuera comprobante de reserva DNIC; msg 41 fuera «mayor de 21 años» del acompañante; msg 8 «ciudadano natural o residente legal con más de 3 años» y fuera el correo de registro; msgs 14/54/T12 representación de menores por trámite.
+6. **Convenios (msgs 70, 71, T10):** convenios de multas separados de los de patente; un convenio por cada multa.
+7. **STM:** msg 92 fuera «(excepto pensiones por invalidez)»; msg 93 denuncia en Local de Atención al Usuario + saldo a 72 h; msg 94 combinación metropolitana/urbana (dos tarjetas, CAI); msg 102 fuera «sin costo adicional de gestión» (mensaje/llamada según plan) y tiempo contado desde la confirmación del sistema; T5 listado de academias (octubre 2025) → confirmar con Contralor.
+8. **Varios:** msg 9/75 datos del guinche solo nombre/CI/dirección + «no garantiza retiro inmediato»; msg 11 plazo 90 días alineado (Art. 20 Dec. 31.688); msg 27 interrupción 31/12/2026–09/01/2027; msg 52 «titular 1»; msg 26 coherencia; T1 horarios Contralor de Conductores (L–V 08:15–15:00; Despacho 08:15–14:00); T2 cancelación SAE → confirmar; T8 app Sucive = requisito antes del examen médico (PUNC); T11 fuera correo de academias.
+9. **Enlaces muertos (≥4 intentos, coincidente con REVISION-mensajes.md):** reemplazados por ficha verificada (63, 66, 69→sucive.gub.uy, 74, 75→guinche, 77→TOS 2027, 78→auto-al-dia, 96→TGS, 101→credencial-verde) o portal general con PENDIENTE (62, 64, 65, 67, 68, 73).
+
+### Verificación
+
+- Script de edición con asserts de conteo sobre textos exactos (todos pasaron); validación: 116 mensajes, 116/116 con «Más información: https://...», todo mensaje con `$` incluye «2026», cero paréntesis desbalanceados, cero «Política Criminal», cero restos de «180 días corridos»/«5 días corridos»/«1950 5050»/correo de academias.
+- `mensajes-completos.md` regenerado desde DATOS: **116/116** coinciden texto a texto con la página; ambos HTML idénticos.
+
+### Archivos
+
+- `index.html` / `Mensajes-Intendencia.html`: 1465963 B, SHA-256 `5fac773567d8bb00a6e651f20a157a2df7f2a41487b6a22987f9b1945af433d3`.
+- `mensajes-completos.md`: regenerado (versión 6 del documento).
+- `AUDITORIA.md`: sección v4.9.0 con URLs, fecha de consulta y citas literales; lista PENDIENTE (17) y correcciones de v6 descartadas.
+- Backup previo: `backup/…-pre-v490-2026-12-20.*`.
+
+---
+
 ## v4.8.2 - 20/12/2026
 
 **Cierre puntual: enlace 75–79 verificado, importe del viaje común STM, «80 años o más», paréntesis msg 18**
