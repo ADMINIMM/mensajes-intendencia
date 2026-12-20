@@ -20,6 +20,18 @@ Fecha de registro: 2026-12-10 (America/Montevideo)
 ==================================================================
 ==================================================================
 ==================================================================
+REGISTRO v4.9.3 (20/12/2026) — barrido final: pulido (T10/89/T12/94/T7/83/85/86/87/71) y paridad 116/116
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1467760 bytes
+SHA-256: 4f26b045ad3db9b3dcccf1d5b7dee107092d7a681205b4c57bbf9908a20c184f
+mensajes-completos.md: regenerado desde DATOS (versión 9, 116/116 idénticos a la página)
+Solo globalThis.DATOS + VERSION "4.9.3"; UI, handler de copiado y diseño sin cambios.
+Msg 27 intacto (fecha 20/12/2026 <= 09/01/2027); sin tarifas 2027 publicadas -> todo «valor 2026».
+Los 17 pendiente siguen pendientes (sin ficha oficial nueva). Msg 17 sin cambio (ficha sin IVA).
+Backup previo: backup/*.pre-final-2026-12-20.*
+Detalle: AUDITORIA.md sección «Cierre v4.9.3» + CHANGELOG.md v4.9.3
+
 REGISTRO v4.9.2 (20/12/2026) — cierre: micro-ajustes finales (60/63/71/73/89/T5) y paridad 116/116
 ==================================================================
 Mensajes-Intendencia.html / index.html

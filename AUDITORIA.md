@@ -2,6 +2,51 @@
 
 **Fecha:** 14/12/2026 · **Versión auditada:** v4.5.1
 
+## Cierre v4.9.3 (20/12/2026) — barrido final
+
+Solo `globalThis.DATOS` + `VERSION: "4.9.3"`; sin cambios de UI ni del handler de copiado. Fecha actual del sistema: **20/12/2026** (≤ 09/01/2027 → aviso de msg 27 intacto).
+
+### Ajustes seguros (sección 2)
+
+- **T10:** bloque aparte «Reglas generales de convenios (patente y multas):» — primera cuota en 3 días hábiles (patente y multas); constancia de domicilio solo en convenios de patente.
+- **Msg 89:** «Según la etapa sucesoria (presentar una de estas dos opciones):» ante CRA / presuntos herederos; último bullet → «Formulario de transferencia completo.» (sin duplicar la firma); fotocopias de cédulas unificadas en el bullet general.
+- **T12:** fuera la línea en blanco extra antes de «Otros trámites».
+- **Msg 94:** «Centro de Atención Integral (CAI)» → «Centro de Atención Integral STM» (acrónimo resuelto).
+- **T7:** prefijo «- » en los 4 sub-ítems del punto 2.
+- **Ortografía:** «septiembre» → «setiembre» (msg 103; 0 mezclas restantes en los 116).
+
+### Verificaciones contra fuentes oficiales (20/12/2026)
+
+- **Msg 85 — los 4 slugs verificados abriéndolos, ninguna intercambiada ni rota:** ≤74 → ficha 16/12/2026 «hasta 74 años inclusive»; 75–79 clínica → `...-con-patologias-restrictivas-y` responde a «con examen médico realizado en instituciones habilitadas» (05/10/2026); 75–79 IM → «hasta 79 años inclusive, con códigos 4, 24, 31 y/o 37… examen médico en la Intendencia» (18/09/2026); ≥80 → «a partir de 80 años… examen médico en la Intendencia» (29/09/2026). **Aranceles** (fichas ≤74/75–79/≥80): «Renovación hasta 10 años de vigencia: $3.032», «hasta 5 años: $1.082», «hasta 2 años para personas diagnosticadas con diabetes: $593» → tramos explícitos en msg 85: 6–10 años = $3.032; 1–5 años = $1.082.
+- **Msg 83:** la ficha de aspirante profesional (17/12/2026) no publica arancel de renovación; rige la **tabla única 2026** (RENOV_10 $3.032 / RENOV_5 $1.082 / REN_DIAB $593, la misma de msg 85) → escala aclarada en msg 83 («según vigencia otorgada»).
+- **Msg 86:** la ficha de homologación A/G1/G2 dice «Para hacer el trámite no podés tener multas de tránsito impagas o convenios atrasados» + notas Decretos 303/023 y 18/026 (4.2.1 abona en totalidad; 3.1.1 ya no bloquea) → agregado el bullet de deudas con excepción 3.1.1.
+- **Msg 87:** misma regla de deudas (fichas de homologación) → fuera «en ningún departamento» (no consta) y agregada la excepción 3.1.1. **Constancia de domicilio:** no consta en la ficha de homologación → «el requisito aplicable y los documentos válidos se confirman con el Servicio de Contralor de Conductores (conductores@imm.gub.uy)».
+- **App Sucive (msgs 62/79/80/81/85/86/87):** las fichas la exigen «Antes de ir a la clínica médica» (f79/f85/f86) — sin excepción publicada → precisado «antes de concurrir al examen médico en clínica habilitada» (79/80/81, siempre clínica) y «…en clínica habilitada, cuando corresponda» (62/85/86/87, examen mixto IM/clínica).
+- **Msg 71:** la guía de convenios (08/10/2026) aplica la misma regla a patente y multas: «pagar la primera cuota dentro de los 3 días hábiles siguientes a la suscripción. En caso de no abonarla, tendrás que agendarte nuevamente y volver a hacer el convenio» → agregada la consecuencia literal en msg 71.
+- **Msg 17:** la ficha de inspección anual de ambulancias (09/11/2026) dice «Costo: $1675» **sin** mencionar IVA → **sin cambio** (no se unifica «IVA incluido»; msgs 18/19/34 conservan su «IVA incluido» verificado en sus fichas).
+- **Msg 27:** fecha actual 20/12/2026 ≤ 09/01/2027 → aviso de mantenimiento intacto.
+
+### Pendiente de publicación 2027 (sin actualizar)
+
+No hay resolutions IM 2027 publicadas al 20/12/2026 para chapas/libretas/duplicados (msgs 2, 14, 15, 64, 65, 88, 89…), licencias (79–87), inspecciones anuales (17–19, 34), timbre profesional, ausente ($696), STM (91–96), estacionamiento tarifado (102) ni cronogramas 2027 (18/19/34) → todo permanece en «valor 2026». El **TOS 2027** (patente) fue publicado el 09/12/2026 (Congreso de Intendentes) pero rige a partir del ejercicio 2027: msg 5 ya lo identifica como «Ejercicio 2027»; el resto de mensajes con patente sigue en 2026 hasta que arranque el ejercicio. El régimen extraordinario 2026 (msg 104) sigue «transitorio» con vigencia a confirmar en SUCIVE.
+
+### Los 17 `pendiente` (sin cierre posible hoy)
+
+Reprobeados los que apuntan a la genérica `/tramites-y-tributos` (62, 64, 65, 67, 68, 73): todos los slugs específicos probados responden 404 → **siguen pendientes**; no se inventaron fichas ni requisitos. Igual para 2, 5, 23, 53, 66, 74, 75, 88, 101, T2, T5.
+
+### Barrido de enlaces (125 URLs únicas de DATOS)
+
+- **0 muertas (0 404/410/5xx reales).** 26 con contenido real (200), 83 con HTTP 200 «SHELL» (portal tramites degradado intermitente, known issue; no son enlaces rotos), 15 «ERR» por fallo de red transitorio sobre el portal degradado → todos reintentados/verificados 200 (incl. `node/59032` = 200 «Formulario de inscripción para la Credencial Verde», `patente-de-rodados-por-secuestro-judicial` = 200 ficha 16/04/2026, `supletorio-de-motor` y `cambio-de-motor-o-de-block` = 200 fichas 03/11/2026).
+- El único «404» del barrido fue **artefacto de extracción**: msg 62 menciona en el cuerpo `...Paso1.xhtml,` (URL seguida de coma); la URL limpia responde 200.
+- Hallazgo reportado (sin cambio): 4 URLs truncadas en el campo **`fuente`** (metadato no renderizado por la UI, igual que `estado`): `...exoneracion/patente-por-antigued`, `...solicitud/licencia-de-conducir-cat`, `...solicitud/licencia-de-conducir-pro`, `...solicitud/revalida-de-licencia-de-c`. Sus `link` (los que sí renderiza la página) están completos y verificados.
+- Los 4 slugs de msg 85 por franja etaria verificados abriéndolos: 200, títulos correctos, ninguna intercambiada.
+
+### Paridad
+
+`index.html` = `Mensajes-Intendencia.html` (byte a byte, 1467760 B, SHA-256 `4f26b045ad3db9b3dcccf1d5b7dee107092d7a681205b4c57bbf9908a20c184f`); `mensajes-completos.md` regenerado (versión 9): **116/116**.
+
+---
+
 ## Cierre v4.9.2 (20/12/2026) — micro-ajustes finales
 
 Solo `globalThis.DATOS` + `VERSION: "4.9.2"`; sin cambios de UI ni del handler de copiado; los 17 mensajes `pendiente` quedan intactos.

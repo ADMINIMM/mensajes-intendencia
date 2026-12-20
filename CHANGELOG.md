@@ -7,6 +7,39 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.9.3 - 20/12/2026
+
+**Barrido final: pulido (T10, Msg 89, T12, Msg 94, T7, Msg 83/85/86/87/17/71) y paridad 116/116**
+
+Solo `globalThis.DATOS` y la versión (`VERSION: "4.9.3"`): sin cambios de UI ni del handler de copiado. Fecha del sistema 20/12/2026 → aviso de msg 27 intacto; sin tarifas 2027 publicadas por IM al 20/12/2026 → todo permanece «valor 2026» (bloque «Pendiente de publicación 2027» en `AUDITORIA.md`).
+
+1. **T10:** bloque aparte «Reglas generales de convenios (patente y multas):» — primera cuota en 3 días hábiles (patente y multas); constancia de domicilio solo en patente.
+2. **Msg 89:** CRA y certificado notarial de presuntos herederos presentados como alternativas («Según la etapa sucesoria (presentar una de estas dos opciones):»); último bullet → «Formulario de transferencia completo.»; fotocopias de cédulas unificadas.
+3. **T12:** fuera la línea en blanco extra antes de «Otros trámites».
+4. **Msg 94:** «Centro de Atención Integral (CAI)» → «Centro de Atención Integral STM».
+5. **T7:** prefijo «- » en los 4 sub-ítems del punto 2.
+6. **Ortografía:** «septiembre» → «setiembre» (msg 103; 0 mezclas en los 116).
+7. **Msg 71:** consecuencia literal de la guía de convenios 08/10/2026 («si no se abona, deberá agendarse nuevamente y rehacer el convenio»).
+8. **Msg 83:** escala de renovación profesional según vigencia otorgada ($3.032 hasta 10 años / $1.082 hasta 5 / $593 diabetes) — tabla única 2026.
+9. **Msg 85:** tramos de arancel explícitos (6–10 años $3.032; 1–5 años $1.082); los 4 slugs por franja verificados abriéndolos (16/12, 05/10, 18/09 y 29/09/2026), ninguna intercambiada ni rota.
+10. **Msg 86:** agregado control de deudas + excepción 3.1.1 (ficha de homologación). **Msg 87:** fuera «en ningún departamento», excepción 3.1.1 y constancia de domicilio remitida al área (no consta en la ficha).
+11. **App Sucive precisada** en msgs 62/79/80/81/85/86/87 («antes de concurrir al examen médico en clínica habilitada», con «cuando corresponda» donde el examen puede ser en la IM).
+12. **Msg 17 sin cambio:** la ficha de ambulancias (09/11/2026) dice «$1675» sin mencionar IVA → no se unifica «IVA incluido».
+
+### Verificación
+
+- Script de edición con asserts de conteo (todos pasaron); validación: 116 mensajes, colas «Más información» 116/116, `$`→«2026», paréntesis balanceados, cero asteriscos, cero «Política Criminal», cero «septiembre», cero referencias de operador (`mensaje \d+` / `msg \d+` / `los mensajes de`), exactamente 1 triple salto por mensaje (separator de apertura), cero bullets duplicados, 17 `pendiente` intactos.
+- `mensajes-completos.md` regenerado (versión 9): **116/116** idénticos a la página; ambos HTML byte a byte idénticos.
+
+### Archivos
+
+- `index.html` / `Mensajes-Intendencia.html`: 1467760 B, SHA-256 `4f26b045ad3db9b3dcccf1d5b7dee107092d7a681205b4c57bbf9908a20c184f`.
+- `mensajes-completos.md`: regenerado (versión 9).
+- `AUDITORIA.md`: sección «Cierre v4.9.3» + bloque «Pendiente de publicación 2027».
+- Backup previo: `backup/…-pre-final-2026-12-20.*` (6 archivos).
+
+---
+
 ## v4.9.2 - 20/12/2026
 
 **Cierre: micro-ajustes finales (msgs 60, 63, 71, 73, 89, T5) y paridad 116/116**

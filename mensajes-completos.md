@@ -1,16 +1,15 @@
 # Mensajes del Call Center — Intendencia de Montevideo
 
-**Documento maestro consolidado — versión 8**
+**Documento maestro consolidado — versión 9**
 **Fecha de armado:** 20/12/2026
-**Base:** datos de la página publicada (`index.html` / `Mensajes-Intendencia.html`, v4.9.2 — `globalThis.DATOS`). La página es la fuente única de verdad: este documento se regeneró desde ella para que ambos tengan exactamente la misma información.
+**Base:** datos de la página publicada (`index.html` / `Mensajes-Intendencia.html`, v4.9.3 — `globalThis.DATOS`). La página es la fuente única de verdad: este documento se regeneró desde ella para que ambos tengan exactamente la misma información.
 
 ## Estado de verificación (20/12/2026)
 
-- **116 mensajes** (104 numerados + T1–T12), regenerados texto a texto desde `globalThis.DATOS` de la página v4.9.2.
+- **116 mensajes** (104 numerados + T1–T12), regenerados texto a texto desde `globalThis.DATOS` de la página v4.9.3.
 - **Los 116 mensajes terminan dentro de su texto con `Más información: <URL oficial>`** (enlace específico del trámite).
-- **v4.9.2** (ver `AUDITORIA.md` y `CHANGELOG.md`): micro-ajustes finales — msg 73 (fuera referencia interna «mensaje 74»), T5 (fuera «los mensajes de»), msg 63 (quienes firman es el formulario: criterio msg 89), msg 71 (primera cuota «dentro de los 3 días hábiles siguientes a la suscripción», regla general de la guía de convenios 08/10/2026 que aplica también a multas), msgs 71/89 (línea en blanco entre bullets), msg 60 (fuera «descargar previamente la aplicación Sucive» en la etapa práctica: la app se exige antes del examen médico en clínica habilitada, ficha 21/10/2026; queda cubierta por T8). Los 17 mensajes `pendiente` quedan intactos.
-- **v4.9.1**: correcciones seguras y unificaciones verificadas (detalle en `AUDITORIA.md`); fuera asteriscos markdown (WhatsApp-safe).
-- **v4.9.0**: capa de auditoría del Documento Maestro v6 (reescrituras, códigos literales Decreto 295/026, TGS, Credencial Verde, enlaces muertos reemplazados).
+- **v4.9.3** (ver `AUDITORIA.md` y `CHANGELOG.md`): barrido final — T10 (reglas generales de convenios aparte), msgs 89 (CRA/presuntos herederos como alternativas), T12 (espaciado), msg 94 (CAI resuelto), T7 (sub-ítems con «- »), «setiembre» unificado (msg 103), msg 71 (consecuencia literal de la guía de convenios), msg 83 (escala de renovación profesional), msg 85 (tramos de arancel 6–10 / 1–5 años; 4 slugs verificados), msg 86 (control de deudas + 3.1.1), msg 87 (deudas sin «en ningún departamento» + constancia de domicilio al área), app Sucive precisada en msgs 62/79/80/81/85/86/87. Msg 17 sin cambio (la ficha de ambulancias no menciona IVA). Msg 27 con aviso intacto (fecha ≤ 09/01/2027). Los 17 `pendiente` siguen pendientes (sin ficha nueva publicada).
+- **v4.9.2 / v4.9.1 / v4.9.0**: micro-ajustes, correcciones verificadas y capa de auditoría v6 (detalle en `AUDITORIA.md`).
 - Los textos de este documento son **exactamente** los de la página (texto a texto); cualquier diferencia futura se corrige en la página y se regenera aquí.
 
 ## Reglas editoriales para futuras correcciones
@@ -27,7 +26,7 @@
 
 **Contenido consolidado**
 Mensajes: 116 (104 numerados + T1–T12)
-Versión de página: 4.9.2 (20/12/2026)
+Versión de página: 4.9.3 (20/12/2026)
 
 ---
 
@@ -1862,7 +1861,7 @@ Referente a su consulta, le comunico cómo tramitar el cambio de categoría en s
 
 Qué necesita:
 
-- Licencia uruguaya vigente y cédula de identidad o pasaporte en buen estado (descargue la aplicación Sucive antes de concurrir).
+- Licencia uruguaya vigente y cédula de identidad o pasaporte en buen estado (descargue la aplicación Sucive antes de concurrir al examen médico en clínica habilitada, cuando corresponda).
 
 - Examen médico según la categoría a la que asciende: si es amateur (ej. de G1/G2 a A), en clínica habilitada por la IM; si es profesional (B, C, D, E, F, H) o moto G3, en la Intendencia de Montevideo llevando impresos análisis de sangre (glicemia, perfil lipídico y VDRL), análisis de orina simple con vigencia menor a 6 meses y carné de vacuna antitetánica vigente.
 
@@ -2100,7 +2099,7 @@ Qué necesita:
 
 - Datos del vehículo (matrícula y padrón) o documento de identidad de la persona infraccionada (si la multa está asociada a la persona).
 
-- Abonar la primera cuota dentro de los 3 días hábiles siguientes a la suscripción del convenio.
+- Abonar la primera cuota dentro de los 3 días hábiles siguientes a la suscripción del convenio; si no se abona, deberá agendarse nuevamente y rehacer el convenio.
 
 Tenga en cuenta:
 
@@ -2261,7 +2260,7 @@ Requisitos principales:
 
 - Tener 18 años cumplidos al momento de iniciar el trámite.
 
-- Cédula de identidad o pasaporte uruguayo vigente y en buen estado (descargue la aplicación móvil Sucive antes de concurrir).
+- Cédula de identidad o pasaporte uruguayo vigente y en buen estado (descargue la aplicación móvil Sucive antes de concurrir al examen médico en la clínica habilitada).
 
 - Certificado médico expedido por una clínica habilitada por la Intendencia de Montevideo (si utiliza lentes de contacto, debe concurrir con lentes de armazón; si tiene patologías como diabetes o afecciones neurológicas/renales, lleve informes médicos).
 
@@ -2305,7 +2304,7 @@ Requisitos principales:
 
 - Si tiene 16 o 17 años: los representantes legales deben refrendar conjuntamente la solicitud. Si el menor está bajo patria potestad, la autorización la firman el padre y la madre; si está bajo tutela, la firma el tutor. Concurra acompañado y traiga libreta de matrimonio, partida de nacimiento o tutela otorgada por un juez.
 
-- Cédula de identidad o pasaporte uruguayo vigente y en buen estado (descargue la aplicación móvil Sucive antes de concurrir).
+- Cédula de identidad o pasaporte uruguayo vigente y en buen estado (descargue la aplicación móvil Sucive antes de concurrir al examen médico en la clínica habilitada).
 
 - Certificado médico expedido por una clínica habilitada por la Intendencia de Montevideo.
 
@@ -2338,7 +2337,7 @@ Requisitos principales:
 
 - Tener 18 años cumplidos al momento de iniciar el trámite.
 
-- Cédula de identidad o pasaporte uruguayo vigente y en buen estado (descargue la aplicación móvil Sucive antes de concurrir).
+- Cédula de identidad o pasaporte uruguayo vigente y en buen estado (descargue la aplicación móvil Sucive antes de concurrir al examen médico en la clínica habilitada).
 
 - Certificado médico expedido por una clínica habilitada por la Intendencia de Montevideo.
 
@@ -2423,7 +2422,7 @@ Costos:
 
 - Obtención por primera vez en la categoría: $2.393 + $760 de examen médico en la IM (valores 2026).
 
-- Renovación profesional: $3.032 + $760 de examen médico en la IM (valores 2026). Multa por ausente: $696 (valor 2026).
+- Renovación profesional según vigencia otorgada: $3.032 (hasta 10 años), $1.082 (hasta 5 años) o $593 (reducción por diabetes), más $760 de examen médico en la IM (valores 2026). Multa por ausente: $696 (valor 2026).
 
 Dónde y cómo se agenda:
 
@@ -2467,7 +2466,7 @@ Referente a su consulta, le comunico cómo renovar su licencia de conducir en Mo
 
 Qué necesita:
 
-- Cédula de identidad o pasaporte uruguayo vigente y en buen estado (descargue la aplicación móvil Sucive antes de concurrir).
+- Cédula de identidad o pasaporte uruguayo vigente y en buen estado (descargue la aplicación móvil Sucive antes de concurrir al examen médico en clínica habilitada, cuando corresponda).
 
 - Licencia de conducir anterior (o denuncia policial en caso de hurto o extravío).
 
@@ -2493,9 +2492,9 @@ Tenga en cuenta (licencia vencida por más de 2 años):
 
 Costos (valores 2026, según vigencia otorgada):
 
-- Vigencia hasta 10 años: $3.032.
+- Vigencia de 6 a 10 años: $3.032.
 
-- Vigencia hasta 5 años: $1.082.
+- Vigencia de 1 a 5 años: $1.082.
 
 - Vigencia reducida por diabetes: $593 (hasta 2 años en amateur A, G1, G2; hasta 1 año en profesional/G3).
 
@@ -2527,7 +2526,7 @@ Referente a su consulta, le comunico cómo homologar en Montevideo una licencia 
 
 Qué necesita:
 
-- Cédula de identidad uruguaya vigente y en buen estado (descargue la aplicación Sucive antes de concurrir).
+- Cédula de identidad uruguaya vigente y en buen estado (descargue la aplicación Sucive antes de concurrir al examen médico en clínica habilitada, cuando corresponda).
 
 - Licencia de conducir extranjera vigente y en buen estado (original y fotocopia). Si no está redactada en español, presentar traducción pública.
 
@@ -2538,6 +2537,8 @@ Qué necesita:
 - Para el resto de los países: licencia vigente + certificado de antecedentes apostillado/legalizado por el Ministerio de Relaciones Exteriores; o rendir los exámenes teórico y práctico como aspirante en Montevideo.
 
 - Examen médico vigente: en clínica habilitada para amateur hasta 79 años sin patologías restrictivas, o en la Intendencia de Montevideo ($760, valor 2026) para 80 años o más o patologías restrictivas.
+
+- No tener multas de tránsito impagas ni convenios atrasados (los convenios vigentes por circular sin libreta, código 3.1.1, no bloquean el trámite; los de espirometría positiva, código 4.2.1, deben abonarse en su totalidad).
 
 Costos:
 
@@ -2563,15 +2564,15 @@ Regla de vigencia:
 
 Qué necesita:
 
-- Cédula de identidad o pasaporte uruguayo vigente y en buen estado (descargue la aplicación Sucive antes de concurrir).
+- Cédula de identidad o pasaporte uruguayo vigente y en buen estado (descargue la aplicación Sucive antes de concurrir al examen médico en clínica habilitada, cuando corresponda).
 
 - Licencia de conducir del departamento de origen vigente (o denuncia policial en caso de hurto o extravío).
 
 - Certificado médico: en clínica habilitada para amateur hasta 79 años sin patologías restrictivas, o en la Intendencia de Montevideo ($760, valor 2026) para profesionales/G3, 80 años o más o patologías restrictivas.
 
-- Constancia de domicilio en Montevideo (factura de servicio público a su nombre, recibo de sueldo o certificado de vecindad).
+- Constancia de domicilio en Montevideo: el requisito aplicable y los documentos válidos se confirman con el Servicio de Contralor de Conductores (conductores@imm.gub.uy).
 
-- No tener multas de tránsito impagas en ningún departamento ni convenios atrasados.
+- No tener multas de tránsito impagas ni convenios atrasados (los convenios vigentes por circular sin libreta, código 3.1.1, no bloquean el trámite).
 
 Costos:
 
@@ -2629,7 +2630,9 @@ Referente a su consulta, le comunico cómo realizar la transferencia de titulari
 
 Qué necesita:
 
-- Certificado de resultancia de autos (CRA): el formulario lo firma uno de los herederos, adjuntando fotocopias de cédula de los restantes.
+Según la etapa sucesoria (presentar una de estas dos opciones):
+
+- Certificado de resultancia de autos (CRA): el formulario lo firma uno de los herederos.
 
 - Certificado notarial de presuntos herederos: lo firma el escribano; el formulario municipal debe ir firmado por todos los presuntos herederos (original y fotocopia en blanco y negro, tamaño A4).
 
@@ -2643,7 +2646,7 @@ Qué necesita:
 
 - Cédulas de identidad de los herederos (original y fotocopia en blanco y negro, tamaño A4).
 
-- Formulario de transferencia completo: con CRA lo firma uno de los herederos; con certificado notarial de presuntos herederos, lo firman todos.
+- Formulario de transferencia completo.
 
 Costos:
 
@@ -2822,7 +2825,7 @@ Cupos mensuales:
 
 - Estudiantes pagos categorías A y B: hasta 100 cupos pagos por mes; mínimo 20 por recarga; los pagos valen 1 año desde la recarga.
 
-Combinación de líneas metropolitanas y urbanas: si necesita tomar ómnibus metropolitanos y también urbanos de Montevideo para asistir a su centro de estudio, preséntese en un Centro de Atención Integral STM con su cédula y una constancia de domicilio expedida por su centro de estudio; la aprobación habilita a poseer dos tarjetas STM Estudiante, una para líneas urbanas y otra para las metropolitanas, con origen y destino definidos en el Centro de Atención Integral (CAI).
+Combinación de líneas metropolitanas y urbanas: si necesita tomar ómnibus metropolitanos y también urbanos de Montevideo para asistir a su centro de estudio, preséntese en un Centro de Atención Integral STM con su cédula y una constancia de domicilio expedida por su centro de estudio; la aprobación habilita a poseer dos tarjetas STM Estudiante, una para líneas urbanas y otra para las metropolitanas, con origen y destino definidos en el Centro de Atención Integral STM.
 
 Escolares (no requieren tarjeta):
 
@@ -3082,7 +3085,7 @@ Referente a su consulta, le comunico cómo consultar el importe, las fechas de v
 
 Calendario y bonificaciones:
 
-- La patente anual se divide en 6 cuotas bimestrales con vencimiento en los meses impares (enero, marzo, mayo, julio, septiembre y noviembre).
+- La patente anual se divide en 6 cuotas bimestrales con vencimiento en los meses impares (enero, marzo, mayo, julio, setiembre y noviembre).
 
 - Quienes abonan la patente anual al contado en el primer vencimiento del año acceden a una bonificación del 20%; quienes abonan cada cuota bimestral en fecha acceden a un 10% de descuento.
 
@@ -3273,13 +3276,13 @@ Referente a su consulta, le comunico los pasos a seguir si sufrió el hurto o ex
 
 2. Trámite correspondiente según lo extraviado o hurtado:
 
-    Licencia de conducir: agende turno para Duplicado de licencia de conducir ($1.301) en el Despacho de Conductores (Av. 18 de Julio 1360, primer subsuelo).
+    - Licencia de conducir: agende turno para Duplicado de licencia de conducir ($1.301) en el Despacho de Conductores (Av. 18 de Julio 1360, primer subsuelo).
 
-    Libreta de propiedad (DIV): concurra sin agenda previa a Pedernal 2219 (lunes a viernes de 8:15 a 15:00 h) para tramitar el Duplicado de libreta de propiedad ($1.779,52).
+    - Libreta de propiedad (DIV): concurra sin agenda previa a Pedernal 2219 (lunes a viernes de 8:15 a 15:00 h) para tramitar el Duplicado de libreta de propiedad ($1.779,52).
 
-    Una o ambas matrículas: concurra sin agenda previa a Pedernal 2219 (lunes a viernes de 8:15 a 15:00 h) para solicitar la Adjudicación de matrículas ($5.084,34 autos / $3.304,82 motos); si queda una chapa, debe entregarla.
+    - Una o ambas matrículas: concurra sin agenda previa a Pedernal 2219 (lunes a viernes de 8:15 a 15:00 h) para solicitar la Adjudicación de matrículas ($5.084,34 autos / $3.304,82 motos); si queda una chapa, debe entregarla.
 
-    Vehículo completo hurtado: dentro de los 90 días posteriores al hecho, solicite en línea la Exoneración de patente por hurto y posteriormente la Baja total del vehículo.
+    - Vehículo completo hurtado: dentro de los 90 días posteriores al hecho, solicite en línea la Exoneración de patente por hurto y posteriormente la Baja total del vehículo.
 
 Importes: valores 2026, sujetos a ajuste.
 
@@ -3345,7 +3348,11 @@ En trámites de licencia de conducir:
 
 - Conforme a los Decretos 303/023 y 18/026, los convenios vigentes por circular sin libreta (código 3.1.1) no bloquean los trámites de licencia siempre que la primera cuota esté paga y el convenio al día.
 
-- En los convenios de pago de patente de rodados se exige constancia de domicilio en Montevideo (no se acepta constancia policial) y la entrega inicial debe abonarse dentro de los 3 días hábiles siguientes a la suscripción para que el convenio no caiga.
+Reglas generales de convenios (patente y multas):
+
+- La primera cuota del convenio debe abonarse dentro de los 3 días hábiles siguientes a la suscripción para que el convenio no caiga.
+
+- Solo en los convenios de patente de rodados se exige constancia de domicilio en Montevideo (no se acepta constancia policial).
 
 En trámites vehiculares (Pedernal 2219):
 
@@ -3400,7 +3407,6 @@ Transporte:
 - Tarjeta STM Estudiante: desde la inscripción en la enseñanza media (ANEP/UTU, universidades o institutos habilitados). Los liceos públicos y UTU no exigen beca para los viajes gratuitos según edad y ciclo; los liceos privados exigen beca del 100%.
 
 - Tarjeta de Gestión Social (TGS): boletos gratuitos en el STM para personas a partir de 6 años en situación de discapacidad o en determinados tratamientos.
-
 
 Otros trámites:
 
