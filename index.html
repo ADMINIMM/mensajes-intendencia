@@ -1465,7 +1465,7 @@ section[id] { scroll-margin-top: calc(var(--topbar-h) + 12px); }
         <div class="chips" id="chips-categorias" role="group" aria-label="Filtrar por categoría"></div>
         <details class="respaldo-det">
           <summary>Info</summary>
-          <p class="respaldo-hint">Las ediciones, favoritos, votos e historial se guardan en este navegador. Para llevarlos a otro navegador o PC, guarde el respaldo y cárguelo allí (se carga solo si la página se abre por internet).</p>
+          <p class="respaldo-hint">Las ediciones, favoritos, votos e historial se guardan cifrados en su perfil. Entre con el mismo nombre y contraseña en otro navegador o PC y los datos se sincronizan solos (sync online).</p>
         </details>
         <p id="sugerencia-busqueda" class="sugerencia" hidden></p>
       </div>
@@ -1906,7 +1906,9 @@ function importarPerfil(inp) {
     try {
       const data = JSON.parse(r.result);
       if (!data || !data.keys) throw 0;
-      for (const [k, v] of Object.entries(data.keys)) localStorage.setItem(k, v);
+      // FIX auditoría 20/12: solo teclas del propio perfil (p:*); un respaldo
+      // externo no debe poder pisar claves globales (im-perfiles, pines, sesión).
+      for (const [k, v] of Object.entries(data.keys)) if (typeof k === "string" && k.indexOf("p:") === 0) localStorage.setItem(k, v);
       if (data.perfil) {
         const lista = listaPerfiles();
         if (!lista.includes(data.perfil)) { lista.push(data.perfil); guardarListaPerfiles(lista); }
@@ -2240,9 +2242,13 @@ function eliminarPerfil(nombre) {
   const pines = pinesGet(); delete pines[nombre]; pinesSetAll(pines);
   const pref = "p:" + nombre + ":";
   for (let i = localStorage.length - 1; i >= 0; i--) { const k = localStorage.key(i); if (k && k.indexOf(pref) === 0) { try { localStorage.removeItem(k); } catch {} } }
-  if (perfilActivo() === nombre) { try { localStorage.removeItem("perfil-activo"); } catch {} location.reload(); }
-  else { buildPerfilUI(); mostrarSelectorPerfiles(); }
   toast("Perfil eliminado");
+  if (perfilActivo() === nombre) {
+    // FIX auditoría 20/12: la clave real es "im-perfil-activo"; borrar "perfil-activo"
+    // dejaba el nombre viejo activo (datos fantasma al recrear el perfil).
+    try { localStorage.removeItem(PERFIL_ACTIVO_KEY); } catch {}
+    location.reload();
+  } else { buildPerfilUI(); mostrarSelectorPerfiles(); }
 }
 function editarPerfil(nombre) {
   abrirPerfilModal("Editar " + nombre, [
@@ -2273,6 +2279,8 @@ function editarPerfil(nombre) {
     }
     const pines = pinesGet();
     let lista = listaPerfiles();
+    // FIX auditoría 20/12: renombrar a un nombre ya existente duplicaba el perfil.
+    if (nuevo !== nombre && lista.includes(nuevo)) { err.textContent = "Ese nombre ya existe."; return false; }
     const idx = lista.indexOf(nombre);
     if (idx >= 0) lista[idx] = nuevo;
     guardarListaPerfiles(lista);
@@ -2284,6 +2292,11 @@ function editarPerfil(nombre) {
       for (let i = localStorage.length - 1; i >= 0; i--) { const k = localStorage.key(i); if (k && k.indexOf(oldPref) === 0) moves.push(k); }
       for (const k of moves) { try { localStorage.setItem(newPref + k.slice(oldPref.length), localStorage.getItem(k)); localStorage.removeItem(k); } catch {} }
     }
+    // FIX auditoría 20/12: cambiar el perfil activo de prefijo ANTES de re-cifrar.
+    // Antes: persistir() re-cifraba al prefijo viejo y los datos movidos quedaban
+    // cifrados con la clave vieja → al desbloquear con la contraseña nueva no se
+    // descifraban y se descartaban en silencio (pérdida de favoritos/votos/ediciones).
+    if (perfilActivo() === nombre) { try { localStorage.setItem(PERFIL_ACTIVO_KEY, nuevo); } catch {} aplicarPrefijo(); }
     if (pin) {
       if (CRYPTO_OK) {
         await pinesCrear(nuevo, pin);
@@ -2291,7 +2304,6 @@ function editarPerfil(nombre) {
         for (const k of Object.keys(MEM)) persistir(k, MEM[k]); // re-cifrar con la clave nueva
       } else pinesSet(nuevo, pin);
     }
-    if (perfilActivo() === nombre) { try { localStorage.setItem(PERFIL_ACTIVO_KEY, nuevo); } catch {} aplicarPrefijo(); }
     mostrarSelectorPerfiles(); buildPerfilUI();
   });
   // v3.1.1: sección de icono — botón "Cambiar icono" abre picker (4 filas) + color + preview
@@ -3439,7 +3451,7 @@ function buildNav() {
     a.addEventListener("click", () => document.body.classList.remove("nav-open"));
     return a;
   };
-  nav.appendChild(makeLink("Preguntas", "#preguntas"));
+  nav.appendChild(makeLink("Guía", "#preguntas"));
   nav.appendChild(makeLink("Catálogo", "#catalogo", CATALOGO.length));
   nav.appendChild(makeLink("Licencias", "#categorias-lic", LICAT_DATA.length));
   nav.appendChild(makeLink("Multas", "#buscador-multas", MULTAS_COSTOS.length));
@@ -4027,14 +4039,10 @@ function initApp() {
   renderHistorial();
   abrirDesdeHash();
   window.addEventListener("hashchange", abrirDesdeHash);
-  // v3.1.1: sesión persistente — si vigente (TTL 30 min), reentrar directo sin overlay
-  try {
-    const ts = parseInt(localStorage.getItem("sesion-ts") || "0", 10);
-    if (ts && (Date.now() - ts) < 30 * 60 * 1000) {
-      const p = perfilActivo();
-      if (p && listaPerfiles().includes(p)) { activarPerfil(p); return; }
-    }
-  } catch {}
+  // FIX auditoría 20/12: fuera la auto-entrada de sesión (v3.1.1). Re-entrar sin
+  // contraseña dejaba MEM/KEY_PERFIL vacíos: la página mostraba datos por defecto
+  // y cualquier cambio pisaba en claro los datos cifrados reales del perfil.
+  // Entrar siempre pide la contraseña (PBKDF2/AES-GCM no se puede re-derivar sin ella).
   mostrarSelectorPerfiles();
 }</script>
 <script>"use strict";

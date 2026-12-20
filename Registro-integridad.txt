@@ -17,6 +17,19 @@ Fecha de registro: 2026-12-10 (America/Montevideo)
 ==================================================================
 ==================================================================
 ==================================================================
+REGISTRO v4.7.1 (20/12/2026) — auditoría de código: 5 correcciones
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1467842 bytes
+SHA-256: 64D8A007AFC031A4E4A50BA5E4F5086ECE3763FDADB118A3BD4561FA568EBC65
+
+Fixes: clave errónea al eliminar perfil; pérdida de datos al renombrar +
+cambiar contraseña; sesión persistente rota (fuera auto-entrada, siempre
+pide contraseña); importarPerfil restringido a claves p:; textos/info
+actualizados. Probado con Playwright (perfiles, cifrado, rename, delete).
+Backup: backup/…-pre-audit-2026-12-20.
+
+==================================================================
 REGISTRO v4.7.0 (17/12/2026) — correcciones REVISION + realineación de títulos + T12
 ==================================================================
 Mensajes-Intendencia.html / index.html

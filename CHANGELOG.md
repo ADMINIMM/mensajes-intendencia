@@ -7,7 +7,31 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
-## v4.7.0 — 17/12/2026
+## v4.7.1 - 20/12/2026
+
+**Auditoría de código: 5 correcciones (pérdida de datos, sesión rota, eliminación, importación)**
+
+### Correcciones
+
+1. **`eliminarPerfil` borraba la clave equivocada** (`"perfil-activo"` en vez de `im-perfil-activo`): al borrar el perfil activo, el nombre viejo quedaba activo y al recrear un perfil con el mismo nombre reaparecían datos fantasma. El toast además se perdía tras el `reload()`.
+2. **Renombrar + cambiar contraseña del perfil activo perdía todos sus datos**: `persistir()` re-cifraba al prefijo viejo y los datos movidos quedaban cifrados con la clave vieja; al desbloquear, `entry.s === det.s` quitaba el fallback `keyVieja` y los envelopes no se descifraban (descarte silencioso de favoritos/votos/ediciones). Fix: cambiar el prefijo activo ANTES de re-cifrar, y bloquear renombrar a un nombre ya existente.
+3. **Sesión persistente (v3.1.1) rota — eliminada la auto-entrada**: re-entrar sin contraseña dejaba `MEM`/`KEY_PERFIL` vacíos; la página mostraba datos por defecto y cualquier cambio pisaba EN CLARO los datos cifrados reales. AES-GCM no se puede re-derivar sin la contraseña: ahora entrar siempre la pide.
+4. **`importarPerfil` escribía claves arbitrarias del archivo** (podía pisar claves globales: `im-perfiles`, `im-pines`, sesión…): restringido a claves con prefijo `p:` (las del propio perfil).
+5. **Textos que prometían funciones inexistentes**: la "Info" de respaldo instruía exportar/importar unos botones que ya no existen (ahora explica el sync de perfiles); nav «Preguntas» → «Guía» (la sección es «Guía rápida»).
+
+### Verificación
+
+- `node --check` en los 5 scripts; Playwright (aislado): 116 tarjetas, favorito cifrado (envelope `__e`), recarga pide contraseña (fix 3), desbloqueo OK, **renombrar + cambiar contraseña conserva los datos (fix 2)**, eliminar deja estado limpio con `im-perfil-activo` borrado (fix 1). Consola: solo los 404 conocidos (favicon, `ediciones-mensajes.json`).
+- **Incidente durante la prueba**: la página alcanzó el Firestore de producción (reglas abiertas, sin auth): se crearon docs `perfiles` de prueba (borrados vía REST, verificado 404) y escrituras a `lista/global`; la lista real quedó intacta (`yo, Japon, 3`, verificada por REST). Quedan entradas de prueba en `global_log` (append-only, no borrables). Refuerza el riesgo ya documentado de las reglas abiertas.
+
+### Archivos
+
+- `Mensajes-Intendencia.html` / `index.html`: 1467842 B, SHA-256 `64D8A007AFC031A4E4A50BA5E4F5086ECE3763FDADB118A3BD4561FA568EBC65`.
+- Backup previo: `backup/…-pre-audit-2026-12-20.html` (v4.7.0, SHA `fc474ed3.`).
+
+---
+
+## v4.7.0 - 17/12/2026
 
 **Correcciones de contenido (REVISION 14/12) + realineación de 23 títulos + nuevo T12**
 

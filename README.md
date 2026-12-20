@@ -5,7 +5,7 @@ Página única autocontenida (`Mensajes-Intendencia.html`), funciona offline en 
 
 - **Repo:** `ADMINIMM/mensajes-intendencia` (público).
 - **Pages:** `https://adminimm.github.io/mensajes-intendencia/` (publica `index.html`).
-- **Estado:** v4.7.0 — `Mensajes-Intendencia.html` 1466929 B. SHA-256 `fc474ed3a64b07d6bd27e47c34317ed06842906db4af78f04e08e820e0edcef1`.
+- **Estado:** v4.7.1 — `Mensajes-Intendencia.html` 1467842 B. SHA-256 `64D8A007AFC031A4E4A50BA5E4F5086ECE3763FDADB118A3BD4561FA568EBC65`.
 - **Contenido:** 116 mensajes (104 numerados + T1–T12) con correcciones verificadas contra fichas oficiales (17/12/2026) y títulos realineados.
 - **Perfiles:** todos borrados (13/12/2026) — la página arranca de cero (sin perfiles).
 
@@ -15,7 +15,7 @@ Página única autocontenida (`Mensajes-Intendencia.html`), funciona offline en 
 - **Sync online (Firestore)** en tiempo real (onSnapshot) + lista de perfiles compartida (LWW REPLACE). Offline: localStorage.
 - **Cifrado AES-GCM** por perfil (clave = contraseña, PBKDF2); sync cifrada.
 - **Contraseña libre** (cualquier longitud/caracteres, sin mínimo) reemplaza al PIN numérico.
-- **Sesión persistente:** tras recargar, sigue abierto un rato (TTL 30 min), no para siempre.
+- **Contraseña en cada carga (v4.7.1):** fuera la auto-entrada de sesión (v3.1.1) — estaba rota: re-entrar sin contraseña mostraba datos por defecto y pisaba los datos reales. Ahora el selector de perfiles siempre pide la contraseña.
 - **Icono del perfil:** subir imagen o elegir entre 38 logos predefinidos; color del logo + color de fondo del círculo personalizables (swatches en vivo); avatar por perfil (topbar + grilla).
 - **Editor de perfil exige la contraseña actual** para cambiar logo/nombre/contraseña.
 - **Eliminar perfil** con advertencia (borra lista, contraseña y datos).
@@ -60,4 +60,4 @@ Página única autocontenida (`Mensajes-Intendencia.html`), funciona offline en 
 5. **Changelog** (dentro de la página + `CHANGELOG.md`) y **Registro** (tamaño/SHA) con "qué" y "por qué".
 6. **Commit**; el push requiere auth del usuario.
 
-Actualizaciones visibles en la sección «Changelogs» de la página y en `CHANGELOG.md`.
+Actualizaciones en `CHANGELOG.md` (la página ya no tiene sección «Changelogs»).
