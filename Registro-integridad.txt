@@ -17,6 +17,23 @@ Fecha de registro: 2026-12-10 (America/Montevideo)
 ==================================================================
 ==================================================================
 ==================================================================
+REGISTRO v4.8.2 (20/12/2026) — cierre puntual: enlace 75-79 verificado, viaje comun STM, 80 o mas
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1462625 bytes
+SHA-256: ea1120b758531ffb93eefe0a69cb6d80a24622c709cf4e80091be23de261ce23
+
+Solo globalThis.DATOS + VERSION "4.8.2". Enlace 75-79 abierto y
+verificado (ficha oficial = examen medico en instituciones
+habilitadas, act. 05/10/2026) + renglon en blanco agregado (msg 85).
+Importe del viaje comun de referencia (msgs 91-94): fichas STM no lo
+fijan en pesos para la tarjeta -> aclaracion "se confirma en el
+Centro STM". "mayores de 80 años" -> "80 años o mas" (85/86/87).
+Parentesis anidado (Res. 2489/25) fuera (msg 18). Validacion:
+116/116, parentesis balanceados, cero "Politica Criminal", $->2026 OK.
+Backup: backup/...-pre-v482-2026-12-20.
+
+==================================================================
 REGISTRO v4.8.1 (20/12/2026) — parche editorial: DNPC, paréntesis, STM en pesos, importes 2026
 ==================================================================
 Mensajes-Intendencia.html / index.html

@@ -5,8 +5,8 @@ Página única autocontenida (`Mensajes-Intendencia.html`), funciona offline en 
 
 - **Repo:** `ADMINIMM/mensajes-intendencia` (público).
 - **Pages:** `https://adminimm.github.io/mensajes-intendencia/` (publica `index.html`).
-- **Estado:** v4.8.1 — `Mensajes-Intendencia.html` 1462619 B. SHA-256 `30cfad836ce77d320156370a224d5feca08e905d0c1b33a070275b30115c0cf1`.
-- **Contenido:** 116 mensajes (104 numerados + T1–T12). v4.8.1: parche puntual (DNPC = Policía Científica, paréntesis, STM en pesos $52/$64, importes 2026, Res. 4377/26 con plazo 02/07/2026 + un año). v4.8.0: edición editorial mayor + «Más información: <URL oficial>» en los 116.
+- **Estado:** v4.8.2 — `Mensajes-Intendencia.html` 1462625 B. SHA-256 `ea1120b758531ffb93eefe0a69cb6d80a24622c709cf4e80091be23de261ce23`.
+- **Contenido:** 116 mensajes (104 numerados + T1–T12). v4.8.2: cierre puntual (enlace 75–79 verificado, importe viaje común STM → confirmar en Centro STM, «80 años o más», paréntesis msg 18). v4.8.1: parche (DNPC Policía Científica, paréntesis, importes 2026, Res. 4377/26). v4.8.0: edición editorial mayor + «Más información: <URL oficial>» en los 116.
 - **Perfiles:** todos borrados (13/12/2026) — la página arranca de cero (sin perfiles).
 
 ## Qué tiene (v4.7.0)

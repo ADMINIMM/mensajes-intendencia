@@ -7,6 +7,31 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.8.2 - 20/12/2026
+
+**Cierre puntual: enlace 75–79 verificado, importe del viaje común STM, «80 años o más», paréntesis msg 18**
+
+Solo `globalThis.DATOS` y la versión (`VERSION: "4.8.2"`): sin cambios de estilos, lógica ni interfaz.
+
+1. **Msg 85 — enlace 75–79 verificado abriéndolo:** la URL `...entre-75-y-79-anos-inclusive-con-patologias-restrictivas-y` responde OK y su ficha oficial es «Renovación de licencia de conducir categorías A, G1 y G2, entre 75 y 79 años **con examen médico realizado en instituciones habilitadas**» (act. 05/10/2026) — corresponde a la etiqueta «con examen médico en clínica habilitada»; no se cambió. Agregado el renglón en blanco faltante entre esa viñeta y la siguiente. La propia ficha confirma el art. D.554 enlazando a normativa.montevideo.gub.uy/articulo/65474.
+2. **Msgs 91–94 — importe del viaje común de referencia:** las fichas oficiales STM ([tarjeta-jubilados](https://montevideo.gub.uy/areas-tematicas/sistema-de-transporte-metropolitano/tarjetas-stm/tarjeta-jubilados), [tarjeta-estudiantes](https://montevideo.gub.uy/areas-tematicas/sistema-de-transporte-metropolitano/tarjetas-stm/tarjeta-estudiantes)) y la página de tarifas solo dicen «el precio de un viaje común» **sin fijar en pesos** el costo de la emisión/reposición ($52 electrónico vs $64 efectivo) → fuera ambos montos; quedó la aclaración «el importe exacto del viaje común de referencia se confirma en el Centro STM». (El dato «$52 = viaje de 1 hora pago con dinero electrónico» sí está confirmado, pero es para el viaje/pospago, no para el costo de la tarjeta.)
+3. **Msgs 85, 86, 87:** «mayores de 80 años» → «80 años o más» (coincide con msgs 79, 80, 81, T4 y la escala del 85).
+4. **Msg 18:** paréntesis anidado fuera en el párrafo del cronograma 2026 («láminas de seguridad homologadas según Res. 2489/25, con un plazo de 24 horas para remitirla»).
+
+### Verificación
+
+- Script de edición con asserts de conteo (todos pasaron); `node --check` en los 5 scripts inline.
+- Validación: 116 mensajes; 116/116 con «Más información: https://...»; todo mensaje con `$` incluye «2026»; cero paréntesis desbalanceados; cero «Política Criminal».
+- `mensajes-completos.md` regenerado desde DATOS: 116/116 coinciden texto a texto con la página; ambos HTML idénticos (1462625 B).
+
+### Archivos
+
+- `index.html` / `Mensajes-Intendencia.html`: 1462625 B, SHA-256 `ea1120b758531ffb93eefe0a69cb6d80a24622c709cf4e80091be23de261ce23`.
+- `mensajes-completos.md`: regenerado (versión 5 del documento).
+- Backup previo: `backup/…-pre-v482-2026-12-20.*`.
+
+---
+
 ## v4.8.1 - 20/12/2026
 
 **Parche editorial puntual: DNPC, paréntesis, STM en pesos, importes 2026 y Res. 4377/26**

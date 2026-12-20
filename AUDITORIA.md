@@ -2,6 +2,14 @@
 
 **Fecha:** 14/12/2026 · **Versión auditada:** v4.5.1
 
+## Cierre de verificación v4.8.2 (20/12/2026)
+
+- **Enlace 75–79 (msg 85) verificado abriéndolo:** `https://tramites.montevideo.gub.uy/tramites-y-tributos/renovacion/licencia-de-conducir-categorias-a-g1-y-g2-entre-75-y-79-anos-inclusive-con-patologias-restrictivas-y` responde OK; su ficha oficial (act. 05/10/2026) es «Renovación de licencia de conducir categorías A, G1 y G2, entre 75 y 79 años **con examen médico realizado en instituciones habilitadas**» → corresponde a la etiqueta del mensaje; no se cambió la URL. La ficha enlaza además el art. D.554 a [normativa.montevideo.gub.uy/articulo/65474](http://normativa.montevideo.gub.uy/articulo/65474). Agregado el renglón en blanco faltante entre viñetas.
+- **Costo de tarjetas STM (msgs 91–94):** las fichas oficiales ([tarjeta-jubilados](https://montevideo.gub.uy/areas-tematicas/sistema-de-transporte-metropolitano/tarjetas-stm/tarjeta-jubilados), [tarjeta-estudiantes](https://montevideo.gub.uy/areas-tematicas/sistema-de-transporte-metropolitano/tarjetas-stm/tarjeta-estudiantes)) y [tarifas](https://montevideo.gub.uy/tipo/area-tematica/sistema-de-transporte-metropolitano/tarifas-del-transporte-colectivo-urbano) dicen «el precio de un viaje común» sin fijar en pesos el costo de la tarjeta → fuera los montos $52/$64 de msgs 91–94; quedó «el importe exacto del viaje común de referencia se confirma en el Centro STM».
+- **Paridad confirmada:** `index.html` = `Mensajes-Intendencia.html` (byte a byte, 1462625 B) y `mensajes-completos.md` regenerado desde DATOS con **116/116 mensajes idénticos texto a texto** a la página (v4.8.2).
+
+---
+
 ## Auditoría editorial v4.8.1 (20/12/2026)
 
 Parche puntual sobre `globalThis.DATOS` (solo contenido + `VERSION: "4.8.1"`):

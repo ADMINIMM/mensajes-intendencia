@@ -1,15 +1,16 @@
 # Mensajes del Call Center — Intendencia de Montevideo
 
-**Documento maestro consolidado — versión 4**
+**Documento maestro consolidado — versión 5**
 **Fecha de armado:** 20/12/2026
-**Base:** datos de la página publicada (`index.html` / `Mensajes-Intendencia.html`, v4.8.1 — `globalThis.DATOS`). La página es la fuente única de verdad: este documento se regeneró desde ella para que ambos tengan exactamente la misma información.
+**Base:** datos de la página publicada (`index.html` / `Mensajes-Intendencia.html`, v4.8.2 — `globalThis.DATOS`). La página es la fuente única de verdad: este documento se regeneró desde ella para que ambos tengan exactamente la misma información.
 
 ## Estado de verificación (20/12/2026)
 
-- **116 mensajes** (104 numerados + T1–T12), regenerados texto a texto desde `globalThis.DATOS` de la página v4.8.1.
+- **116 mensajes** (104 numerados + T1–T12), regenerados texto a texto desde `globalThis.DATOS` de la página v4.8.2.
 - **Los 116 mensajes terminan dentro de su texto con `Más información: <URL oficial>`** (enlace específico del trámite).
 - **v4.8.0** (ver `AUDITORIA.md` y `CHANGELOG.md`): reescrituras de msgs 5, 85, 92, 94 y 104; correcciones de plazos, cronograma de taxímetros, teléfonos oficiales, años de vigencia, siglas, «usted» en 79/81, escala D.554, STM y Decreto 295/026.
 - **v4.8.1**: DNPC corregida a «Dirección Nacional de Policía Científica» (msg 83; fuente oficial gub.uy); paréntesis anidados fuera (msgs 39, 54, 83) y paréntesis sin cerrar (msg 80); T12 alineado con msg 94 (liceos públicos y UTU no exigen beca) + aclaración de las 15 horas en categoría A; fuera la tercera viñeta de msg 95; cupos pagos A/B en viñeta propia (msg 94); «valor 2026» en todos los importes restantes (msgs 2, 12, 14, 15, 21, 28–32, 37, 40, 46–51, 53, 57, 63–65, 79–81, 86–89, T2, T4) y $760/$696 con año; corte TOS 2027 sin hueco en USD 19.000 + «del valor de mercado sin IVA» en el 2,25% (msg 5); «un viaje común» en pesos ($52 electrónico / $64 en efectivo) en msgs 91–94; «80 o más: 1» en la escala D.554 (msg 85); «Por consultas» fusionado (msg 18); «quien rinde de forma particular» (T5); sellado 395 con «importe a consultar con el área responsable» (msgs 1, 4, 67, 100); Res. 4377/26 con plazo inicial de un año desde el 02/07/2026 (msgs 8, T11).
+- **v4.8.2**: enlace 75–79 años (examen médico en institución habilitada) verificado abriéndolo (responde OK y corresponde a la etiqueta); agregado el renglón en blanco faltante entre viñetas (msg 85); importe del viaje común de referencia (msgs 91–94) → aclaración «se confirma en el Centro STM» (las fichas oficiales STM no fijan en pesos el costo de la tarjeta); «mayores de 80 años» → «80 años o más» (msgs 85, 86, 87); paréntesis anidado (Res. 2489/25) fuera del párrafo del cronograma (msg 18).
 - Los textos de este documento son **exactamente** los de la página (texto a texto); cualquier diferencia futura se corrige en la página y se regenera aquí.
 
 ## Reglas editoriales para futuras correcciones
@@ -26,7 +27,7 @@
 
 **Contenido consolidado**
 Mensajes: 116 (104 numerados + T1–T12)
-Versión de página: 4.8.1 (20/12/2026)
+Versión de página: 4.8.2 (20/12/2026)
 
 ---
 
@@ -587,7 +588,7 @@ Costos:
 Cómo se hace:
 La etapa documental se gestiona mediante formulario web y la inspección técnica presencial se realiza en el Servicio de Contralor y Registro Vehicular (Pedernal 2219) según el cronograma anual por matrícula publicado en la ficha oficial. Si la ITV está vencida, debe aprobarla previamente en la planta habilitada correspondiente a su matrícula.
 
-El cronograma 2026 cerró el 24/07/2026: durante su vigencia, pasaron por inspección técnica presencial en Pedernal 2219 únicamente los taxímetros empadronados entre 2019 y 2023 inclusive, y los empadronados a partir del 01/01/2024 realizaron solo la etapa documental (enviado el formulario web, la Intendencia solicita por correo electrónico la factura o constancia de láminas de seguridad homologadas (Res. 2489/25), con un plazo de 24 horas para remitirla). El cronograma de cada año se publica en la ficha oficial. Por consultas (fechas o inspecciones fuera de plazo): administracion.transporte@imm.gub.uy o teléfono 1950 internos 9280, 9276 y 9272.
+El cronograma 2026 cerró el 24/07/2026: durante su vigencia, pasaron por inspección técnica presencial en Pedernal 2219 únicamente los taxímetros empadronados entre 2019 y 2023 inclusive, y los empadronados a partir del 01/01/2024 realizaron solo la etapa documental (enviado el formulario web, la Intendencia solicita por correo electrónico la factura o constancia de láminas de seguridad homologadas según Res. 2489/25, con un plazo de 24 horas para remitirla). El cronograma de cada año se publica en la ficha oficial. Por consultas (fechas o inspecciones fuera de plazo): administracion.transporte@imm.gub.uy o teléfono 1950 internos 9280, 9276 y 9272.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/inspeccion/inspeccion-anual-de-taximetros
 
@@ -2491,7 +2492,7 @@ Qué necesita:
 
 - Al renovar hay que entregar todas las licencias de conducir que se posean, de cualquier categoría.
 
-- Examen médico vigente: en clínica habilitada para categorías amateur (A, G1, G2) hasta 79 años sin patologías restrictivas; en la Intendencia de Montevideo ($760, valor 2026) para categorías profesionales/G3, mayores de 80 años o patologías restrictivas.
+- Examen médico vigente: en clínica habilitada para categorías amateur (A, G1, G2) hasta 79 años sin patologías restrictivas; en la Intendencia de Montevideo ($760, valor 2026) para categorías profesionales/G3, 80 años o más o patologías restrictivas.
 
 - El período de vigencia de la renovación lo determina el examen médico; no queda a voluntad de la persona.
 
@@ -2528,6 +2529,7 @@ Enlaces oficiales según franja etaria:
 - Hasta 74 años sin patologías restrictivas: https://tramites.montevideo.gub.uy/tramites-y-tributos/renovacion/licencia-de-conducir-categorias-a-g1-y-g2-hasta-74-anos-inclusive-sin-patologias-restrictivas
 
 - Entre 75 y 79 años (con examen médico en clínica habilitada): https://tramites.montevideo.gub.uy/tramites-y-tributos/renovacion/licencia-de-conducir-categorias-a-g1-y-g2-entre-75-y-79-anos-inclusive-con-patologias-restrictivas-y
+
 - Entre 75 y 79 años con patologías restrictivas (códigos 4, 24, 31 y/o 37, examen médico en la IM): https://tramites.montevideo.gub.uy/tramites-y-tributos/renovacion/licencia-de-conducir-categorias-a-g1-y-g2-hasta-79-anos-inclusive-con-patologias-restrictivas
 
 - A partir de 80 años: https://tramites.montevideo.gub.uy/tramites-y-tributos/renovacion/licencia-de-conducir-categorias-a-g1-y-g2-a-partir-de-80-anos-con-examen-medico-en-la-intendencia
@@ -2554,7 +2556,7 @@ Qué necesita:
 
 - Para el resto de los países: licencia vigente + certificado de antecedentes apostillado/legalizado por el Ministerio de Relaciones Exteriores; o rendir los exámenes teórico y práctico como aspirante en Montevideo.
 
-- Examen médico vigente: en clínica habilitada para amateur hasta 79 años sin patologías restrictivas, o en la Intendencia de Montevideo ($760, valor 2026) para mayores de 80 años o patologías restrictivas.
+- Examen médico vigente: en clínica habilitada para amateur hasta 79 años sin patologías restrictivas, o en la Intendencia de Montevideo ($760, valor 2026) para 80 años o más o patologías restrictivas.
 
 Costos:
 
@@ -2584,7 +2586,7 @@ Qué necesita:
 
 - Licencia de conducir del departamento de origen vigente (o denuncia policial en caso de hurto o extravío).
 
-- Certificado médico: en clínica habilitada para amateur hasta 79 años sin patologías restrictivas, o en la Intendencia de Montevideo ($760, valor 2026) para profesionales/G3, mayores de 80 años o patologías restrictivas.
+- Certificado médico: en clínica habilitada para amateur hasta 79 años sin patologías restrictivas, o en la Intendencia de Montevideo ($760, valor 2026) para profesionales/G3, 80 años o más o patologías restrictivas.
 
 - Constancia de domicilio en Montevideo (factura de servicio público a su nombre, recibo de sueldo o certificado de vecindad).
 
@@ -2719,7 +2721,7 @@ Qué necesita y costo:
 
 - La recarga mínima es de $100 y la máxima de $8.000. Puede adherirse al sistema pospago sin costo adicional.
 
-- En caso de reposición por extravío, hurto o rotura, tiene un costo equivalente a 2 viajes comunes (un viaje común: $52 con dinero electrónico o pospago; $64 en efectivo).
+- En caso de reposición por extravío, hurto o rotura, tiene un costo equivalente a 2 viajes comunes (el importe exacto del viaje común de referencia se confirma en el Centro STM).
 
 Dónde se gestiona (sin agenda previa):
 
@@ -2765,7 +2767,7 @@ Qué necesita:
 
 Costo de la tarjeta y dónde se hace:
 
-- Escala oficial STM de emisión y reposición: 1.ª vez, el precio de un viaje común; 2.ª y 3.ª, dos viajes comunes; 4.ª y 5.ª, cuatro viajes comunes; 6.ª en adelante, seis viajes comunes (un viaje común: $52 electrónico; $64 en efectivo).
+- Escala oficial STM de emisión y reposición: 1.ª vez, el precio de un viaje común; 2.ª y 3.ª, dos viajes comunes; 4.ª y 5.ª, cuatro viajes comunes; 6.ª en adelante, seis viajes comunes (el importe del viaje común de referencia se confirma en el Centro STM).
 
 - Concurra sin agenda previa a cualquiera de los Centros de Atención Integral STM (Edificio Sede de la IM, Terminal Colón, Intercambiador Belloni, Tres Cruces, Paso Molino, etc.).
 
@@ -2795,7 +2797,7 @@ Paso 2 — Emisión de nueva tarjeta y recuperación de saldo:
 
 Costos:
 
-- Costo de reposición: en la tarjeta STM común, el equivalente a 2 viajes comunes; en las demás tarjetas (estudiante, jubilado, etc.) rige la escala oficial STM de emisión y reposición: 1.ª vez, un viaje común; 2.ª y 3.ª, dos viajes comunes; 4.ª y 5.ª, cuatro viajes comunes; 6.ª en adelante, seis viajes comunes; un viaje común equivale a $52 electrónico o $64 en efectivo (tarifas del ajuste del 5 de enero de 2026), salvo falla técnica de fábrica comprobada sin daño físico.
+- Costo de reposición: en la tarjeta STM común, el equivalente a 2 viajes comunes; en las demás tarjetas (estudiante, jubilado, etc.) rige la escala oficial STM de emisión y reposición: 1.ª vez, un viaje común; 2.ª y 3.ª, dos viajes comunes; 4.ª y 5.ª, cuatro viajes comunes; 6.ª en adelante, seis viajes comunes; el importe del viaje común de referencia se confirma en el Centro STM, salvo falla técnica de fábrica comprobada sin daño físico.
 
 Más información: https://montevideo.gub.uy/area-tematica/sistema-de-transporte-metropolitano/tarjetas-stm/tipos-de-tarjetas-stm
 
@@ -2843,7 +2845,7 @@ Qué necesita:
 
 Costo de la tarjeta:
 
-- Escala oficial STM de emisión y reposición: 1.ª vez, el precio de un viaje común; 2.ª y 3.ª, dos viajes comunes; 4.ª y 5.ª, cuatro viajes comunes; 6.ª en adelante, seis viajes comunes (un viaje común: $52 electrónico; $64 en efectivo).
+- Escala oficial STM de emisión y reposición: 1.ª vez, el precio de un viaje común; 2.ª y 3.ª, dos viajes comunes; 4.ª y 5.ª, cuatro viajes comunes; 6.ª en adelante, seis viajes comunes (el importe del viaje común de referencia se confirma en el Centro STM).
 
 Dónde y cómo se hace:
 
