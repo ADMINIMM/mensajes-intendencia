@@ -1,14 +1,15 @@
 # Mensajes del Call Center — Intendencia de Montevideo
 
-**Documento maestro consolidado — versión 3**
+**Documento maestro consolidado — versión 4**
 **Fecha de armado:** 20/12/2026
-**Base:** datos de la página publicada (`index.html` / `Mensajes-Intendencia.html`, v4.8.0 — `globalThis.DATOS`). La página es la fuente única de verdad: este documento se regeneró desde ella para que ambos tengan exactamente la misma información.
+**Base:** datos de la página publicada (`index.html` / `Mensajes-Intendencia.html`, v4.8.1 — `globalThis.DATOS`). La página es la fuente única de verdad: este documento se regeneró desde ella para que ambos tengan exactamente la misma información.
 
 ## Estado de verificación (20/12/2026)
 
-- **116 mensajes** (104 numerados + T1–T12), regenerados texto a texto desde `globalThis.DATOS` de la página v4.8.0.
+- **116 mensajes** (104 numerados + T1–T12), regenerados texto a texto desde `globalThis.DATOS` de la página v4.8.1.
 - **Los 116 mensajes terminan dentro de su texto con `Más información: <URL oficial>`** (enlace específico del trámite).
-- **Edición v4.8.0** (ver `AUDITORIA.md` y `CHANGELOG.md`): reescrituras de msgs 5, 85, 92, 94 y 104; correcciones de plazos (descargos: 10 días IM / 10 corridos MTOP), cronograma de taxímetros 2026 cerrado, teléfonos oficiales (CGM 1950 8780; taxímetros 1950 int. 9280/9276/9272), ingreso por Soriano 1372, años de vigencia en importes, siglas desarrolladas (SUCTA, TOTID, DNIC, DNPC, VUCE, STX/STU/SES), trato de «usted» en msgs 79/81, escala D.554 de renovaciones, STM (escala de emisión/reposición, escolares solo líneas urbanas) y Decreto 295/026 (bonificación 50% multas).
+- **v4.8.0** (ver `AUDITORIA.md` y `CHANGELOG.md`): reescrituras de msgs 5, 85, 92, 94 y 104; correcciones de plazos, cronograma de taxímetros, teléfonos oficiales, años de vigencia, siglas, «usted» en 79/81, escala D.554, STM y Decreto 295/026.
+- **v4.8.1**: DNPC corregida a «Dirección Nacional de Policía Científica» (msg 83; fuente oficial gub.uy); paréntesis anidados fuera (msgs 39, 54, 83) y paréntesis sin cerrar (msg 80); T12 alineado con msg 94 (liceos públicos y UTU no exigen beca) + aclaración de las 15 horas en categoría A; fuera la tercera viñeta de msg 95; cupos pagos A/B en viñeta propia (msg 94); «valor 2026» en todos los importes restantes (msgs 2, 12, 14, 15, 21, 28–32, 37, 40, 46–51, 53, 57, 63–65, 79–81, 86–89, T2, T4) y $760/$696 con año; corte TOS 2027 sin hueco en USD 19.000 + «del valor de mercado sin IVA» en el 2,25% (msg 5); «un viaje común» en pesos ($52 electrónico / $64 en efectivo) en msgs 91–94; «80 o más: 1» en la escala D.554 (msg 85); «Por consultas» fusionado (msg 18); «quien rinde de forma particular» (T5); sellado 395 con «importe a consultar con el área responsable» (msgs 1, 4, 67, 100); Res. 4377/26 con plazo inicial de un año desde el 02/07/2026 (msgs 8, T11).
 - Los textos de este documento son **exactamente** los de la página (texto a texto); cualquier diferencia futura se corrige en la página y se regenera aquí.
 
 ## Reglas editoriales para futuras correcciones
@@ -25,7 +26,7 @@
 
 **Contenido consolidado**
 Mensajes: 116 (104 numerados + T1–T12)
-Versión de página: 4.8.0 (20/12/2026)
+Versión de página: 4.8.1 (20/12/2026)
 
 ---
 
@@ -61,7 +62,7 @@ Qué necesita:
 
 Costos:
 
-- Sellado de petición código 395, que se adquiere en Tesorería de la Intendencia (Av. 18 de Julio 1360, piso 1) o se imprime desde la web.
+- Sellado de petición código 395, que se adquiere en Tesorería de la Intendencia (Av. 18 de Julio 1360, piso 1) o se imprime desde la web; el importe se consulta con el área responsable.
 
 Dónde y cómo se hace:
 Se realiza de forma presencial, con agenda previa, en la Unidad Administración de Transporte (Juan Campisteguy 2872 esquina Pedernal), de lunes a viernes de 9:15 a 14:45 h. Por consultas puede escribir a administracion.transporte@imm.gub.uy.
@@ -90,9 +91,9 @@ Qué necesita:
 
 Costos:
 
-- $5.084,34 por 2 chapas y libreta de circulación (autos, camionetas, camiones, remolques y similares).
+- $5.084,34 por 2 chapas y libreta de circulación (autos, camionetas, camiones, remolques y similares), valor 2026.
 
-- $3.304,82 por 1 chapa y libreta (motos, triciclos, cuatriciclos y similares).
+- $3.304,82 por 1 chapa y libreta (motos, triciclos, cuatriciclos y similares), valor 2026.
 
 - Los importes se ajustan en enero de cada año.
 
@@ -153,7 +154,7 @@ Qué necesita:
 
 Costos:
 
-- Sellado de petición código 395, que se adquiere en Tesorería de la Intendencia (Av. 18 de Julio 1360, piso 1) o se imprime desde la web.
+- Sellado de petición código 395, que se adquiere en Tesorería de la Intendencia (Av. 18 de Julio 1360, piso 1) o se imprime desde la web; el importe se consulta con el área responsable.
 
 - Además, al desafectar se deben adjudicar chapas particulares: $5.084,34 (2 chapas y libreta, autos y similares) o $3.304,82 (1 chapa y libreta, motos y similares), valores 2026.
 
@@ -187,7 +188,7 @@ Tenga en cuenta:
 
 - Los empadronados en 2018–2019 exoneraron por los ejercicios 2018 y 2019 (si el valor de mercado no supera los USD 100.000, Acta 48/2018 SUCIVE); desde el ejercicio 2020 tributan el 2,25% del valor de mercado sin IVA.
 
-- Desde enero de 2027 (Texto Ordenado de Sucive 2027): los 0 km eléctricos tributan el 3% del valor sin IVA si son de menos de USD 19.000, el 4% si están entre USD 19.001 y USD 25.000, y el 5% si superan los USD 25.000; los usados empadronados en 2026 mantienen el 3% sobre su valor 0 km sin IVA; los usados anteriores hasta 2025 siguen en el 2,25%.
+- Desde enero de 2027 (Texto Ordenado de Sucive 2027): los 0 km eléctricos tributan el 3% del valor sin IVA si son de menos de USD 19.000, el 4% si están entre USD 19.000 y USD 25.000, y el 5% si superan los USD 25.000; los usados empadronados en 2026 mantienen el 3% sobre su valor 0 km sin IVA; los usados anteriores hasta 2025 siguen en el 2,25% del valor de mercado sin IVA.
 
 - Puede verificar el importe exacto ingresando matrícula y padrón en www.sucive.gub.uy.
 
@@ -266,7 +267,7 @@ Referente a su consulta, le comunico la situación y los requisitos para habilit
 
 
 Estado actual del trámite:
-El registro de nuevas academias de conducir se encuentra temporalmente suspendido por Resolución N.º 4377/26 (que reemplaza a la Resolución N.º 2069/24). La suspensión alcanza solo a la habilitación de academias nuevas; las ya habilitadas continúan funcionando.
+El registro de nuevas academias de conducir se encuentra temporalmente suspendido por Resolución N.º 4377/26 (que reemplaza a la Resolución N.º 2069/24), por un plazo inicial de un año a partir del 02/07/2026. La suspensión alcanza solo a la habilitación de academias nuevas; las ya habilitadas continúan funcionando.
 
 Requisitos generales establecidos para el registro (cuando se rehabilite):
 
@@ -403,9 +404,9 @@ Qué necesita:
 
 Costos:
 
-- $5.084,34 por 2 chapas y libreta (autos, camionetas, camiones, remolques y similares).
+- $5.084,34 por 2 chapas y libreta (autos, camionetas, camiones, remolques y similares), valor 2026.
 
-- $3.304,82 por 1 chapa y libreta (motos, triciclos, cuatriciclos y similares).
+- $3.304,82 por 1 chapa y libreta (motos, triciclos, cuatriciclos y similares), valor 2026.
   *(Los valores se ajustan en enero de cada año).*
 
 Dónde y cómo se agenda:
@@ -453,7 +454,7 @@ Costos:
 
 - $5.084,34 por 2 chapas y libreta (autos y camionetas), valor 2026.
 
-- $3.304,82 por 1 chapa y libreta (motos y similares).
+- $3.304,82 por 1 chapa y libreta (motos y similares), valor 2026.
 
 Casos especiales: Si actúa un representante o tercero, aporte poder o carta poder con vigencia menor a un año (o certificación de firmas); en empresas, certificado notarial de personería. Si el titular no figura como adquirente directo, acredite la propiedad o posesión (título inscripto, compraventa certificada o certificado notarial).
 
@@ -486,9 +487,11 @@ Qué necesita:
 
 Costos:
 
-- $5.084,34 por 2 chapas y libreta.
+- $5.084,34 por 2 chapas y libreta, valor 2026.
 
-- $3.304,82 por 1 chapa y libreta (motos y similares).
+- $3.304,82 por 1 chapa y libreta (motos y similares), valor 2026.
+
+- Los importes se ajustan en enero de cada año.
 
 Dónde y cómo se agenda:
 Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219). Reserve por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
@@ -582,9 +585,9 @@ Costos:
 - $1.675 (valor 2026, IVA incluido).
 
 Cómo se hace:
-La etapa documental se gestiona mediante formulario web y la inspección técnica presencial se realiza en el Servicio de Contralor y Registro Vehicular (Pedernal 2219) según el cronograma anual por matrícula publicado en la ficha oficial. Si la ITV está vencida, debe aprobarla previamente en la planta habilitada correspondiente a su matrícula. Por consultas sobre fechas o inspecciones fuera de plazo escriba a administracion.transporte@imm.gub.uy.
+La etapa documental se gestiona mediante formulario web y la inspección técnica presencial se realiza en el Servicio de Contralor y Registro Vehicular (Pedernal 2219) según el cronograma anual por matrícula publicado en la ficha oficial. Si la ITV está vencida, debe aprobarla previamente en la planta habilitada correspondiente a su matrícula.
 
-El cronograma 2026 cerró el 24/07/2026: durante su vigencia, pasaron por inspección técnica presencial en Pedernal 2219 únicamente los taxímetros empadronados entre 2019 y 2023 inclusive, y los empadronados a partir del 01/01/2024 realizaron solo la etapa documental (enviado el formulario web, la Intendencia solicita por correo electrónico la factura o constancia de láminas de seguridad homologadas (Res. 2489/25), con un plazo de 24 horas para remitirla). El cronograma de cada año se publica en la ficha oficial. Por consultas: administracion.transporte@imm.gub.uy o teléfono 1950 internos 9280, 9276 y 9272.
+El cronograma 2026 cerró el 24/07/2026: durante su vigencia, pasaron por inspección técnica presencial en Pedernal 2219 únicamente los taxímetros empadronados entre 2019 y 2023 inclusive, y los empadronados a partir del 01/01/2024 realizaron solo la etapa documental (enviado el formulario web, la Intendencia solicita por correo electrónico la factura o constancia de láminas de seguridad homologadas (Res. 2489/25), con un plazo de 24 horas para remitirla). El cronograma de cada año se publica en la ficha oficial. Por consultas (fechas o inspecciones fuera de plazo): administracion.transporte@imm.gub.uy o teléfono 1950 internos 9280, 9276 y 9272.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/inspeccion/inspeccion-anual-de-taximetros
 
@@ -666,9 +669,9 @@ Qué necesita:
 
 Costos:
 
-- $5.084,34 por 2 chapas y libreta (auto, camioneta, camión, remolque y similares).
+- $5.084,34 por 2 chapas y libreta (auto, camioneta, camión, remolque y similares), valor 2026.
 
-- $3.304,82 por 1 chapa y libreta (moto, triciclo, cuatriciclo y similares).
+- $3.304,82 por 1 chapa y libreta (moto, triciclo, cuatriciclo y similares), valor 2026.
   *(Los valores se ajustan en enero de cada año).*
 
 Cómo se hace:
@@ -832,9 +835,9 @@ Referente a su consulta, le comunico cómo empadronar en Montevideo un vehículo
 
 Costos:
 
-- $5.084,34 por 2 chapas y libreta de circulación (autos, camionetas, etc.).
+- $5.084,34 por 2 chapas y libreta de circulación (autos, camionetas, etc.), valor 2026.
 
-- $3.304,82 por 1 chapa y libreta (moto, triciclo, cuatriciclo y similares).
+- $3.304,82 por 1 chapa y libreta (moto, triciclo, cuatriciclo y similares), valor 2026.
   *(Los valores se ajustan en enero de cada año).*
 
 Qué necesita:
@@ -866,7 +869,7 @@ Referente a su consulta, le comunico cómo registrar un vehículo destinado al t
 
 Costos:
 
-- $5.084,34 por 2 chapas y libreta de circulación (se ajusta en enero de cada año).
+- $5.084,34 por 2 chapas y libreta de circulación (valor 2026; se ajusta en enero de cada año).
 
 Qué necesita:
 
@@ -902,7 +905,7 @@ Referente a su consulta, le comunico cómo registrar un vehículo con afectació
 
 Costos:
 
-- $5.084,34 por 2 chapas y libreta de circulación (los valores se ajustan en enero de cada año).
+- $5.084,34 por 2 chapas y libreta de circulación (valor 2026; los valores se ajustan en enero de cada año).
 
 Qué necesita:
 
@@ -943,7 +946,7 @@ Qué necesita:
 
 Costos:
 
-- $5.084,34 por 2 chapas y libreta de circulación (los valores se ajustan en enero de cada año).
+- $5.084,34 por 2 chapas y libreta de circulación (valor 2026; los valores se ajustan en enero de cada año).
 
 Dónde y cómo se agenda:
 Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219). Reserve por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=3-EMPADRONAMIENTOS&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
@@ -960,7 +963,7 @@ Referente a su consulta, le comunico cómo registrar un vehículo con afectació
 
 Costos:
 
-- $5.084,34 por 2 chapas y libreta de circulación (los valores se ajustan en enero de cada año).
+- $5.084,34 por 2 chapas y libreta de circulación (valor 2026; los valores se ajustan en enero de cada año).
 
 Qué necesita:
 
@@ -1111,9 +1114,9 @@ Referente a su consulta, le comunico cómo retirar y adjudicar nuevas matrícula
 
 Costos:
 
-- Autos, camionetas, camiones, remolques y similares: $5.084,34 por 2 chapas y libreta.
+- Autos, camionetas, camiones, remolques y similares: $5.084,34 por 2 chapas y libreta, valor 2026.
 
-- Motos, triciclos, cuatriciclos y similares: $3.304,82 por 1 chapa y libreta.
+- Motos, triciclos, cuatriciclos y similares: $3.304,82 por 1 chapa y libreta, valor 2026.
   *(Los valores se ajustan en enero y, al realizar el trámite, el sistema genera el costo de la patente del bimestre en curso).*
 
 Qué necesita:
@@ -1170,7 +1173,7 @@ Costos:
 
 Qué necesita:
 
-- Cédula de identidad o pasaporte uruguayo vigente y en buen estado (en caso de hurto o extravío de la cédula, presente la denuncia policial más el comprobante de reserva de turno en la DNIC (Dirección Nacional de Identificación Civil) para tramitarla).
+- Cédula de identidad o pasaporte uruguayo vigente y en buen estado (en caso de hurto o extravío de la cédula, presente la denuncia policial más el comprobante de reserva de turno en la DNIC, Dirección Nacional de Identificación Civil, para tramitarla).
 
 - Denuncia policial del hurto o extravío de la licencia (o la licencia deteriorada, si es por deterioro).
 
@@ -1196,7 +1199,7 @@ Referente a su consulta, le comunico cómo registrar vehículos de transporte pr
 
 Costos:
 
-- $5.084,34 por 2 chapas y libreta de circulación (los valores se ajustan en enero de cada año).
+- $5.084,34 por 2 chapas y libreta de circulación (valor 2026; los valores se ajustan en enero de cada año).
 
 Qué necesita:
 
@@ -1379,7 +1382,7 @@ Qué necesita:
 
 Costos:
 
-- $1.779,52 por la nueva libreta de circulación y $1.271,09 por el certificado de baja de motor (valores ajustables en enero).
+- $1.779,52 por la nueva libreta de circulación y $1.271,09 por el certificado de baja de motor (valores 2026, ajustables en enero).
 
 Dónde y cómo se agenda:
 Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219). Reserve por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
@@ -1396,7 +1399,7 @@ Referente a su consulta, le comunico cómo actualizar los datos técnicos del ve
 
 Costos:
 
-- $1.779,52 por la nueva libreta de circulación (se ajusta en enero).
+- $1.779,52 por la nueva libreta de circulación (valor 2026; se ajusta en enero).
 
 Qué necesita:
 
@@ -1427,7 +1430,7 @@ Referente a su consulta, le comunico cómo actualizar los datos técnicos del ve
 
 Costos:
 
-- $1.779,52 por la nueva libreta de circulación (se ajusta en enero).
+- $1.779,52 por la nueva libreta de circulación (valor 2026; se ajusta en enero).
 
 Qué necesita:
 
@@ -1472,7 +1475,7 @@ Qué necesita:
 
 Costos:
 
-- $1.779,52 por la nueva libreta de circulación (se ajusta en enero).
+- $1.779,52 por la nueva libreta de circulación (valor 2026; se ajusta en enero).
 
 Dónde y cómo se agenda:
 Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219). Reserve por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
@@ -1511,7 +1514,7 @@ Según el caso:
 
 Costos:
 
-- $1.779,52 por la nueva libreta de circulación (se ajusta en enero).
+- $1.779,52 por la nueva libreta de circulación (valor 2026; se ajusta en enero).
 
 Dónde y cómo se agenda:
 Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219). Reserve por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
@@ -1548,7 +1551,7 @@ Según el caso:
 
 Costos:
 
-- $1.779,52 por la nueva libreta de circulación (se ajusta en enero).
+- $1.779,52 por la nueva libreta de circulación (valor 2026; se ajusta en enero).
 
 Dónde y cómo se agenda:
 Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219). Reserve por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
@@ -1609,7 +1612,7 @@ Qué necesita:
 
 Costos:
 
-- $1.779,52 por la libreta de circulación (los valores se ajustan en enero de cada año).
+- $1.779,52 por la libreta de circulación (valor 2026; los valores se ajustan en enero de cada año).
 
 Dónde y horarios:
 Se realiza de forma presencial en el Servicio de Contralor y Registro Vehicular (Pedernal 2219), de lunes a viernes de 8:15 a 15:00 h, por orden de llegada y sin agenda previa.
@@ -1639,7 +1642,7 @@ Qué necesita:
 - Si se asignan conductores terceros: deben figurar autorizados en la resolución del MEF y en el certificado de importación; adjuntar fotocopia de sus cédulas y licencias de conducir vigentes. Si es leasing, fotocopia del contrato.
 
 Costos y dónde:
-El trámite no tiene costo. Se realiza de forma presencial en el Servicio de Contralor y Registro Vehicular (Pedernal 2219), de lunes a viernes de 8:15 a 15:00 h, sin agenda previa (los vehículos 0 km importados también pueden iniciarse en línea a través de la VUCE (Ventanilla Única de Comercio Exterior)/Sucive; por consultas escriba a empadronamientos@imm.gub.uy).
+El trámite no tiene costo. Se realiza de forma presencial en el Servicio de Contralor y Registro Vehicular (Pedernal 2219), de lunes a viernes de 8:15 a 15:00 h, sin agenda previa (los vehículos 0 km importados también pueden iniciarse en línea a través de la VUCE, Ventanilla Única de Comercio Exterior, y Sucive; por consultas escriba a empadronamientos@imm.gub.uy).
 
 Tenga en cuenta: La exoneración de patente aplica únicamente mientras el vehículo pertenezca a la persona beneficiaria; en caso de venta o fallecimiento debe comunicarse a la Intendencia para evitar que se genere deuda de patente.
 
@@ -1735,7 +1738,7 @@ Costos (incluye chapas y libreta nueva):
 
 - $5.084,34 por 2 chapas y libreta (autos, camionetas, etc.), valor 2026.
 
-- $3.304,82 por 1 chapa y libreta (motos, triciclos y cuatriciclos).
+- $3.304,82 por 1 chapa y libreta (motos, triciclos y cuatriciclos), valor 2026.
 
 Dónde y cómo se agenda:
 Se realiza con agenda previa en el Servicio de Contralor y Registro Vehicular (Pedernal 2219); las nuevas matrículas se entregan una vez aprobada la inspección. Reserve por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml?agenda=TRYCV&recurso=2-TRAMITE-CON-INSPECCION&pagina_retorno=https://www.montevideo.gub.uy&solo_cuerpo=false
@@ -1886,7 +1889,7 @@ Referente a su consulta, le comunico cómo actualizar los datos técnicos del ve
 
 Costos:
 
-- $1.779,52 por la nueva libreta de circulación (los valores se ajustan en enero de cada año).
+- $1.779,52 por la nueva libreta de circulación (valor 2026; los valores se ajustan en enero de cada año).
 
 Qué necesita:
 
@@ -1921,7 +1924,7 @@ Referente a su consulta, le comunico cómo actualizar los datos técnicos en la 
 
 Costos:
 
-- $1.779,52 por la nueva libreta de circulación (se ajusta en enero de cada año).
+- $1.779,52 por la nueva libreta de circulación (valor 2026; se ajusta en enero de cada año).
 
 Qué necesita:
 
@@ -1958,7 +1961,7 @@ Qué necesita:
 
 Costos:
 
-- $1.779,52 si requiere emisión de nueva libreta de circulación (se ajusta en enero de cada año).
+- $1.779,52 si requiere emisión de nueva libreta de circulación (valor 2026; se ajusta en enero de cada año).
 
 Dónde y horarios:
 Se realiza de forma presencial en el Servicio de Contralor y Registro Vehicular (Pedernal 2219), de lunes a viernes de 8:15 a 15:00 h, sin agenda previa.
@@ -2008,7 +2011,7 @@ Qué necesita:
 
 - Libreta de propiedad del vehículo (DIV).
 
-- Sellado administrativo de petición código 395 (se adquiere en Tesorería de la Intendencia, Av. 18 de Julio 1360, piso 1, o se descarga desde la web).
+- Sellado administrativo de petición código 395 (se adquiere en Tesorería de la Intendencia, Av. 18 de Julio 1360, piso 1, o se descarga desde la web); el importe se consulta con el área responsable.
 
 Dónde y cómo se hace:
 Se gestiona con agenda previa en la Unidad Administración de Transporte (Juan Campisteguy 2872 esquina Pedernal), de lunes a viernes de 9:15 a 14:45 h. Por consultas puede escribir a administracion.transporte@imm.gub.uy.
@@ -2300,9 +2303,9 @@ Paso a paso y agenda:
 
 Requisitos para rendir el práctico con vehículo particular: libreta de circulación/propiedad (DIV), SOA vigente, ITV vigente si el vehículo tiene más de 5 años, patente al día; no se puede rendir con matrículas STX (taxi), STU (turismo) ni SES (escolar). El acompañante debe ser mayor de 21 años, con cédula vigente y licencia vigente de igual o superior categoría con al menos 2 años de antigüedad.
 
-Si la persona aspirante tiene 80 años o más, el examen médico inicial se realiza en la Intendencia ($760) en lugar de clínica privada.
+Si la persona aspirante tiene 80 años o más, el examen médico inicial se realiza en la Intendencia ($760, valor 2026) en lugar de clínica privada.
 
-Multa por inasistencia ("Ausente"): si no concurre al examen teórico o práctico agendado y no cancela con antelación o presenta certificado médico justificado, se genera una multa por ausente de $696 que deberá abonar para volver a agendarse.
+Multa por inasistencia ("Ausente"): si no concurre al examen teórico o práctico agendado y no cancela con antelación o presenta certificado médico justificado, se genera una multa por ausente de $696 (valor 2026) que deberá abonar para volver a agendarse.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-por-primera-vez-hasta-79-anos-categoria-a
 
@@ -2324,7 +2327,7 @@ Requisitos principales:
 
 - Certificado médico expedido por una clínica habilitada por la Intendencia de Montevideo.
 
-- Aprobar el examen teórico y el examen práctico (para categoría G1 no se exige certificado de clases de academia; puede rendir con ciclomotor propio o particular con libreta, SOA vigente, casco homologado y acompañante habilitado (mayor de 21 años, cédula vigente y licencia vigente de igual o superior categoría con al menos 2 años de antigüedad).
+- Aprobar el examen teórico y el examen práctico. Para categoría G1 no se exige certificado de clases de academia; puede rendir con ciclomotor propio o particular con libreta, SOA vigente, casco homologado y acompañante habilitado (mayor de 21 años, cédula vigente y licencia vigente de igual o superior categoría con al menos 2 años de antigüedad).
 
 - No tener multas impagas ni convenios atrasados (los convenios por código 3.1.1 no bloquean el trámite).
 
@@ -2335,9 +2338,9 @@ Costos:
 Dónde y cómo se agenda:
 Tras realizar el examen médico en la clínica, reserve día y hora para el examen teórico en el Edificio Sede (Av. 18 de Julio 1360, primer subsuelo). Los cupos se habilitan diariamente a las 8:00 h por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml
 
-Si la persona aspirante tiene 80 años o más, el examen médico inicial se realiza en la Intendencia ($760) en lugar de clínica privada.
+Si la persona aspirante tiene 80 años o más, el examen médico inicial se realiza en la Intendencia ($760, valor 2026) en lugar de clínica privada.
 
-Multa por inasistencia ("Ausente"): si no concurre al examen teórico o práctico agendado y no cancela con antelación o presenta certificado médico justificado, se genera una multa por ausente de $696 que deberá abonar para volver a agendarse.
+Multa por inasistencia ("Ausente"): si no concurre al examen teórico o práctico agendado y no cancela con antelación o presenta certificado médico justificado, se genera una multa por ausente de $696 (valor 2026) que deberá abonar para volver a agendarse.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-por-primera-vez-categoria-g1-y-g2-motos-hasta-79-anos-inclusive
 
@@ -2372,9 +2375,9 @@ Costos:
 Dónde y cómo se agenda:
 Tras realizar el examen médico en la clínica, reserve día y hora para el examen teórico en el Edificio Sede (Av. 18 de Julio 1360, primer subsuelo). Los cupos se liberan todos los días a las 8:00 h por WhatsApp al 099 019 500, llamando al 1950 4000 (opción 2) o en la web: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml
 
-Si la persona aspirante tiene 80 años o más, el examen médico inicial se realiza en la Intendencia ($760) en lugar de clínica privada.
+Si la persona aspirante tiene 80 años o más, el examen médico inicial se realiza en la Intendencia ($760, valor 2026) en lugar de clínica privada.
 
-Multa por inasistencia ("Ausente"): si no concurre al examen teórico o práctico agendado y no cancela con antelación o presenta certificado médico justificado, se genera una multa por ausente de $696 que deberá abonar para volver a agendarse.
+Multa por inasistencia ("Ausente"): si no concurre al examen teórico o práctico agendado y no cancela con antelación o presenta certificado médico justificado, se genera una multa por ausente de $696 (valor 2026) que deberá abonar para volver a agendarse.
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos/solicitud/licencia-de-conducir-por-primera-vez-categoria-g1-y-g2-motos-hasta-79-anos-inclusive
 
@@ -2426,7 +2429,7 @@ Requisitos principales:
 
 - Cédula de identidad o pasaporte uruguayo vigente y licencia anterior vigente (descargue la aplicación Sucive antes de concurrir).
 
-- Certificado de Antecedentes Judiciales obligatorio para todas las categorías profesionales (se tramita ante la DNPC (Dirección Nacional de Política Criminal) y se envía electrónicamente a la Intendencia de Montevideo).
+- Certificado de Antecedentes Judiciales obligatorio para todas las categorías profesionales (se tramita ante la DNPC, Dirección Nacional de Policía Científica, y se envía electrónicamente a la Intendencia de Montevideo).
 
 - Examen médico en la Intendencia de Montevideo (llevar impresos análisis de sangre —glicemia, perfil lipídico y VDRL—, examen de orina simple con vigencia menor a 6 meses y carné de vacuna antitetánica vigente; lentes de armazón si usa lentes de contacto; certificado médico complementario en caso de dislipemias, hipertensión arterial, tratamiento psiquiátrico, cirugía ocular o afecciones osteomusculoarticulares).
 
@@ -2494,7 +2497,7 @@ Qué necesita:
 
 Escala de vigencia por edad (art. D.554 del Digesto Departamental), categorías amateur (A, G1, G2) — años máximos:
 
-- Hasta 55 años: 10. 56: 9. 57: 8. 58: 7. 59: 6. 60 a 68: 5. 69: 4. 70 a 78: 3. 79: 2. 80: 1.
+- Hasta 55 años: 10. 56: 9. 57: 8. 58: 7. 59: 6. 60 a 68: 5. 69: 4. 70 a 78: 3. 79: 2. 80 o más: 1.
 
 - Categorías profesionales (B, C, D, E, F, H y G3): hasta 55: 10; 56: 9; 57: 8; 58: 7; 59: 6; 60 a 65: 5; 66: 4; 67: 3; 68: 2; 69 en adelante: 1. En ningún caso la vigencia puede exceder el día en que la persona cumpla 75 años.
 
@@ -2551,7 +2554,7 @@ Qué necesita:
 
 - Para el resto de los países: licencia vigente + certificado de antecedentes apostillado/legalizado por el Ministerio de Relaciones Exteriores; o rendir los exámenes teórico y práctico como aspirante en Montevideo.
 
-- Examen médico vigente: en clínica habilitada para amateur hasta 79 años sin patologías restrictivas, o en la Intendencia de Montevideo ($760) para mayores de 80 años o patologías restrictivas.
+- Examen médico vigente: en clínica habilitada para amateur hasta 79 años sin patologías restrictivas, o en la Intendencia de Montevideo ($760, valor 2026) para mayores de 80 años o patologías restrictivas.
 
 Costos:
 
@@ -2581,7 +2584,7 @@ Qué necesita:
 
 - Licencia de conducir del departamento de origen vigente (o denuncia policial en caso de hurto o extravío).
 
-- Certificado médico: en clínica habilitada para amateur hasta 79 años sin patologías restrictivas, o en la Intendencia de Montevideo ($760) para profesionales/G3, mayores de 80 años o patologías restrictivas.
+- Certificado médico: en clínica habilitada para amateur hasta 79 años sin patologías restrictivas, o en la Intendencia de Montevideo ($760, valor 2026) para profesionales/G3, mayores de 80 años o patologías restrictivas.
 
 - Constancia de domicilio en Montevideo (factura de servicio público a su nombre, recibo de sueldo o certificado de vecindad).
 
@@ -2623,7 +2626,7 @@ Qué necesita:
 
 Costos:
 
-- $1.779,52 por la emisión de la nueva libreta de circulación (valor ajustable en enero de cada año).
+- $1.779,52 por la emisión de la nueva libreta de circulación (valor 2026, ajustable en enero de cada año).
 
 Dónde y cómo se agenda:
 
@@ -2660,7 +2663,7 @@ Qué necesita:
 
 Costos:
 
-- $1.779,52 por la emisión de la nueva libreta de circulación (valor ajustable en enero).
+- $1.779,52 por la emisión de la nueva libreta de circulación (valor 2026, ajustable en enero).
 
 Dónde y cómo se agenda:
 
@@ -2716,7 +2719,7 @@ Qué necesita y costo:
 
 - La recarga mínima es de $100 y la máxima de $8.000. Puede adherirse al sistema pospago sin costo adicional.
 
-- En caso de reposición por extravío, hurto o rotura, tiene un costo equivalente a 2 viajes comunes.
+- En caso de reposición por extravío, hurto o rotura, tiene un costo equivalente a 2 viajes comunes (un viaje común: $52 con dinero electrónico o pospago; $64 en efectivo).
 
 Dónde se gestiona (sin agenda previa):
 
@@ -2762,7 +2765,7 @@ Qué necesita:
 
 Costo de la tarjeta y dónde se hace:
 
-- Escala oficial STM de emisión y reposición: 1.ª vez, el precio de un viaje común; 2.ª y 3.ª, dos viajes comunes; 4.ª y 5.ª, cuatro viajes comunes; 6.ª en adelante, seis viajes comunes.
+- Escala oficial STM de emisión y reposición: 1.ª vez, el precio de un viaje común; 2.ª y 3.ª, dos viajes comunes; 4.ª y 5.ª, cuatro viajes comunes; 6.ª en adelante, seis viajes comunes (un viaje común: $52 electrónico; $64 en efectivo).
 
 - Concurra sin agenda previa a cualquiera de los Centros de Atención Integral STM (Edificio Sede de la IM, Terminal Colón, Intercambiador Belloni, Tres Cruces, Paso Molino, etc.).
 
@@ -2792,7 +2795,7 @@ Paso 2 — Emisión de nueva tarjeta y recuperación de saldo:
 
 Costos:
 
-- Costo de reposición: en la tarjeta STM común, el equivalente a 2 viajes comunes; en las demás tarjetas (estudiante, jubilado, etc.) rige la escala oficial STM de emisión y reposición: 1.ª vez, un viaje común; 2.ª y 3.ª, dos viajes comunes; 4.ª y 5.ª, cuatro viajes comunes; 6.ª en adelante, seis viajes comunes (salvo falla técnica de fábrica comprobada sin daño físico).
+- Costo de reposición: en la tarjeta STM común, el equivalente a 2 viajes comunes; en las demás tarjetas (estudiante, jubilado, etc.) rige la escala oficial STM de emisión y reposición: 1.ª vez, un viaje común; 2.ª y 3.ª, dos viajes comunes; 4.ª y 5.ª, cuatro viajes comunes; 6.ª en adelante, seis viajes comunes; un viaje común equivale a $52 electrónico o $64 en efectivo (tarifas del ajuste del 5 de enero de 2026), salvo falla técnica de fábrica comprobada sin daño físico.
 
 Más información: https://montevideo.gub.uy/area-tematica/sistema-de-transporte-metropolitano/tarjetas-stm/tipos-de-tarjetas-stm
 
@@ -2822,7 +2825,9 @@ Categorías de pago:
 
 Cupos mensuales:
 
-- Con gratuidad: del 1.º de marzo al 31 de diciembre, hasta 50 cupos gratuitos por mes y hasta 50 cupos pagos categoría A adicionales; del 1.º de enero al 28 de febrero, hasta 100 cupos pagos categoría A (no rige la gratuidad). Los cupos gratuitos vencen el 31 de diciembre; los pagos valen 1 año desde la recarga. Se recarga entre 20 y 100 cupos por mes.
+- Con gratuidad: del 1.º de marzo al 31 de diciembre, hasta 50 cupos gratuitos por mes y hasta 50 cupos pagos categoría A adicionales; del 1.º de enero al 28 de febrero, hasta 100 cupos pagos categoría A (no rige la gratuidad). Los cupos gratuitos vencen el 31 de diciembre.
+
+- Estudiantes pagos categorías A y B: hasta 100 cupos pagos por mes; mínimo 20 por recarga; los pagos valen 1 año desde la recarga.
 
 Escolares (no requieren tarjeta):
 
@@ -2838,7 +2843,7 @@ Qué necesita:
 
 Costo de la tarjeta:
 
-- Escala oficial STM de emisión y reposición: 1.ª vez, el precio de un viaje común; 2.ª y 3.ª, dos viajes comunes; 4.ª y 5.ª, cuatro viajes comunes; 6.ª en adelante, seis viajes comunes.
+- Escala oficial STM de emisión y reposición: 1.ª vez, el precio de un viaje común; 2.ª y 3.ª, dos viajes comunes; 4.ª y 5.ª, cuatro viajes comunes; 6.ª en adelante, seis viajes comunes (un viaje común: $52 electrónico; $64 en efectivo).
 
 Dónde y cómo se hace:
 
@@ -2861,8 +2866,6 @@ No existe una tarjeta STM exclusiva para mayores de 70:
 - Quienes tienen 70 años y cumplen los requisitos de la tarjeta de jubilado o pensionista (mujeres desde 55 y hombres desde 60 años, pasividad de BPS, del Servicio de Retiro y Pensiones de las Fuerzas Armadas o de la Dirección Nacional de Asistencia y Seguridad Social Policial, e ingresos por debajo de los topes: categoría A hasta $24.024 y categoría B hasta $37.752) pueden obtener la tarjeta de jubilado (viaje categoría A $14 y categoría B $23, con los beneficios del viaje de 1 hora; tarifas del ajuste del 5 de enero de 2026).
 
 - El resto puede usar la tarjeta STM común (viaje de 1 hora $52 y de 2 horas $78).
-
-- Quienes sean estudiantes menores de 20 años con beca de 100% tienen el beneficio estudiantil.
 
 Dónde se gestionan las tarjetas:
 
@@ -2980,7 +2983,7 @@ Qué necesita:
 
 - Documentación tributaria al día: BPS, DGI y Sucive sin deudas.
 
-- Sellado administrativo de petición código 395.
+- Sellado administrativo de petición código 395 (importe a consultar con el área responsable).
 
 - Cédulas de identidad del transferente y del adquirente.
 
@@ -3148,7 +3151,7 @@ Cómo cancelar o reprogramar una reserva ya hecha:
 
 - También puede solicitar la cancelación por WhatsApp al 099 019 500 o llamando al 1950 4000 (opción 2) antes del horario agendado.
 
-Tenga en cuenta: En trámites de licencia de conducir, los cupos diarios se liberan a las **8:00 h** y cancelar a tiempo evita que se aplique la multa por inasistencia ("Ausente" de $696).
+Tenga en cuenta: En trámites de licencia de conducir, los cupos diarios se liberan a las **8:00 h** y cancelar a tiempo evita que se aplique la multa por inasistencia ("Ausente" de $696, valor 2026).
 
 Más información: https://www.montevideo.gub.uy/sae/agendarReserva/Paso1.xhtml
 
@@ -3186,7 +3189,7 @@ Cuándo corresponde clínica habilitada:
 
 - Una vez aprobado el examen médico, la clínica carga el certificado directamente en el sistema informático de la Intendencia (tiene una validez de 180 días corridos para completar el trámite).
 
-Cuándo debe realizarse el examen médico en la Intendencia de Montevideo ($760):
+Cuándo debe realizarse el examen médico en la Intendencia de Montevideo ($760, valor 2026):
 
 - Categorías profesionales (**B, C, D, E, F, H**) y motocicleta **G3**.
 
@@ -3210,7 +3213,7 @@ Por qué verificar la habilitación:
 
 - Para la categoría **A** (automóvil), el mínimo obligatorio de 15 horas de clase puede hacerse de forma particular o por una academia habilitada; para las categorías **G1** y **G2** (motocicleta) no se exige academia.
 
-- Si el trámite se hace por academia, es la academia la que accede al sistema oficial para emitir el certificado electrónico de clases y agendar el práctico de sus alumnos; el rendidor particular se rige por los mensajes de examen práctico particular y de cada categoría.
+- Si el trámite se hace por academia, es la academia la que accede al sistema oficial para emitir el certificado electrónico de clases y agendar el práctico de sus alumnos; quien rinde de forma particular se rige por los mensajes de examen práctico particular y de cada categoría.
 
 Consulte el listado actualizado de academias habilitadas (con dirección, teléfono y estado vigente) en: https://tramites.montevideo.gub.uy/sites/tramites.montevideo.gub.uy/files/tramites/documentos/academiasdeconducirhabilitadas_4.pdf
 
@@ -3349,7 +3352,7 @@ Correos de atención directa por área:
 
 - **Ingeniería de Tránsito (impacto vial, reservas de espacio, cortes de calle, señalización):** ingenieria.transito@imm.gub.uy
 
-- **Registro de Academias de Conducir:** solicitud.nuevasacademias@imm.gub.uy
+- **Registro de Academias de Conducir:** solicitud.nuevasacademias@imm.gub.uy — no habilitado mientras dure la suspensión de nuevas habilitaciones (Resolución N.º 4377/26, plazo inicial de un año desde el 02/07/2026).
 
 Atención telefónica y WhatsApp general:
 
@@ -3375,7 +3378,7 @@ Licencias de conducir:
 
 Transporte:
 
-- Tarjeta STM Estudiante: desde la inscripción en la enseñanza media (ANEP/UTU, universidades o institutos habilitados); con beca de 100% da acceso a viajes gratuitos según edad y ciclo.
+- Tarjeta STM Estudiante: desde la inscripción en la enseñanza media (ANEP/UTU, universidades o institutos habilitados). Los liceos públicos y UTU no exigen beca para los viajes gratuitos según edad y ciclo; los liceos privados exigen beca del 100%.
 
 
 Otros trámites:
@@ -3388,7 +3391,7 @@ Tenga en cuenta:
 
 - Para licencias, descargue la app Sucive antes de concurrir al examen médico.
 
-- Ningún trámite de licencia exige academia: el examen práctico puede rendirse de forma particular o por academia.
+- Ningún trámite de licencia exige academia: el examen práctico puede rendirse de forma particular o por academia (en categoría A se mantienen las 15 horas de clase obligatorias, particulares o por academia).
 
 Más información: https://tramites.montevideo.gub.uy/tramites-y-tributos
 

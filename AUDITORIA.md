@@ -2,6 +2,27 @@
 
 **Fecha:** 14/12/2026 · **Versión auditada:** v4.5.1
 
+## Auditoría editorial v4.8.1 (20/12/2026)
+
+Parche puntual sobre `globalThis.DATOS` (solo contenido + `VERSION: "4.8.1"`):
+
+- **DNPC (msg 83):** corregido a **Dirección Nacional de Policía Científica** — fuente oficial: [gub.uy/ministerio-interior](https://www.gub.uy/ministerio-interior/comunicacion/noticias/nuevo-local-atencion-publico-para-expedicion-certificado-antecedentes) y [gub.uy/tramites](https://www.gub.uy/tramites/certificado-antecedentes-judiciales-segun-ley-ndeg19791). Fuera los paréntesis anidados de msgs 39 (DNIC), 54 (VUCE) y 83 (DNPC), y el paréntesis sin cerrar del msg 80.
+- **Res. 4377/26 (msgs 8, T11):** suspensión de nuevas habilitaciones de academias **por un plazo inicial de un año a partir del 02/07/2026** — fuente oficial: [PDF «Resolución N.º 4377/26»](https://tramites.montevideo.gub.uy/sites/tramites.montevideo.gub.uy/files/tramites/documentos/Resoluci%C3%B3n%20N%C2%BA%204377_26.pdf) y la ficha [Registro de academias de conducir](http://tramites.montevideo.gub.uy/tramites-y-tributos/registro/academias-de-conducir) («Temporalmente no está habilitado el trámite, por Resolución 4377/26»).
+- **Distancia >1 km para becas (msg 94):** NO se agrega. La página oficial [Categorías de estudiantes STM](http://montevideo.gub.uy/tipo/area-tematica/sistema-de-transporte-metropolitano/categorias-de-estudiantes-para-tarjetas-stm) (act. 01/12/2026) no publica requisito de distancia; el criterio «distancia superior a un kilómetro» solo aparece en el anuncio del piloto de recarga automática de boletos gratuitos de STM (setiembre 2026, redes sociales), no en la ficha oficial.
+- **STM en pesos (msgs 91–94):** «un viaje común» = **$52** (dinero electrónico/pospago) o **$64** (efectivo) — fuente oficial: [Tarifas del transporte colectivo urbano](https://montevideo.gub.uy/tipo/area-tematica/sistema-de-transporte-metropolitano/tarifas-del-transporte-colectivo-urbano) (act. 31/08/2026).
+- **TOS 2027 eléctricos (msg 5):** corte oficial — 3% «inferior a U$S 19.000», 4% «entre U$S 19.001 y U$S 25.000», 5% «superior a U$S 25.000»; se redactó sin hueco (el 4% desde USD 19.000 inclusive) — fuente oficial: [Texto Ordenado del Sucive 2027, Congreso de Intendentes](https://www.gub.uy/congreso-intendentes/comunicacion/publicaciones/texto-ordenado-del-sucive-2027).
+- **Sellado 395 (msgs 1, 4, 67, 100):** sin monto confirmado en fuente oficial → «importe a consultar con el área responsable» (código 395 confirmado en la ficha de [habilitación de ambulancias](https://tramites.montevideo.gub.uy/tramites-y-tributos/habilitacion/ambulancias)).
+
+### URLs oficiales confirmadas (pedido explícito)
+
+- **1950 8780 — Centro de Gestión de Movilidad (msg 97):** [montevideo.gub.uy/institucional/dependencias/centro-de-gestion-de-movilidad](https://montevideo.gub.uy/institucional/dependencias/centro-de-gestion-de-movilidad) («Teléfono: 1950 8780»).
+- **Art. D.554 — plazos de vigencia por edad (msg 85):** [normativa.montevideo.gub.uy/articulo/65474](http://normativa.montevideo.gub.uy/articulo/65474) (Digesto Departamental de Montevideo, Decreto JDM 36.530).
+- **Decreto 295/026 — bonificación 50% multas (msg 104):** [Texto Ordenado del Sucive 2027, Congreso de Intendentes](https://www.gub.uy/congreso-intendentes/comunicacion/publicaciones/texto-ordenado-del-sucive-2027) — art. 23: «rebaja unificada del 50% del valor indicado para su código en el decreto 303/023» (pago al contado antes de la primera cuota de patente del año siguiente), «FUENTE: decreto 295/026».
+
+- **Validación:** 116 mensajes; 116/116 con «Más información: https://...»; todo mensaje con `$` incluye «2026»; cero paréntesis desbalanceados; cero «Política Criminal»; `mensajes-completos.md` 116/116 idéntico a la página.
+
+---
+
 ## Auditoría editorial v4.8.0 (20/12/2026)
 
 Edición mayor de contenido, verificada contra la web oficial. Solo se tocó `globalThis.DATOS` y la versión (`VERSION: "4.8.0"`): nada de estilos, lógica ni interfaz.

@@ -7,6 +7,36 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.8.1 - 20/12/2026
+
+**Parche editorial puntual: DNPC, paréntesis, STM en pesos, importes 2026 y Res. 4377/26**
+
+Solo `globalThis.DATOS` y la versión (`VERSION: "4.8.1"`): sin cambios de estilos, lógica ni interfaz.
+
+1. **DNPC corregida (msg 83):** el Certificado de Antecedentes Judiciales se tramita ante la **Dirección Nacional de Policía Científica** (fuente oficial: gub.uy/ministerio-interior y gub.uy/tramites), no «Política Criminal». Fuera también los paréntesis anidados de msgs 39 (DNIC), 54 (VUCE) y 83 (DNPC).
+2. **T12:** el punto de Tarjeta STM Estudiante se alinea con msg 94 (liceos públicos y UTU no exigen beca para la gratuidad; los privados, beca del 100%); el último punto aclara «(en categoría A se mantienen las 15 horas de clase obligatorias, particulares o por academia)».
+3. **Msg 95:** fuera la tercera viñeta («Quienes sean estudiantes menores de 20 años con beca de 100%...»).
+4. **Msg 94:** viñeta propia para cupos de estudiantes pagos categorías A y B (hasta 100 cupos pagos por mes; mínimo 20 por recarga; validez de 1 año). **Distancia >1 km para becas: NO se agrega** — la página oficial de categorías STM (act. 01/12/2026) no publica requisito de distancia; el criterio «>1 km» solo aparece en el anuncio del piloto de recarga automática de boletos gratuitos (STM, setiembre 2026, redes sociales), no en la ficha oficial.
+5. **Msg 80:** corregido el paréntesis sin cerrar de la viñeta del examen práctico (reestructurada sin anidar).
+6. **Suspensión de academias (Res. 4377/26):** T11 agrega la nota de que el correo no está habilitado mientras dure la suspensión; msg 8 agrega el plazo verificado en el PDF oficial: **un año a partir del 02/07/2026** («Suspender el otorgamiento de nuevas habilitaciones para Academias de Conducir, por el plazo inicial de un año, a partir del 2 de julio de 2026»).
+7. **Importes 2026:** «valor/valores 2026» en msgs 2, 12, 15 (con ajuste en enero), 21, 28, 29, 30, 31, 32, 37, 40, 46, 47, 48, 49, 50, 51, 53, 63, 64, 65, 88, 89, T2 y T4; unificados en msgs 14 y 57; $760/$696 con año en msgs 79, 80, 81, 86 y 87.
+8. **Menores:** msg 5 — corte TOS 2027 sin hueco (3% «de menos de USD 19.000»; 4% «entre USD 19.000 y 25.000»; 5% «más de 25.000») y «del valor de mercado sin IVA» en el 2,25%; msgs 91–94 — «un viaje común» equivale a **$52 electrónico/pospago o $64 en efectivo** (página oficial de tarifas STM, act. 31/08/2026); msg 85 — «80 o más: 1»; msg 18 — «Por consultas» fusionado en una sola línea; T5 — «quien rinde de forma particular»; msgs 1, 4, 67 y 100 — sellado 395 sin monto confirmado → «importe a consultar con el área responsable».
+9. **URLs oficiales confirmadas** (detalle en `AUDITORIA.md`): CGM 1950 8780, art. D.554 y Decreto 295/026.
+
+### Verificación
+
+- Script de edición con asserts de conteo (todos pasaron); `node --check` en los 5 scripts inline.
+- Validación: 116 mensajes; 116/116 terminan con «Más información: https://...»; todo mensaje con `$` incluye «2026»; cero paréntesis desbalanceados; cero «Política Criminal».
+- `mensajes-completos.md` regenerado desde DATOS: 116/116 coinciden texto a texto con la página; ambos HTML idénticos (1462619 B).
+
+### Archivos
+
+- `index.html` / `Mensajes-Intendencia.html`: 1462619 B, SHA-256 `30cfad836ce77d320156370a224d5feca08e905d0c1b33a070275b30115c0cf1`.
+- `mensajes-completos.md`: regenerado (versión 4 del documento).
+- Backup previo: `backup/…-pre-v481-2026-12-20.*`.
+
+---
+
 ## v4.8.0 - 20/12/2026
 
 **Edición editorial mayor verificada en la web oficial + «Más información» en los 116 mensajes**

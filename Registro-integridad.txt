@@ -17,6 +17,27 @@ Fecha de registro: 2026-12-10 (America/Montevideo)
 ==================================================================
 ==================================================================
 ==================================================================
+REGISTRO v4.8.1 (20/12/2026) — parche editorial: DNPC, paréntesis, STM en pesos, importes 2026
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1462619 bytes
+SHA-256: 30cfad836ce77d320156370a224d5feca08e905d0c1b33a070275b30115c0cf1
+
+Solo globalThis.DATOS + VERSION "4.8.1". DNPC → Dirección Nacional
+de Policía Científica (msg 83); paréntesis anidados fuera (39/54/83)
+y sin cerrar (80); T12 alineado con msg 94 + 15 horas cat. A; fuera
+tercera viñeta msg 95; cupos pagos A/B en viñeta propia (94);
+«valor 2026» en importes restantes (2, 12, 14, 15, 21, 28-32, 37,
+40, 46-51, 53, 57, 63-65, 79-81, 86-89, T2, T4) y $760/$696 con año;
+TOS 2027 sin hueco en USD 19.000 + 2,25% del valor de mercado sin IVA
+(msg 5); viaje común $52 electrónico / $64 efectivo (msgs 91-94);
+«80 o más: 1» (msg 85); «Por consultas» fusionado (18); sellado 395
+«consultar con el área responsable» (1, 4, 67, 100); Res. 4377/26:
+un año desde el 02/07/2026 (msgs 8, T11). Validación: 116/116,
+paréntesis balanceados, cero «Política Criminal», $→2026 OK.
+Backup: backup/…-pre-v481-2026-12-20.
+
+==================================================================
 REGISTRO v4.8.0 (20/12/2026) — edición editorial mayor + «Más información» en los 116
 ==================================================================
 Mensajes-Intendencia.html / index.html
