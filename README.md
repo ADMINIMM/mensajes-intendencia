@@ -5,7 +5,7 @@ Página única autocontenida (`Mensajes-Intendencia.html`), funciona offline en 
 
 - **Repo:** `ADMINIMM/mensajes-intendencia` (público).
 - **Pages:** `https://adminimm.github.io/mensajes-intendencia/` (publica `index.html`).
-- **Estado:** v4.7.1 — `Mensajes-Intendencia.html` 1467842 B. SHA-256 `64D8A007AFC031A4E4A50BA5E4F5086ECE3763FDADB118A3BD4561FA568EBC65`.
+- **Estado:** v4.7.2 — `Mensajes-Intendencia.html` 1441636 B. SHA-256 `c262064c24e4361f16e474db54f85ec47f121add02ad713001e0c46f400daf5f`.
 - **Contenido:** 116 mensajes (104 numerados + T1–T12) con correcciones verificadas contra fichas oficiales (17/12/2026) y títulos realineados.
 - **Perfiles:** todos borrados (13/12/2026) — la página arranca de cero (sin perfiles).
 
@@ -26,7 +26,7 @@ Página única autocontenida (`Mensajes-Intendencia.html`), funciona offline en 
 ## Pendiente
 
 - (ninguno crítico) — sync, errores, reglas, auth (opción B: solo contraseña), icons, video y eliminación de perfiles están hechos.
-- **Riesgo aceptado:** Firestore sin autenticación (lectura pública de `perfiles`); el usuario eligió «solo contraseña» (opción B).
+- **Riesgo aceptado:** Firestore sin autenticación (lectura pública de `perfiles`); el usuario eligió «solo contraseña» (opción B). v4.7.2: `delete` de `perfiles` bloqueado en las reglas (antes abierto). Pendiente mayor: el id de doc es FNV-1a de nombre+contraseña (oráculo offline de contraseñas) — cambiarlo rompería la sync actual.
 
 ## Errores / pitfalls encountered (lecciones)
 

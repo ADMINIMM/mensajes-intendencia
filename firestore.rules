@@ -8,12 +8,14 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
 
-    // Datos cifrados por perfil (id = hash nombre+PIN).
+    // Datos cifrados por perfil (id = hash nombre+contraseña).
     // La página hace get/set/onSnapshot SOLO de su documento (no lista la colección).
-    // delete se permite para mantenimiento/limpieza de docs de prueba.
+    // FIX auditoría 20/12: delete fuera — eliminarPerfil es solo local y la página
+    // nunca borra docs remotos; abierto permitía a cualquiera borrar el perfil
+    // de otro si conocía su id (las reglas no pueden distinguir quién escribe).
     match /perfiles/{docId} {
-      allow get, create, update, delete: if true;
-      allow list: if false;
+      allow get, create, update: if true;
+      allow list, delete: if false;
     }
 
     // Reportes de errores: la página solo escribe (id único por reporte).

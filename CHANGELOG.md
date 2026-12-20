@@ -7,6 +7,25 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.7.2 - 20/12/2026
+
+**Limpieza de código muerto + reglas endurecidas**
+
+- Borrado `faq.js` completo (481 líneas): la sección «Preguntas frecuentes» fue reemplazada por «Guía rápida» (v4.x) y su UI no existe en el HTML; el script quedaba inerte. Arranque movido a un script propio de 4 líneas (`initApp()`), que además pasa a ejecutarse DESPUÉS de sync.js (los wrappers de sync quedan activos desde el inicio).
+- Borrada la sección 11 «Respaldo JSON» (~160 líneas): exportar/importar/restaurar-todo/intentarCargarRespaldo — sus botones no existen en el HTML (dead). `wireRespaldos` queda solo con los botones vivos (Eliminados, PDF multas). Se fue el fetch 404 de `ediciones-mensajes.json` en cada carga.
+- `firestore.rules`: `delete` de `perfiles` bloqueado (la página nunca borra docs remotos — `eliminarPerfil` es solo local; abierto permitía borrar el perfil de otro si se conocía su id). Desplegado y verificado por REST: delete → 403, get/create → 200. Queda un doc `perfiles/p_auditcheck` con placeholder inofensivo (no borrable por diseño).
+
+### Verificación
+
+- `node --check` 5 scripts; Playwright: 116 tarjetas, overlay/initApp OK, panel Eliminados OK, crear perfil + favorito + renombrar/cambio de pass conservando datos. Consola: solo favicon 404 (el 404 de ediciones-mensajes.json desapareció).
+
+### Archivos
+
+- `Mensajes-Intendencia.html` / `index.html`: 1441636 B, SHA-256 `c262064c24e4361f16e474db54f85ec47f121add02ad713001e0c46f400daf5f`.
+- Backup previo: `backup/…-pre-audit-2026-12-20.html` (v4.7.1 incluido en el mismo día).
+
+---
+
 ## v4.7.1 - 20/12/2026
 
 **Auditoría de código: 5 correcciones (pérdida de datos, sesión rota, eliminación, importación)**

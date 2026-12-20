@@ -1456,7 +1456,6 @@ section[id] { scroll-margin-top: calc(var(--topbar-h) + 12px); }
           <button id="btn-limpiar-filtros" class="btn-editar btn-limpiar" type="button" hidden>Limpiar filtros</button>
           <div class="respaldo-btns" role="group" aria-label="Respaldo de datos">
             <button id="btn-eliminados" class="btn-editar" type="button" hidden>Eliminados (0)</button>
-            <input id="input-respaldo" type="file" accept=".json,application/json" hidden>
           </div>
           <button id="btn-ocultar-filtros" class="btn-editar btn-toggle-filtros" type="button" aria-pressed="false"
                   title="Ocultar el buscador y los filtros para scrollear con más espacio">Ocultar filtros</button>
@@ -1730,7 +1729,6 @@ const ORDEN_KEY = "im-orden";
 const ELIM_KEY = "im-eliminados";
 const EDIT_KEY = (id) => "im-edit-" + id;
 const DEPTO_MSG_KEY = "im-depto-msgs";
-const FAQ_KEY = "im-faqs";
 const FAV_KEY = "im-fav";
 const HIST_KEY = "im-historial";
 const COPIADOS_KEY = "im-copiados";
@@ -1952,7 +1950,7 @@ function renderCambios() {
     if (tieneAcciones) {
       const b = document.createElement("button"); b.className = "cambio-descartar"; b.type = "button";
       if (c.descartado) {
-        const puedeRec = (c.tipo === "edicion" && p.texto != null) || (c.tipo === "faq" && p.pregunta) || ["fav", "voto", "elimino", "restaurar", "orden", "depto", "error"].includes(c.tipo);
+        const puedeRec = (c.tipo === "edicion" && p.texto != null) || ["fav", "voto", "elimino", "restaurar", "orden", "depto", "error"].includes(c.tipo);
         if (puedeRec) { b.textContent = "Recuperar"; b.addEventListener("click", () => recuperarCambio(idx)); row.appendChild(b); }
       } else { b.textContent = "Descartar"; b.addEventListener("click", () => descartarCambio(idx)); row.appendChild(b); }
     }
@@ -1976,10 +1974,6 @@ function aplicarCambio(c, revertir) {
       if (revertir) { if (it.__original != null) it.texto = it.__original; LS.del(EDIT_KEY(p.id)); }
       else if (p.texto != null) { it.texto = p.texto; LS.set(EDIT_KEY(p.id), p.texto); }
     }
-  } else if (c.tipo === "faq" && p.id) {
-    let fl = faqGuardadas().filter((f) => f.id !== p.id);
-    if (!revertir && p.pregunta) fl.unshift({ pregunta: p.pregunta, id: p.id });
-    LS.set(FAQ_KEY, fl.slice(0, 60));
   } else if (c.tipo === "elimino" && p.id) {
     let el = eliminados();
     if (revertir) el = el.filter((x) => x !== String(p.id));
@@ -3242,122 +3236,9 @@ function ordenarPorCategoria(items, categoria) {
     .map((x) => x.item);
 }
 
-/* ============================ 11. RESPALDO JSON (export/import) ============================ */
-const NOMBRE_RESPALDO = "ediciones-mensajes.json";
-
-function edicionesPendientes() {
-  const out = {};
-  for (const it of MESSAGES.concat(TRANSVERSALES)) {
-    if (it.__original != null && it.texto !== it.__original) out[String(it.id)] = it.texto;
-  }
-  return out;
-}
-
-function exportarEdiciones() {
-  const preguntas = typeof globalThis.__faqExport === "function" ? globalThis.__faqExport() : [];
-  const data = {
-    fecha: new Date().toISOString(),
-    version: 2,
-    ediciones: edicionesPendientes(),
-    preguntas,
-    orden: ordenUsuario(),
-    eliminados: eliminados(),
-    deptoMsgs: deptoMsgs(),
-    favoritos: favoritos(),
-    votos: votos(),
-    historial: historialBusquedas(),
-    copiados: copiados(),
-  };
-  const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(blob);
-  a.download = NOMBRE_RESPALDO;
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-  return Object.keys(data.ediciones).length;
-}
-
-// Importa un respaldo v1 o v2 (los campos nuevos son opcionales: un respaldo viejo sigue funcionando).
-function aplicarRespaldo(data) {
-  if (!data || typeof data !== "object" ||
-      (!data.ediciones && !data.preguntas && !data.orden && !data.eliminados && !data.deptoMsgs)) {
-    throw new Error("Archivo de respaldo inválido");
-  }
-  let aplicadas = 0;
-  for (const [id, texto] of Object.entries(data.ediciones || {})) {
-    const it = CATALOGO.find((x) => String(x.id) === String(id));
-    if (it && typeof texto === "string") {
-      it.texto = texto;
-      LS.set(EDIT_KEY(id), texto);
-      aplicadas++;
-    }
-  }
-  if (Array.isArray(data.preguntas) && typeof globalThis.__faqImport === "function") {
-    globalThis.__faqImport(data.preguntas);
-    if (typeof faqPintarGuardadas === "function") faqPintarGuardadas();
-  }
-  if (Array.isArray(data.orden)) guardarLista(ORDEN_KEY, data.orden);
-  if (Array.isArray(data.eliminados)) guardarLista(ELIM_KEY, data.eliminados);
-  if (data.deptoMsgs && typeof data.deptoMsgs === "object") guardarDeptoMsgs(data.deptoMsgs);
-  if (Array.isArray(data.favoritos)) guardarLista(FAV_KEY, data.favoritos.map(String));
-  if (data.votos && typeof data.votos === "object" && !Array.isArray(data.votos)) LS.set(VOTOS_KEY, data.votos);
-  if (Array.isArray(data.historial)) guardarLista(HIST_KEY, data.historial.filter((x) => typeof x === "string").slice(0, 12));
-  if (Array.isArray(data.copiados)) guardarLista(COPIADOS_KEY, data.copiados.slice(0, 10));
-  return aplicadas;
-}
-
-async function importarEdiciones(file) {
-  const texto = await file.text();
-  const data = JSON.parse(texto);
-  const n = aplicarRespaldo(data);
-  render();
-  return n;
-}
-
-// Carga automática por http/https (en file:// el navegador bloquea fetch local).
-let respaldoIntentado = false;
-async function intentarCargarRespaldo() {
-  if (respaldoIntentado) return;
-  respaldoIntentado = true;
-  if (location.protocol === "file:") return;
-  try {
-    const r = await fetch(NOMBRE_RESPALDO, { cache: "no-store" });
-    if (!r.ok) return;
-    const n = aplicarRespaldo(await r.json());
-    if (n > 0) render();
-  } catch { /* silencioso */ }
-}
-
-function restaurarTodosLosTextos() {
-  let n = 0;
-  for (const it of MESSAGES.concat(TRANSVERSALES)) {
-    if (it.__original != null) it.texto = it.__original;
-    LS.del(EDIT_KEY(it.id));
-    n++;
-  }
-  registrarCambio("restaurar", "Textos restaurados al original (" + n + ")");
-  render();
-  return n;
-}
-
+// v4.7.2: solo quedan los botones vivos (eliminados y PDF de multas);
+// exportar/importar/restaurar-todo se borraron con la sección 11 (sin botones en el HTML).
 function wireRespaldos() {
-  const btnExp = document.getElementById("btn-exportar-ediciones");
-  const btnImp = document.getElementById("btn-importar-ediciones");
-  const btnRes = document.getElementById("btn-restaurar-todo");
-  const input = document.getElementById("input-respaldo");
-  if (btnRes && btnRes.dataset.wired !== "1") {
-    btnRes.dataset.wired = "1";
-    btnRes.addEventListener("click", () => {
-      const ok = confirm("¿Restaurar todos los textos originales?\n\nSe borrarán las ediciones guardadas en este navegador. Los mensajes vuelven a la versión del archivo.");
-      if (!ok) return;
-      const n = restaurarTodosLosTextos();
-      const orig = btnRes.textContent;
-      btnRes.textContent = "Restaurados: " + n;
-      setTimeout(() => { btnRes.textContent = orig; }, 2200);
-    });
-  }
   const btnElim = document.getElementById("btn-eliminados");
   if (btnElim && btnElim.dataset.wired !== "1") {
     btnElim.dataset.wired = "1";
@@ -3373,33 +3254,6 @@ function wireRespaldos() {
     btnPdf.dataset.wired = "1";
     btnPdf.addEventListener("click", () => copiarPdfMultas(btnPdf));
   }
-
-  if (!btnExp || btnExp.dataset.wired === "1") return;
-  btnExp.dataset.wired = "1";
-  btnExp.addEventListener("click", () => {
-    const n = exportarEdiciones();
-    const original = btnExp.textContent;
-    btnExp.textContent = "Respaldadas: " + n;
-    setTimeout(() => { btnExp.textContent = original; }, 2000);
-  });
-  if (!btnImp || btnImp.dataset.wired === "1") return;
-  btnImp.dataset.wired = "1";
-  btnImp.addEventListener("click", () => input.click());
-  input.addEventListener("change", async () => {
-    const file = input.files && input.files[0];
-    if (!file) return;
-    try {
-      const n = await importarEdiciones(file);
-      const original = btnImp.textContent;
-      btnImp.textContent = "Aplicadas: " + n;
-      setTimeout(() => { btnImp.textContent = original; }, 2500);
-    } catch {
-      const original = btnImp.textContent;
-      btnImp.textContent = "Archivo inválido";
-      setTimeout(() => { btnImp.textContent = original; }, 2500);
-    }
-    input.value = "";
-  });
 }
 
 /* ---- Panel de eliminados ---- */
@@ -3977,7 +3831,6 @@ function render() {
   if (!Array.isArray(MESSAGES) || MESSAGES.length === 0) throw new Error("MESSAGES is empty");
   // Se recuerda cuál tarjeta estaba abierta para no cerrarla al repintar.
   const abiertaId = document.querySelector(".card.accordion-item.open")?.dataset.id ?? null;
-  if (typeof globalThis.__faqReset === "function") globalThis.__faqReset();
   aplicarEdicionesGuardadas(MESSAGES);
   aplicarEdicionesGuardadas(TRANSVERSALES);
   const visibles = catalogoVisible();
@@ -3996,7 +3849,6 @@ function render() {
   wireOnce("filters", wireFilters);
   wireOnce("multas", initBuscadorMultas);
   wireRespaldos();
-  intentarCargarRespaldo();
   applyFilters();
   if (abiertaId != null) abrirTarjeta(abiertaId, { scroll: false, conservarFiltros: true });
 }
@@ -4030,7 +3882,7 @@ function abrirDesdeHash() {
 }
 
 /* ============================ 19. INIT ============================ */
-// Se ejecuta desde faq.js (último script): así wireFaq() ya está definida.
+// Lo invoca el script de arranque al final del documento (v4.7.2).
 function initApp() {
   migrarPerfiles(); aplicarPrefijo(); buildPerfilUI(); wireCambios(); wireErrores(); wireGuia();
   initTema();
@@ -4045,487 +3897,6 @@ function initApp() {
   // Entrar siempre pide la contraseña (PBKDF2/AES-GCM no se puede re-derivar sin ella).
   mostrarSelectorPerfiles();
 }</script>
-<script>"use strict";
-/* ============================================================
-   faq.js v2.0 — "Preguntas frecuentes" (puerto fiel de v1)
-   Pregunta libre del usuario -> trámite del catálogo + requisitos.
-   Pipeline: normalizar -> quitar vacías -> sinónimos -> puntuar
-   título/keywords/categoría/texto -> filtro de edad -> filtro de
-   intención -> resultados ordenados.
-   ============================================================ */
-
-const FAQ_VACIAS = new Set([
-  "que", "quien", "como", "cuando", "donde", "cuanto", "cuanta", "cuantos", "cuantas",
-  "quiero", "queria", "quisiera", "necesito", "debo", "puedo", "podre", "hay",
-  "para", "por", "con", "sin", "del", "los", "las", "una", "uno", "unos", "unas",
-  "el", "la", "lo", "mi", "mis", "su", "sus", "es", "son", "ser", "esta", "estan",
-  "hacer", "hago", "hace", "sacar", "sacarme", "saco", "tramite", "tramites", "gestion",
-  "hola", "buenas", "buenos", "dias", "tardes", "noches", "favor", "gracias",
-  "anos", "anios", "edad", "tema", "caso", "consulta", "me", "te", "se", "les",
-  "tener", "tengo", "tenes", "tiene", "tuve", "quiero", "puede", "pueden",
-  "al", "a", "de", "en", "y", "o", "u", "mas", "muy", "ya", "no", "si", "le",
-  "algun", "alguna", "cual", "cuales", "sobre", "desde", "hasta", "tambien",
-  "turno", "agenda", "cita", "conducir", "ayuda", "informacion", "saber",
-]);
-
-// Forma de la pregunta -> raíz canónica usada en títulos/keywords.
-const FAQ_SINONIMOS = [
-  [/renov|renuev|vencid|vencio|caduc/, "renov"],
-  [/licencia|libreta de conducir|carne de conducir|carnet de conducir/, "licencia"],
-  [/automovil|coche|auto\b|vehicul|rodado|chapas/, "vehicul"],
-  [/\bmotos?\b|motocicleta|birrodato|ciclomotor|scooter/, "moto"],
-  [/camioneta|utilitario/, "camioneta"],
-  [/camion|transporte de carga|mediano y gran porte/, "camion"],
-  [/empadron|matricul|patentamiento/, "empadron"],
-  [/titularidad|\btitular\b|transferencia|transferir|vender|venta|compraventa/, "transfer"],
-  [/desguace|desarmar|deshacerme|dar de baja/, "baja"],
-  [/multa|contravencion|infraccion|sancion/, "multa"],
-  [/convenio|financiar|cuota|plan de pago/, "convenio"],
-  [/descargo|reclamo|impugnar|revisar la multa/, "descargo"],
-  [/estacionamiento|estacionar|aparcar|zona tarifada|parquimetro/, "estacion"],
-  [/discapacidad|discapacitado|cud|sdi|movilidad reducida/, "discapacidad"],
-  [/duplicado|perdi|perdida|extravio|robo|hurto|me robaron/, "duplicado"],
-  [/prescrip|caducidad de la multa/, "prescrip"],
-  [/guinche|grua|acarreo|se lo llevaron|remolcado/, "guinch"],
-  [/taximetros?|\btaxis?\b/, "taxi profesional"],
-  [/\bremises?\b/, "remise profesional"],
-  [/ambulancias?/, "ambulancia profesional"],
-  [/escolares?/, "escolar profesional"],
-  [/omnibus|micros?\b/, "omnibus profesional"],
-  [/profesional/, "profesional"],
-  [/inspeccion tecnica vehicular|inspeccion tecnica|\bitv\b|revision tecnica/, "itv"],
-  [/inspeccion/, "inspeccion"],
-  [/liberar|libero|liberacion|liberen|retirar mi|recuperar mi/, "liber"],
-  [/modific|actualizar datos/, "modific"],
-  [/cambiar|cambio|cambiarle|cambiarlo/, "cambi"],
-  [/inscrib|inscripcion|anotar/, "inscripcion"],
-  [/patente|tributo|impuesto/, "patente"],
-  [/cuesta|cuestan|precio|valor|sale|tarifa|arancel/, "costo"],
-  [/homolog/, "homolog"],
-  [/primera vez|nunca tuve|sacar por primera/, "primeravez"],
-];
-
-function faqNormalizar(texto) {
-  let t = norm(texto || "");
-  for (const [re, canon] of FAQ_SINONIMOS) t = t.replace(new RegExp(re.source, "g"), " " + canon + " ");
-  return t;
-}
-
-const FAQ_EDAD_PALABRA = {
-  sesenta: 60, "sesenta y cinco": 65, setenta: 70, "setenta y cinco": 75,
-  "ochenta": 80, "ochenta y cinco": 85, noventa: 90,
-};
-
-function faqEdad(texto) {
-  const t = norm(texto || "");
-  let m = t.match(/(\d{2,3})\s*(anos|anios)/);
-  if (m) { const n = parseInt(m[1], 10); if (n >= 14 && n <= 110) return n; }
-  m = t.match(/tengo(?:\s+ya)?\s+(\d{2,3})\b/);
-  if (m) { const n = parseInt(m[1], 10); if (n >= 14 && n <= 110) return n; }
-  m = t.match(/(?:mayores?\s+de|mas\s+de|desde\s+los?|a\s+partir\s+de\s+los?)\s+(\d{2,3})\b/);
-  if (m) { const n = parseInt(m[1], 10); if (n >= 14 && n <= 110) return n; }
-  for (const [palabra, valor] of Object.entries(FAQ_EDAD_PALABRA)) {
-    if (t.includes(palabra)) return valor;
-  }
-  return null;
-}
-
-function faqRangoEdad(titulo) {
-  const t = norm(titulo || "");
-  let m = t.match(/entre\s+(\d{2})\s+y\s+(\d{2})\s*anos/);
-  if (m) return [parseInt(m[1], 10), parseInt(m[2], 10)];
-  m = t.match(/(\d{2})\s+a\s+(\d{2})\s*anos/);
-  if (m) return [parseInt(m[1], 10), parseInt(m[2], 10)];
-  m = t.match(/hasta\s+(\d{2})\s*anos/);
-  if (m) return [0, parseInt(m[1], 10)];
-  m = t.match(/(?:a partir de|desde)\s+(?:los\s+)?(\d{2})\s*anos/);
-  if (m) return [parseInt(m[1], 10), 200];
-  m = t.match(/^(\d{2})\s*anos/);
-  if (m) return [parseInt(m[1], 10), 200];
-  return null;
-}
-
-const FAQ_MODIFICADORES = ["modific", "baja", "cese", "supletorio", "devolucion", "constancia", "previa", "duplicado", "extravio", "profesional", "discapacidad"];
-const FAQ_DEBILES = new Set(["vehicul"]);
-const FAQ_GENERICAS = new Set(["datos", "tecnicos", "vehiculos", "vehicul", "licencia", "conducir", "multas", "multa", "tramite", "espacio", "cambi"]);
-
-let FAQ_INDEX = null;
-
-function faqPalabras(s) {
-  return new Set(s.split(/[^a-z0-9]+/).filter(Boolean));
-}
-
-function faqToca(palabras, tk) {
-  if (palabras.has(tk)) return true;
-  if (tk.length < 5) return false;
-  for (const w of palabras) if (w.startsWith(tk)) return true;
-  return false;
-}
-
-function faqIndex() {
-  if (FAQ_INDEX) return FAQ_INDEX;
-  FAQ_INDEX = CATALOGO.map((item) => {
-    const titulo = item.tramite || item.titulo || "";
-    const tituloN = faqNormalizar(titulo.replace(/\(?\s*excepto[^)]*\)?/i, " "));
-    const keywordsN = faqNormalizar((item.keywords || []).join(" "));
-    const categoriaN = faqNormalizar(item.categoria || "");
-    const textoN = faqNormalizar(item.texto || "");
-    return {
-      item,
-      titulo,
-      tituloN,
-      keywordsN,
-      categoriaN,
-      textoN,
-      tituloW: faqPalabras(tituloN),
-      keywordsW: faqPalabras(keywordsN),
-      categoriaW: faqPalabras(categoriaN),
-      textoW: faqPalabras(textoN),
-      rango: faqRangoEdad(titulo),
-      esRenovacion: /renov/.test(norm(titulo)) || /como renovar|renovacion de la licencia/.test(norm((item.texto || "").slice(0, 220))),
-      esPrimeraVez: /primera vez|aspirante|inscripcion/.test(norm(titulo)) || /por primera vez/.test(norm((item.texto || "").slice(0, 220))),
-      esMulta: norm(item.categoria || "") === "multas" || /contravencion|multa/.test(norm(titulo)),
-    };
-  });
-  return FAQ_INDEX;
-}
-
-function faqPuntuar(entrada, tokens, edad, intencion, esMultaQ) {
-  let score = 0;
-  let aciertosFuertes = 0;
-  let enTitulo = 0;
-
-  for (const tk of tokens) {
-    let mejor = 0;
-    const tope = FAQ_DEBILES.has(tk) ? 20 : 99;
-    if (faqToca(entrada.tituloW, tk)) { mejor = Math.min(30, tope); if (!FAQ_DEBILES.has(tk)) enTitulo++; }
-    if (faqToca(entrada.keywordsW, tk)) mejor = Math.max(mejor, Math.min(22, tope));
-    if (faqToca(entrada.categoriaW, tk)) mejor = Math.max(mejor, 10);
-    if (faqToca(entrada.textoW, tk)) mejor = Math.max(mejor, 8);
-    if (mejor === 0 && tk.length >= 6) {
-      for (const w of entrada.tituloW) {
-        if (w.length >= 5 && editDistance(tk, w) <= 1) { mejor = 14; break; }
-      }
-    }
-    if (mejor >= 22) aciertosFuertes++;
-    score += mejor;
-  }
-  if (enTitulo > 1) score += (enTitulo - 1) * 6;
-
-  let sobrantes = 0;
-  for (const w of entrada.tituloW) {
-    if (w.length < 5 || FAQ_GENERICAS.has(w)) continue;
-    if (!tokens.some((tk) => tk === w || (tk.length >= 5 && (w.startsWith(tk) || tk.startsWith(w))))) sobrantes++;
-  }
-  score -= Math.min(8, sobrantes * 1.5);
-  if (tokens.length && enTitulo >= tokens.length) score += 12;
-  for (const w of FAQ_MODIFICADORES) {
-    if (entrada.tituloW.has(w) && !tokens.includes(w)) score -= (w === "profesional" || w === "discapacidad") ? 24 : 8;
-  }
-
-  if (edad != null && entrada.rango) {
-    const [min, max] = entrada.rango;
-    if (edad >= min && edad <= max) {
-      score += 45;
-      if (max - min <= 10) score += 18;
-    }
-  }
-  if (edad == null && entrada.rango) score -= entrada.rango[0] > 0 ? 20 : 3;
-
-  if (intencion === "renov") {
-    if (entrada.esRenovacion) score += 28;
-    if (entrada.esPrimeraVez) score -= 28;
-  } else if (intencion === "primeravez") {
-    if (entrada.esPrimeraVez) score += 28;
-    if (entrada.esRenovacion) score -= 20;
-  }
-
-  if (esMultaQ) score += entrada.esMulta ? 20 : -25;
-
-  if (entrada.textoN.includes("que necesita")) score += 6;
-  if (entrada.textoN.includes("costos:")) score += 3;
-
-  return { score, aciertosFuertes, enTitulo };
-}
-
-function buscarTramitePorPregunta(pregunta, limite) {
-  const tope = limite || 5;
-  const edad = faqEdad(pregunta);
-  const textoCanon = faqNormalizar(pregunta);
-  const tokens = [...new Set(textoCanon.split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !FAQ_VACIAS.has(w)))];
-  const intencion = tokens.includes("renov") ? "renov"
-    : tokens.includes("primeravez") ? "primeravez" : null;
-  const esMultaQ = tokens.some((t) => t === "multa" || t === "contravencion" || t === "infraccion");
-  const utiles = tokens;
-  if (utiles.length === 0 && edad == null) return [];
-
-  const resultados = [];
-  for (const entrada of faqIndex()) {
-    if (edad != null && entrada.rango) {
-      const [min, max] = entrada.rango;
-      if (edad < min || edad > max) continue;
-    }
-    if (intencion === "renov" && entrada.esPrimeraVez) continue;
-    if (intencion === "primeravez" && entrada.esRenovacion) continue;
-
-    const { score, aciertosFuertes, enTitulo } = faqPuntuar(entrada, utiles, edad, intencion, esMultaQ);
-    if (aciertosFuertes === 0 && utiles.length > 0) continue;
-    if (score <= 0) continue;
-    resultados.push({ item: entrada.item, score, aciertosFuertes, enTitulo });
-  }
-  resultados.sort((a, b) =>
-    b.score - a.score || b.aciertosFuertes - a.aciertosFuertes || b.enTitulo - a.enTitulo
-  );
-  return resultados.slice(0, tope);
-}
-
-/* ---- Preguntas guardadas (pregunta -> trámite), persistidas ---- */
-function faqGuardadas() {
-  const v = LS.get(FAQ_KEY, []);
-  return Array.isArray(v) ? v.filter((f) => f && typeof f.pregunta === "string" && f.id != null) : [];
-}
-function faqGuardar(pregunta, id) {
-  const lista = faqGuardadas().filter((f) => f.id !== String(id));
-  lista.unshift({ pregunta: pregunta.trim(), id: String(id) });
-  LS.set(FAQ_KEY, lista.slice(0, 60));
-  registrarCambio("faq", "Pregunta guardada: " + pregunta.trim(), { id: String(id), pregunta: pregunta.trim() });
-  return lista;
-}
-function faqBorrar(id) {
-  const lista = faqGuardadas();
-  const removed = lista.find((f) => f.id === String(id));
-  const nueva = lista.filter((f) => f.id !== String(id));
-  LS.set(FAQ_KEY, nueva);
-  registrarCambio("faq", "Pregunta borrada" + (removed ? ": " + removed.pregunta : ""), { id: String(id), pregunta: removed ? removed.pregunta : "" });
-  return nueva;
-}
-
-globalThis.__faqExport = () => faqGuardadas();
-globalThis.__faqReset = () => { FAQ_INDEX = null; };
-globalThis.__faqImport = (lista) => {
-  if (!Array.isArray(lista)) return 0;
-  LS.set(FAQ_KEY, lista.slice(0, 60));
-  return lista.length;
-};
-
-/* ---- UI ---- */
-function faqResultadoNode(item, destacado) {
-  const card = document.createElement("article");
-  card.className = "card faq-resultado" + (destacado ? " faq-destacado" : "");
-  const h = document.createElement("h3");
-  h.className = "faq-resultado-titulo";
-  h.textContent = (item.tramite || item.titulo) + "  ·  #" + item.id;
-  const meta = document.createElement("div");
-  meta.className = "card-tags";
-  const t1 = document.createElement("span"); t1.className = "tag"; t1.textContent = item.categoria || "";
-  meta.append(t1);
-  if (item.codigoMulta) { const t2 = document.createElement("span"); t2.className = "tag tag-codigo"; t2.textContent = "Art. " + item.codigoMulta; meta.append(t2); }
-    const p = document.createElement("p");
-  p.className = "texto";
-  p.textContent = item.texto;
-  const foot = document.createElement("div");
-  foot.className = "card-foot";
-  const a = document.createElement("a");
-  a.className = "fuente"; a.href = item.fuente; a.target = "_blank"; a.rel = "noopener";
-  a.textContent = "Fuente oficial";
-  const btn = document.createElement("button");
-  btn.type = "button"; btn.className = "btn-copiar"; btn.textContent = "Copiar";
-  btn.addEventListener("click", () => copyText(item.texto, btn, { id: item.id, label: `#${item.id} ${item.tramite || item.titulo}` }));
-  const acciones = document.createElement("div");
-  acciones.className = "card-acciones";
-  const ver = document.createElement("button");
-  ver.type = "button"; ver.className = "btn-editar"; ver.textContent = "Ver en el catálogo";
-  ver.addEventListener("click", () => { if (typeof abrirTarjeta === "function") abrirTarjeta(item.id); });
-  acciones.append(ver, btn);
-  foot.append(a, acciones);
-  card.append(h, meta, p, foot);
-  return card;
-}
-
-function faqChip(pregunta, id, borrable) {
-  const abrirPregunta = () => {
-    const input = document.getElementById("faq-input");
-    if (input) { input.value = pregunta; }
-    faqBuscar();
-  };
-  if (!borrable) {
-    const b = document.createElement("button");
-    b.type = "button";
-    b.className = "chip faq-chip";
-    b.textContent = pregunta;
-    b.title = "Trámite asociado: #" + id;
-    b.addEventListener("click", abrirPregunta);
-    return b;
-  }
-  const wrap = document.createElement("span");
-  wrap.className = "chip faq-chip faq-chip-guardada";
-  const txt = document.createElement("button");
-  txt.type = "button";
-  txt.className = "faq-chip-txt";
-  txt.textContent = pregunta;
-  txt.title = "Trámite asociado: #" + id;
-  txt.addEventListener("click", abrirPregunta);
-  const x = document.createElement("button");
-  x.type = "button";
-  x.className = "faq-chip-x";
-  x.textContent = "×";
-  x.title = "Quitar de guardadas";
-  x.setAttribute("aria-label", "Quitar de guardadas");
-  x.addEventListener("click", () => {
-    faqBorrar(id);
-    faqPintarGuardadas();
-  });
-  wrap.append(txt, x);
-  return wrap;
-}
-
-function faqPintarGuardadas() {
-  const box = document.getElementById("faq-guardadas");
-  if (!box) return;
-  const lista = faqGuardadas();
-  box.innerHTML = "";
-  box.hidden = lista.length === 0;
-  if (!lista.length) return;
-  const label = document.createElement("span");
-  label.className = "faq-label";
-  label.textContent = "Guardadas:";
-  box.appendChild(label);
-  const chips = document.createElement("div");
-  chips.className = "chips";
-  for (const f of lista) chips.appendChild(faqChip(f.pregunta, f.id, true));
-  box.appendChild(chips);
-}
-
-function faqAtajoMultas(pregunta) {
-  const box = document.createElement("div");
-  box.className = "faq-atajo";
-  const palabras = norm(pregunta).split(/[^a-z0-9.]+/)
-    .filter((w) => w.length >= 3 && !FAQ_VACIAS.has(w) && !/^(multa|multas|multaron|infraccion|infracciones|contravencion)$/.test(w));
-  const consulta = palabras.join(" ");
-  const b = document.createElement("button");
-  b.type = "button";
-  b.className = "btn-editar";
-  b.textContent = consulta ? `Buscar «${consulta}» en costos de multas` : "Ir al buscador de costos de multas";
-  b.addEventListener("click", () => {
-    const inp = document.getElementById("buscador-multas-input");
-    if (!inp) return;
-    inp.value = consulta;
-    inp.dispatchEvent(new Event("input", { bubbles: true }));
-    if (typeof scrollToTarget === "function") scrollToTarget(document.getElementById("buscador-multas"));
-    inp.focus({ preventScroll: true });
-  });
-  const t = document.createElement("span");
-  t.className = "faq-label";
-  t.textContent = "¿Busca el valor de una multa?";
-  box.append(t, b);
-  return box;
-}
-
-function faqBuscar() {
-  const input = document.getElementById("faq-input");
-  const resBox = document.getElementById("faq-resultados");
-  const vacio = document.getElementById("faq-sin-resultados");
-  const guardar = document.getElementById("faq-btn-guardar");
-  if (!input || !resBox) return;
-
-  const pregunta = input.value.trim();
-  resBox.innerHTML = "";
-  if (guardar) { guardar.disabled = true; guardar.dataset.id = ""; }
-  if (vacio) vacio.hidden = true;
-  if (pregunta.length < 3) return;
-
-  const matches = buscarTramitePorPregunta(pregunta, 3);
-  const hablaDeMulta = /\b(multa|multas|multaron|infraccion|infracciones|contravencion|cuanto sale la multa)\b/.test(norm(pregunta));
-  if (hablaDeMulta) resBox.appendChild(faqAtajoMultas(pregunta));
-  if (matches.length === 0) {
-    if (vacio) vacio.hidden = false;
-    return;
-  }
-
-  const [mejor, ...otras] = matches;
-  resBox.appendChild(faqResultadoNode(mejor.item, true));
-  if (guardar) { guardar.disabled = false; guardar.dataset.id = String(mejor.item.id); }
-
-  if (otras.length) {
-    const box = document.createElement("div");
-    box.className = "faq-otras";
-    const label = document.createElement("span");
-    label.className = "faq-label";
-    label.textContent = "Otras coincidencias:";
-    box.appendChild(label);
-    const chips = document.createElement("div");
-    chips.className = "chips";
-    for (const m of otras) {
-      const b = document.createElement("button");
-      b.type = "button";
-      b.className = "chip";
-      b.textContent = "#" + m.item.id + " " + (m.item.tramite || m.item.titulo);
-      b.addEventListener("click", () => {
-        resBox.innerHTML = "";
-        resBox.appendChild(faqResultadoNode(m.item, true));
-        if (guardar) { guardar.disabled = false; guardar.dataset.id = String(m.item.id); }
-      });
-      chips.appendChild(b);
-    }
-    box.appendChild(chips);
-    resBox.appendChild(box);
-  }
-}
-
-function wireFaq() {
-  const input = document.getElementById("faq-input");
-  const form = document.getElementById("faq-form");
-  const btn = document.getElementById("faq-btn-buscar");
-  const guardar = document.getElementById("faq-btn-guardar");
-  const ejemplos = document.getElementById("faq-ejemplos");
-  const count = document.getElementById("faq-count");
-  if (!input) return;
-  if (count) count.textContent = CATALOGO.length + " trámites";
-
-  if (form) form.addEventListener("submit", (e) => { e.preventDefault(); faqBuscar(); });
-  if (btn) btn.addEventListener("click", (e) => { e.preventDefault(); faqBuscar(); });
-  input.addEventListener("input", () => { clearTimeout(wireFaq._t); wireFaq._t = setTimeout(faqBuscar, 220); });
-  if (guardar) {
-    guardar.addEventListener("click", () => {
-      const id = guardar.dataset.id;
-      if (!id) return;
-      faqGuardar(input.value.trim() || ("Pregunta #" + id), id);
-      faqPintarGuardadas();
-      const orig = guardar.textContent;
-      guardar.textContent = "Pregunta guardada";
-      setTimeout(() => { guardar.textContent = orig; }, 1800);
-    });
-  }
-  if (ejemplos) {
-    const sugeridas = [
-      "quiero renovar la licencia tengo 80 años",
-      "renovar licencia 75 años",
-      "perdí la licencia, quiero el duplicado",
-      "sacar licencia de moto por primera vez",
-      "quiero vender mi auto y cambiar de titular",
-      "cuánto sale empadronar un auto importado",
-      "me sacaron el auto con la grúa",
-      "quiero hacer un convenio por las multas",
-      "cómo sacar el duplicado de la libreta de circulación",
-      "cuánto sale la ITV para un auto particular",
-      "me multaron por estacionar en la rampa, qué hago",
-      "quiero exonerar la patente de mi auto eléctrico",
-    ];
-    for (const s of sugeridas) {
-      const b = document.createElement("button");
-      b.type = "button";
-      b.className = "chip";
-      b.textContent = s;
-      b.addEventListener("click", () => { input.value = s; faqBuscar(); });
-      ejemplos.appendChild(b);
-    }
-  }
-  faqPintarGuardadas();
-}
-
-/* ---- Arranque: ambos scripts ya están cargados ---- */
-wireFaq();
-if (typeof initApp === "function") initApp();</script>
 <script>
 "use strict";
 /* ============================================================
@@ -4555,7 +3926,7 @@ function fbDocId(nombre, pin) {
 }
 function fbSnapshots() {
   const datos = {};
-  for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-faqs", "im-depto-msgs", "im-cambios", "im-errores"]) datos[k] = LS.get(k, null);
+  for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-depto-msgs", "im-cambios", "im-errores"]) datos[k] = LS.get(k, null);
   const edits = {};
   if (CRYPTO_OK) {
     for (const k of Object.keys(MEM)) if (k.indexOf("im-edit-") === 0) edits[k.slice(8)] = MEM[k];
@@ -4593,7 +3964,7 @@ async function fbAplicarRemoto(remoto) {
   } else if (remoto.datos) datos = remoto.datos;
   if (!datos) return false;
   _fbMerging = true;
-  for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-faqs", "im-depto-msgs", "im-cambios", "im-errores"]) {
+  for (const k of ["im-fav", "im-votos", "im-orden", "im-eliminados", "im-depto-msgs", "im-cambios", "im-errores"]) {
     if (datos[k] !== null && datos[k] !== undefined) LS.set(k, datos[k]);
   }
   for (const id of Object.keys(datos["im-edits"] || {})) LS.set("im-edit-" + id, datos["im-edits"][id]);
@@ -4705,6 +4076,11 @@ function fbReportarError(tipo, tramite, desc) {
     } catch { window_FB = null; /* offline: sin sync */ }
   })();
 })();
+</script>
+<script>
+"use strict";
+/* v4.7.2: arranque (antes lo hacia faq.js, eliminado en auditoria) */
+initApp();
 </script>
 <div id="video-modal" class="video-modal" hidden>
   <div class="video-modal-card">
