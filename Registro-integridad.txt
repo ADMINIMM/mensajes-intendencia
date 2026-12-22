@@ -20,6 +20,17 @@ Fecha de registro: 2026-12-10 (America/Montevideo)
 ==================================================================
 ==================================================================
 ==================================================================
+REGISTRO v4.9.5 (22/12/2026) - cierre integral Fase 1: auditoría 116 fuentes + transición 2026→2027
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1468426 bytes
+SHA-256: 002fb5c3fdd92d459c36851394345decbf3ed4ba64f9060d2402b88a61c5847e
+VERSION 4.9.3→4.9.5 (corrige desfase de v4.9.4). Sin cambios de texto ni link/fuente.
+81 fichas oficiales cotejadas (costos coinciden); TOS 2027 y STM verificados.
+9 pendientes cerrados (2, 5, 23, 53, 66, 74, 75, 88, 101); siguen 8 (62, 64, 65, 67, 68, 73, T2, T5).
+Matriz: AUDITORIA_V495.md (VERIFICADO 100 / DERIVACION_VALIDA 14 / NO_CONFIRMADO 2 / BLOQUEADO 0).
+Checks: node --check 5/5, paridad, linkcheck 0 rotos, file:// 120 tarjetas.
+==================================================================
 REGISTRO v4.9.4 (22/12/2026) - reparación de enlaces rotos/truncados (21 msgs) + linkcheck 0 rotos
 ==================================================================
 Mensajes-Intendencia.html / index.html

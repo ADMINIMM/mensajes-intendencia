@@ -7,6 +7,33 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.9.5 - 22/12/2026
+
+**Cierre integral Fase 1: auditoría de las 116 fuentes oficiales + transición 2026→2027**
+
+Verificación real contra fuentes oficiales (montevideo.gub.uy, tramites.montevideo.gub.uy, sucive.gub.uy, gub.uy) leídas esta sesión. Sin cambios de texto ni de link/fuente (los 26 reparados en v4.9.4 intactos).
+
+1. **81 fichas cotejadas** (script `costos.ps1`): todos los importes 2026 de los mensajes coinciden con el «Costo» publicado en su ficha oficial (chapas, libreta, ITV, licencias, homologación, antecedente, duplicado, impacto, rebaje, baja de motor, timbre).
+2. **TOS 2027 verificado** (gub.uy, publicado 09/12/2026): alícuotas de eléctricos 3/4/5% (U$S 19.000/25.000) y usados 3%/2,25% coinciden con msg 5; monto fijo por destino (taxi/remise/escolar) con msg 77.
+3. **STM/estacionamiento verificados**: recarga $100/$8.000 (tarjeta-comun 26/10/2026); topes jubilados $24.024/$37.752 (29/01/2026); boleto estudiante A $28,50 / B $39,90 / 1h $52 (22/04/2026); horario estacionamiento 10–18 h y canales (WhatsApp/SMS/app).
+4. **9 pendientes cerrados** (estado → ok): 2, 5, 23, 53, 66, 74, 75, 88, 101 (ficha 200 + contenido coincidente). Siguen 8: 62, 64, 65, 67, 68, 73 (sin ficha publicada) + T2, T5 (derivación a área).
+5. **NO_CONFIRMADO (2):** 95 ($14/$23) y 102 ($52/h) — importes 2026 no figuran en la ficha leída; quedan con año explícito, sin cambio de texto.
+6. **Transición 2026→2027:** sin resoluciones IM 2027 publicadas al 22/12/2026; msg 27 (mantenimiento SUCIVE hasta 09/01/2027) vigente; msg 104 (Decreto 295/026) encuadrado.
+7. **VERSION 4.9.3→4.9.5** (corrige el desfase de v4.9.4).
+
+### Verificación
+
+- node --check 5/5; paridad index==principal; 116 mensajes; 0 colas «Más información» faltantes; 0 refs de operador; 0 `**`; linkcheck 0 rotos reales.
+- Matriz completa en `AUDITORIA_V495.md`: VERIFICADO 100 / DERIVACION_VALIDA 14 / NO_CONFIRMADO 2 / BLOQUEADO 0.
+- Prueba file://: 120 tarjetas, VERSION 4.9.5, sin errores propios.
+
+### Archivos
+
+- `index.html` / `Mensajes-Intendencia.html`: 1468426 B, SHA-256 `002fb5c3fdd92d459c36851394345decbf3ed4ba64f9060d2402b88a61c5847e`.
+- `AUDITORIA_V495.md` (matriz 116), `BITACORA_V495.md` (proceso).
+
+---
+
 ## v4.9.4 - 22/12/2026
 
 **Reparación de enlaces rotos/truncados (21 mensajes) + linkcheck completo en 0 rotos**
