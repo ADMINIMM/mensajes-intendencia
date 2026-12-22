@@ -20,7 +20,17 @@ Fecha de registro: 2026-12-10 (America/Montevideo)
 ==================================================================
 ==================================================================
 ==================================================================
-REGISTRO v4.9.3 (20/12/2026) — barrido final: pulido (T10/89/T12/94/T7/83/85/86/87/71) y paridad 116/116
+REGISTRO v4.9.4 (22/12/2026) - reparación de enlaces rotos/truncados (21 msgs) + linkcheck 0 rotos
+==================================================================
+Mensajes-Intendencia.html / index.html
+Tamaño: 1468489 bytes
+SHA-256: c56024458f12b5c5a4762a39e66a598093ff580f9a84e7a87b2ab569f0e2201f
+Solo campos link/fuente del DATOS (26 cambios con asserts); textos, UI y VERSION intactos.
+Reemplazos verificados contra la web oficial (HTTP 200 + coincidencia de contenido).
+Linkcheck completo de los 116 mensajes: 0 rotos.
+Backup previo: backup/Mensajes-Intendencia-pre-linkfix-2026-12-22.html
+==================================================================
+REGISTRO v4.9.3 (20/12/2026) - barrido final: pulido (T10/89/T12/94/T7/83/85/86/87/71) y paridad 116/116
 ==================================================================
 Mensajes-Intendencia.html / index.html
 Tamaño: 1467760 bytes

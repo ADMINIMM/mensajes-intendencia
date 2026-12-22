@@ -7,6 +7,29 @@ Cada cambio incluye **qué** se hizo y **por qué**.
 
 ---
 
+## v4.9.4 - 22/12/2026
+
+**Reparación de enlaces rotos/truncados (21 mensajes) + linkcheck completo en 0 rotos**
+
+El portal de trámites cambió slugs y una edición externa truncó 16 campos `fuente`. Se verificó cada reemplazo contra la web oficial (HTTP 200 + título/coincidencia de contenido) y se pasó un linkcheck de los 116 mensajes: **0 rotos**.
+
+1. **Fuentes truncadas reparadas (16 msgs):** 60/61 (agenda examen práctico → licencia categoría A hasta 79), 70/71 (convenios → `tramite/convenios-de-patente-de-rodados-y-multas-de-transito`), 79-83 (licencias por categoría → slugs completos verificados), 84 (→ acu.com.uy), 85 (→ renovación hasta 74), 86/87 (→ homologación A/G1/G2), 88/89 (→ cambio de titularidad registrables), 94 (→ tarjeta-estudiantes STM).
+2. **Slugs 404 reemplazados (5 msgs):** 76 antigüedad → portal (ya no existe ficha); 97 guinchados por estacionamiento → `pago/tramite-para-liberar-vehiculo-guinchado-por-infraccion-de-estacionamiento`; 98 escolar → portal (sin ficha); 99 taxímetro → `solicitud/empadronamiento-de-vehiculos-destinados-a-actividad-privada-de-interes-publico-taxi-remise`; 100 transferencia permiso → `autorizacion/transferencia-de-taxis-remises-transportes-de-escolares-y-ambulancias`.
+3. **Sin cambios de contenido:** solo campos `link`/`fuente` del DATOS; textos, UI y versiones intactos.
+
+### Verificación
+
+- 26 campos modificados con asserts por mensaje; DATOS parsea (116 mensajes); 0 URLs truncadas/viejas restantes.
+- 5 bloques `<script>` pasan `node --check`; `index.html` byte a byte idéntico.
+- Linkcheck completo (116 msgs, links + fuentes): **0 rotos** (todos 200/301/302).
+
+### Archivos
+
+- `index.html` / `Mensajes-Intendencia.html`: 1468489 B, SHA-256 `c56024458f12b5c5a4762a39e66a598093ff580f9a84e7a87b2ab569f0e2201f`.
+- Backup previo: `backup/Mensajes-Intendencia-pre-linkfix-2026-12-22.html`.
+
+---
+
 ## v4.9.3 - 20/12/2026
 
 **Barrido final: pulido (T10, Msg 89, T12, Msg 94, T7, Msg 83/85/86/87/17/71) y paridad 116/116**
