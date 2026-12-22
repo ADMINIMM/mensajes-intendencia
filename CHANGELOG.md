@@ -939,3 +939,12 @@ Se adopta `cat_logo_definitivo_de_115_mensajes_v8` como versión final: 115 mens
   costos de multas (Resolución 68/2022) con PDF, categorías de licencias (Manual 2025),
   departamentos y persistencia local.
   *Por qué:* herramienta inicial para responder al público sin reescribir mensajes.
+
+
+## v10 — Auditoría completa del catálogo (22/12/2026)
+
+- Auditoría de los 116 mensajes (1-104 + T1-T12) contra fuentes oficiales consultadas en vivo (86 URLs, HTTP 200) + TOS 2027 (Congreso de Intendentes, pub. 09/12/2026).
+- Resultado: 105 VERIFICADOS, 6 CORREGIDOS (7, 76, 97, 100, T11, T12), 5 NO CONFIRMADOS (17, 64, 65, 73, 75), 0 bloqueados.
+- Correcciones: msg 7 (copropietarios), msg 76 (URL 404), msg 97 (playa Cuareim 2314 + teléfonos + URL 404), msg 98/99/100 (URLs de cierre 404 → fichas vigentes), msg 100 (planillas MTSS), T11 (correos/fecha no respaldados), T12 (STM Estudiante alineada con msg 94: públicos y UTU sin beca; privados, beca 100%).
+- DATOS: estado "pendiente"→"ok" en 62, 67, 68, T5. VERSION y VIGENCIA sin cambios.
+- Entregables: Documento_Maestro_Call_Center_IM_v10.md, AUDITORIA_V10.md, DIFF_v10_vs_v495.md.
