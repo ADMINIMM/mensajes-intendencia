@@ -29,3 +29,14 @@ Base: v4.9.4 (commit `2400048`), 116 mensajes, linkcheck 0 rotos.
 - **Checks:** node --check 5/5 OK; paridad index==principal true; 116 mensajes; 0 colas faltantes; 0 refs de operador; 0 `**`; linkcheck 0 rotos reales (2 ERR transitorios reintentados → 200).
 - **Matriz:** `AUDITORIA_V495.md` — VERIFICADO 100, DERIVACION_VALIDA 14, NO_CONFIRMADO 2, BLOQUEADO 0.
 - **Browser (file://):** 120 tarjetas renderizan, VERSION 4.9.5; errores de consola solo previos (CSP Firebase y range del video en file://), sin regresión.
+
+### Fase 2 (22/12/2026) — 6 propuestas de diseño
+- Generador `gen_disenos.js`: extrae el DATOS de v4.9.5 y emite 6 HTML autocontenidos (file://, sin dependencias, sin módulos ES) en `propuestas_diseno/`: 01 institucional, 02 dark operador, 03 minimal ultra rápido, 04 split view CRM (burbuja WhatsApp), 05 tarjetas modernas, 06 compacto alta densidad. `COMPARADOR.html` con pros/contras/perfil.
+- Smoke test: los 6 renderizan **116 ítems** con **0 errores JS propios** (file://).
+- Typo CSS corregido en COMPARADOR (`pros,` sobrante).
+
+### Fase 3 (22/12/2026) — PROPUESTAS_FUNCIONES.md
+- 14 funciones priorizadas Alta/Media/Baja con impacto vs. esfuerzo y modalidad (local file://+localStorage vs. servidor). Arranque recomendado: atajos, historial copiados, favoritos, sinónimos uruguayos, variables.
+
+### Cierre
+- `RESUMEN_V495.md` en la raíz con conteos, checks, pendientes humanos, diseño recomendado y commits.
